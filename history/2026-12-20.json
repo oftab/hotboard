@@ -1,0 +1,5047 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-20T00:24:01.731368+00:00",
+  "items": [
+    {
+      "title": "Cursor 转 Codex 大半个月，聊聊我的真实感受",
+      "summary": "Cursor 让我第一次强烈感受到 AI 编程的震撼，Codex 则让我第一次真正感觉到，AI 不只是编程助手，而是一个真正的超级Agent，Codex 明显更接近下一阶段的形态。",
+      "url": "https://juejin.cn/post/7637856870833635343",
+      "source": "juejin",
+      "hot_score": 100.0,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:14.851561+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "掘金",
+        "技术"
+      ],
+      "fetched_at": "2026-12-20T00:23:14.851581+00:00",
+      "id": "67898699-9d4d-46b1-9902-60e788833658"
+    },
+    {
+      "title": "别再裸用 Claude Code 了！32 个亲测Skills + 8 个 MCP，开发效率直接拉满！",
+      "summary": "别再裸用 Claude Code 了！32 个亲测技能 + 8 个 MCP 服务器，开发效率直接拉满！ 先晒一下我装完的效果（见下图），所有技能均实测可用。",
+      "url": "https://juejin.cn/post/7620060655607857178",
+      "source": "juejin",
+      "hot_score": 65.11193361590352,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:14.851632+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "掘金",
+        "技术"
+      ],
+      "fetched_at": "2026-12-20T00:23:14.851637+00:00",
+      "id": "7ed3ab02-93d2-41fa-b94e-7d5d3e0fb4cf"
+    },
+    {
+      "title": "黑球",
+      "summary": "豆瓣评分: 8.7",
+      "url": "https://movie.douban.com/subject/37215318/",
+      "source": "douban",
+      "hot_score": 51.93719777923707,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901691+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936994837.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901693+00:00",
+      "id": "45908363-4ab7-4558-96a3-b31b31389618"
+    },
+    {
+      "title": "欢迎来龙餐馆",
+      "summary": "豆瓣评分: 8.7",
+      "url": "https://movie.douban.com/subject/35811064/",
+      "source": "douban",
+      "hot_score": 51.93719777923707,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901764+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935109312.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901766+00:00",
+      "id": "ab52d7fb-aea8-4492-bbea-b8c00c21a7bd"
+    },
+    {
+      "title": "可能的爱",
+      "summary": "豆瓣评分: 8.6",
+      "url": "https://movie.douban.com/subject/36847425/",
+      "source": "douban",
+      "hot_score": 51.340218494418245,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901654+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935488630.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901656+00:00",
+      "id": "a0ca1606-2cf7-4c97-9389-8d5ea019f70d"
+    },
+    {
+      "title": "挽救计划",
+      "summary": "豆瓣评分: 8.6",
+      "url": "https://movie.douban.com/subject/35010610/",
+      "source": "douban",
+      "hot_score": 51.340218494418245,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901910+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931370692.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901912+00:00",
+      "id": "218fa987-e2a7-4390-af3d-6eed914c88b2"
+    },
+    {
+      "title": "以他人之名",
+      "summary": "豆瓣评分: 8.5",
+      "url": "https://movie.douban.com/subject/37854570/",
+      "source": "douban",
+      "hot_score": 50.74323920959942,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901526+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2938352566.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901548+00:00",
+      "id": "6c5ac90d-2d55-47b8-bb8c-6367052a69ea"
+    },
+    {
+      "title": "罗斯",
+      "summary": "豆瓣评分: 8.5",
+      "url": "https://movie.douban.com/subject/35322132/",
+      "source": "douban",
+      "hot_score": 50.74323920959942,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901751+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935294362.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901753+00:00",
+      "id": "08a11791-b177-4741-ac25-97c0aa3d91d2"
+    },
+    {
+      "title": "古宅老友记：巴顿庄园鬼上身",
+      "summary": "豆瓣评分: 8.5",
+      "url": "https://movie.douban.com/subject/37199698/",
+      "source": "douban",
+      "hot_score": 50.74323920959942,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901796+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935822327.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901798+00:00",
+      "id": "f44e6ae6-6d29-4f26-b9ac-e4a6be7b1b4a"
+    },
+    {
+      "title": "八仙！",
+      "summary": "豆瓣评分: 8.2",
+      "url": "https://movie.douban.com/subject/36882191/",
+      "source": "douban",
+      "hot_score": 48.95230135514297,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901852+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2934074566.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901854+00:00",
+      "id": "37eebb42-5401-4039-9eb6-31291314d210"
+    },
+    {
+      "title": "金哲",
+      "summary": "豆瓣评分: 8.1",
+      "url": "https://movie.douban.com/subject/39031675/",
+      "source": "douban",
+      "hot_score": 48.355322070324156,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901810+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937372163.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901812+00:00",
+      "id": "ccdc822d-0d28-4001-af12-ab167afef501"
+    },
+    {
+      "title": "峡湾",
+      "summary": "豆瓣评分: 8.0",
+      "url": "https://movie.douban.com/subject/37168181/",
+      "source": "douban",
+      "hot_score": 47.75834278550534,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901647+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935830446.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901649+00:00",
+      "id": "ba8294f2-0888-4c8f-97d5-dffae74418a0"
+    },
+    {
+      "title": "多萝西",
+      "summary": "豆瓣评分: 8.0",
+      "url": "https://movie.douban.com/subject/38586131/",
+      "source": "douban",
+      "hot_score": 47.75834278550534,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901944+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937056009.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901946+00:00",
+      "id": "25a35798-8142-49f7-862d-f397d755cf2d"
+    },
+    {
+      "title": "我演洛奇",
+      "summary": "豆瓣评分: 7.8",
+      "url": "https://movie.douban.com/subject/36885904/",
+      "source": "douban",
+      "hot_score": 46.56438421586771,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901858+00:00",
+      "image_url": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2938331801.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901860+00:00",
+      "id": "28b00bab-1355-484d-816c-ac94c90ef23e"
+    },
+    {
+      "title": "戴高乐之战：淬炼时代",
+      "summary": "豆瓣评分: 7.7",
+      "url": "https://movie.douban.com/subject/35524329/",
+      "source": "douban",
+      "hot_score": 45.9674049310489,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901685+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938023287.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901687+00:00",
+      "id": "888b92d1-579b-419e-99dc-7e7bf8401d91"
+    },
+    {
+      "title": "突如其来",
+      "summary": "豆瓣评分: 7.7",
+      "url": "https://movie.douban.com/subject/37342630/",
+      "source": "douban",
+      "hot_score": 45.9674049310489,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901704+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931445409.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901706+00:00",
+      "id": "1be0a499-5314-4cfd-8bcf-d94e5816603d"
+    },
+    {
+      "title": "童话继姐妹",
+      "summary": "豆瓣评分: 7.7",
+      "url": "https://movie.douban.com/subject/37383586/",
+      "source": "douban",
+      "hot_score": 45.9674049310489,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901738+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937894667.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901740+00:00",
+      "id": "bd76ff91-e8b8-4b3b-849c-f6d957d5019f"
+    },
+    {
+      "title": "蜘蛛侠：崭新之日",
+      "summary": "豆瓣评分: 7.7",
+      "url": "https://movie.douban.com/subject/36246195/",
+      "source": "douban",
+      "hot_score": 45.9674049310489,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901872+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934276912.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901874+00:00",
+      "id": "d3beaa46-b904-4721-9b7f-585e69bfaa95"
+    },
+    {
+      "title": "故土",
+      "summary": "豆瓣评分: 7.6",
+      "url": "https://movie.douban.com/subject/37487816/",
+      "source": "douban",
+      "hot_score": 45.370425646230075,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901671+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935691855.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901673+00:00",
+      "id": "85035228-200d-4bb8-bb05-c7f772ab138d"
+    },
+    {
+      "title": "懦夫",
+      "summary": "豆瓣评分: 7.6",
+      "url": "https://movie.douban.com/subject/37148241/",
+      "source": "douban",
+      "hot_score": 45.370425646230075,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901776+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932617088.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901778+00:00",
+      "id": "72af8e9d-3d30-47b0-8438-02d5824d5cdb"
+    },
+    {
+      "title": "泥面人",
+      "summary": "豆瓣评分: 7.5",
+      "url": "https://movie.douban.com/subject/37154591/",
+      "source": "douban",
+      "hot_score": 44.77344636141126,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901578+00:00",
+      "image_url": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937582871.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901583+00:00",
+      "id": "75f259ad-f0f5-4856-bd94-9b83c00f730f"
+    },
+    {
+      "title": "去你的岛",
+      "summary": "豆瓣评分: 7.5",
+      "url": "https://movie.douban.com/subject/35275131/",
+      "source": "douban",
+      "hot_score": 44.77344636141126,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901731+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934742318.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901733+00:00",
+      "id": "e9bcc819-e481-4c68-86dd-9bc0d2d5e194"
+    },
+    {
+      "title": "杯雪·一战成名",
+      "summary": "豆瓣评分: 7.5",
+      "url": "https://movie.douban.com/subject/37516455/",
+      "source": "douban",
+      "hot_score": 44.77344636141126,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901904+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936719035.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901906+00:00",
+      "id": "d34803af-fbc6-445a-929d-b7e0f7bfc878"
+    },
+    {
+      "title": "编个丈夫",
+      "summary": "豆瓣评分: 7.4",
+      "url": "https://movie.douban.com/subject/36618556/",
+      "source": "douban",
+      "hot_score": 44.17646707659244,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901678+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937802985.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901680+00:00",
+      "id": "19d47b00-b725-4f3d-a18e-b0c1c6e54c4b"
+    },
+    {
+      "title": "每时每刻",
+      "summary": "豆瓣评分: 7.4",
+      "url": "https://movie.douban.com/subject/36159749/",
+      "source": "douban",
+      "hot_score": 44.17646707659244,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901817+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932646643.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901820+00:00",
+      "id": "88d1d23f-913c-41fa-91c5-596dc09ec5f4"
+    },
+    {
+      "title": "蚊子杯：最后一役",
+      "summary": "豆瓣评分: 7.3",
+      "url": "https://movie.douban.com/subject/37305697/",
+      "source": "douban",
+      "hot_score": 43.57948779177362,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901710+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935699033.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901713+00:00",
+      "id": "10805d2c-55e9-4449-b3e1-e361c77848d7"
+    },
+    {
+      "title": "逃出布迪秀",
+      "summary": "豆瓣评分: 7.3",
+      "url": "https://movie.douban.com/subject/37446297/",
+      "source": "douban",
+      "hot_score": 43.57948779177362,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901803+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934286660.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901805+00:00",
+      "id": "ad4c7b1b-4252-4499-b480-57a10ce8287c"
+    },
+    {
+      "title": "激情邀约",
+      "summary": "豆瓣评分: 7.3",
+      "url": "https://movie.douban.com/subject/35801126/",
+      "source": "douban",
+      "hot_score": 43.57948779177362,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901824+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932993239.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901827+00:00",
+      "id": "943f2f4c-b8b1-4f6a-addc-826d2ad13833"
+    },
+    {
+      "title": "野兽之心",
+      "summary": "豆瓣评分: 7.3",
+      "url": "https://movie.douban.com/subject/36828393/",
+      "source": "douban",
+      "hot_score": 43.57948779177362,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901916+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2933185536.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901918+00:00",
+      "id": "2b81f0d9-4544-4749-890a-21d0f5f3f301"
+    },
+    {
+      "title": "生化危机：爆发夜",
+      "summary": "豆瓣评分: 7.3",
+      "url": "https://movie.douban.com/subject/37068446/",
+      "source": "douban",
+      "hot_score": 43.57948779177362,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901951+00:00",
+      "image_url": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2936442661.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901953+00:00",
+      "id": "efda2705-19f0-4b98-8c1f-78b9a209a09f"
+    },
+    {
+      "title": "温柔以待",
+      "summary": "豆瓣评分: 7.2",
+      "url": "https://movie.douban.com/subject/37077011/",
+      "source": "douban",
+      "hot_score": 42.98250850695481,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901628+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937251914.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901632+00:00",
+      "id": "98d18366-eb2c-4824-a74c-fd2501276b86"
+    },
+    {
+      "title": "蝙蝠侠：骑士陨落 第二部",
+      "summary": "豆瓣评分: 7.2",
+      "url": "https://movie.douban.com/subject/38613270/",
+      "source": "douban",
+      "hot_score": 42.98250850695481,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901639+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2938325755.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901642+00:00",
+      "id": "ec99ea16-e002-4dd2-a158-f1e0c054c025"
+    },
+    {
+      "title": "误杀瞒天记3",
+      "summary": "豆瓣评分: 7.2",
+      "url": "https://movie.douban.com/subject/36415264/",
+      "source": "douban",
+      "hot_score": 42.98250850695481,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901845+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937863248.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901847+00:00",
+      "id": "a8eddf8e-0704-414d-9247-5d927265d3b7"
+    },
+    {
+      "title": "空枪",
+      "summary": "豆瓣评分: 7.1",
+      "url": "https://movie.douban.com/subject/37508847/",
+      "source": "douban",
+      "hot_score": 42.38552922213599,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901891+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934946788.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901893+00:00",
+      "id": "1f04b13b-6f1a-49e1-9493-13141e062b14"
+    },
+    {
+      "title": "我们不是什么",
+      "summary": "豆瓣评分: 6.9",
+      "url": "https://movie.douban.com/subject/37421915/",
+      "source": "douban",
+      "hot_score": 41.19157065249836,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901783+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2927581246.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901785+00:00",
+      "id": "5a56f63b-d80a-4021-9414-99b40c244783"
+    },
+    {
+      "title": "疯了！我女友是女性主义者",
+      "summary": "豆瓣评分: 6.8",
+      "url": "https://movie.douban.com/subject/37824195/",
+      "source": "douban",
+      "hot_score": 40.59459136767954,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901664+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937986758.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901666+00:00",
+      "id": "f9b7e014-8db5-4beb-8faa-ad17afca3d9e"
+    },
+    {
+      "title": "挖掘者",
+      "summary": "豆瓣评分: 6.8",
+      "url": "https://movie.douban.com/subject/36783248/",
+      "source": "douban",
+      "hot_score": 40.59459136767954,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901724+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934063747.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901726+00:00",
+      "id": "591fe41b-7232-45fe-adab-478b751b675a"
+    },
+    {
+      "title": "想你了",
+      "summary": "豆瓣评分: 6.8",
+      "url": "https://movie.douban.com/subject/37021936/",
+      "source": "douban",
+      "hot_score": 40.59459136767954,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901744+00:00",
+      "image_url": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2933938761.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901746+00:00",
+      "id": "b9e0dd7d-6002-4ce0-a340-a702c4a2b12b"
+    },
+    {
+      "title": "纸老虎",
+      "summary": "豆瓣评分: 6.7",
+      "url": "https://movie.douban.com/subject/37100986/",
+      "source": "douban",
+      "hot_score": 39.997612082860726,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901698+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936024907.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901700+00:00",
+      "id": "8153753a-8aa5-40ae-999e-c90ba891117b"
+    },
+    {
+      "title": "画廊主",
+      "summary": "豆瓣评分: 6.6",
+      "url": "https://movie.douban.com/subject/37097143/",
+      "source": "douban",
+      "hot_score": 39.400632798041904,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901838+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2938192584.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901840+00:00",
+      "id": "00a0409b-843f-4077-ae10-b2a669addf82"
+    },
+    {
+      "title": "瘴气营地的青春性事与死亡",
+      "summary": "豆瓣评分: 6.6",
+      "url": "https://movie.douban.com/subject/36801617/",
+      "source": "douban",
+      "hot_score": 39.400632798041904,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901878+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936992839.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901880+00:00",
+      "id": "a7c95296-3bee-42fe-9baa-09b3ec35fbd3"
+    },
+    {
+      "title": "冷藏",
+      "summary": "豆瓣评分: 6.4",
+      "url": "https://movie.douban.com/subject/37425898/",
+      "source": "douban",
+      "hot_score": 38.206674228404275,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901615+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932201020.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901619+00:00",
+      "id": "7b4cdebe-a80b-433d-8404-c60cac465299"
+    },
+    {
+      "title": "社交清算",
+      "summary": "豆瓣评分: 6.4",
+      "url": "https://movie.douban.com/subject/36871702/",
+      "source": "douban",
+      "hot_score": 38.206674228404275,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901757+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937741434.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901759+00:00",
+      "id": "dbd307dc-481f-429e-ba2e-98c5cc87af8b"
+    },
+    {
+      "title": "超级倒霉日",
+      "summary": "豆瓣评分: 6.4",
+      "url": "https://movie.douban.com/subject/37437634/",
+      "source": "douban",
+      "hot_score": 38.206674228404275,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901831+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937263770.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901833+00:00",
+      "id": "342454a9-a3f5-41c8-8ab6-2e386b2f996e"
+    },
+    {
+      "title": "克拉拉与太阳",
+      "summary": "豆瓣评分: 6.2",
+      "url": "https://movie.douban.com/subject/36392039/",
+      "source": "douban",
+      "hot_score": 37.012715658766645,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901770+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2933765016.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901772+00:00",
+      "id": "80ac783c-4859-4ca4-80fa-ce0180b8a2c8"
+    },
+    {
+      "title": "黄金时段",
+      "summary": "豆瓣评分: 6.2",
+      "url": "https://movie.douban.com/subject/37087760/",
+      "source": "douban",
+      "hot_score": 37.012715658766645,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901929+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2934707795.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901931+00:00",
+      "id": "0d04d1db-bcc3-438d-8142-84842533c52f"
+    },
+    {
+      "title": "鲸口脱险",
+      "summary": "豆瓣评分: 6.1",
+      "url": "https://movie.douban.com/subject/36806762/",
+      "source": "douban",
+      "hot_score": 36.41573637394782,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901865+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935800697.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901867+00:00",
+      "id": "4cd31073-b264-45f5-a7fd-b245e0bd7090"
+    },
+    {
+      "title": "另一个妈妈",
+      "summary": "豆瓣评分: 5.9",
+      "url": "https://movie.douban.com/subject/37317907/",
+      "source": "douban",
+      "hot_score": 35.221777804310186,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901885+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935858295.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901887+00:00",
+      "id": "43ff66ba-d61e-49ac-ba0c-2cb344e2675b"
+    },
+    {
+      "title": "干一票大的",
+      "summary": "豆瓣评分: 5.8",
+      "url": "https://movie.douban.com/subject/37322519/",
+      "source": "douban",
+      "hot_score": 34.62479851949137,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901717+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932911576.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901719+00:00",
+      "id": "60fe909e-cdd5-4662-8e99-c5c2ce249f2c"
+    },
+    {
+      "title": "维多利亚时代的精神病人",
+      "summary": "豆瓣评分: 5.8",
+      "url": "https://movie.douban.com/subject/37097039/",
+      "source": "douban",
+      "hot_score": 34.62479851949137,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901898+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934502572.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901899+00:00",
+      "id": "36d592f4-33bb-4bfa-8701-d4f02b758034"
+    },
+    {
+      "title": "功夫",
+      "summary": "豆瓣评分: 5.5",
+      "url": "https://movie.douban.com/subject/23788377/",
+      "source": "douban",
+      "hot_score": 32.833860665034926,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901789+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2928817567.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901791+00:00",
+      "id": "3671dcf0-e398-4ea5-b661-0ca967970e14"
+    },
+    {
+      "title": "名侦探柯南：高速公路的堕天使",
+      "summary": "豆瓣评分: 5.0",
+      "url": "https://movie.douban.com/subject/37332150/",
+      "source": "douban",
+      "hot_score": 29.84896424094084,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:00.901922+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931453638.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T00:23:00.901924+00:00",
+      "id": "4f19e7a2-ead4-442a-8d20-523679420f7f"
+    },
+    {
+      "title": "手机到底有没有偷听我们？我抓包了 72 小时，抓到了真凶",
+      "summary": "麦克风硬件音频采集唤醒为 0 次；真正实现未卜先知的，是 公网 NAT 时空超图（ST-GNN）、现代隐私集合求交（PSI） 与 端侧微模型特征向量化（On-Device Em",
+      "url": "https://juejin.cn/post/7698382188488048649",
+      "source": "juejin",
+      "hot_score": 17.923109068115338,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:14.851647+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "掘金",
+        "技术"
+      ],
+      "fetched_at": "2026-12-20T00:23:14.851651+00:00",
+      "id": "7fb1bcdf-c5b5-4dff-9486-f81102ef2ea7"
+    },
+    {
+      "title": "我用 REA 逆向了付费颜色 APP，结果很意外！",
+      "summary": "GitHub 爆火的开源项目 REA 真的能逆向一切？软件已死？ 本期先科普什么是逆向工程、什么是 REA，然后实测用 AI 逆向单机安卓游戏和学习 App，看看它到底有没有那么神！",
+      "url": "https://juejin.cn/post/7696894428150300682",
+      "source": "juejin",
+      "hot_score": 17.423437406721987,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:14.851659+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "掘金",
+        "技术"
+      ],
+      "fetched_at": "2026-12-20T00:23:14.851662+00:00",
+      "id": "e5f73e2f-0a64-4521-bcf4-f9dc3aa6be55"
+    },
+    {
+      "title": " 2028编程圈很火的10个Skills",
+      "summary": "两年前我们聊 Skills，很多人还在问\"这是啥\"。 到了 2028 年，Skills 已经不是什么新概念，而是 AI 编程的\"水电煤\"。 不装 Skill 的 AI 编程助手，就像没装插件的浏览器—",
+      "url": "https://juejin.cn/post/7695999629460029466",
+      "source": "juejin",
+      "hot_score": 14.88926034266611,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:14.851725+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "掘金",
+        "技术"
+      ],
+      "fetched_at": "2026-12-20T00:23:14.851727+00:00",
+      "id": "5d56d55c-3716-44d1-8769-2f54364af4b6"
+    },
+    {
+      "title": "浪费时间！DeepSeek 4.1 Flash",
+      "summary": "我曾经因为 DS 的风格和梁文锋说的那句话，而对 DS 充满了好感。 但是，我对DeepSeek的好感所剩无几了！ 搞技术，实力为尊，做产品，体验为上，其它说再多都无用。 我这篇文章本来的标题是“辣鸡",
+      "url": "https://juejin.cn/post/7683125482832887823",
+      "source": "juejin",
+      "hot_score": 11.612441048295624,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:14.851670+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "掘金",
+        "技术"
+      ],
+      "fetched_at": "2026-12-20T00:23:14.851673+00:00",
+      "id": "1be8c74f-a5c6-4d9f-899e-01262b01e912"
+    },
+    {
+      "title": "官方点名，DeepSeek Harness 的 4 个神级插件。",
+      "summary": "基于 DeepSeek Harness 0.2.2-rc.1 桌面版，完整实测官方点名的四个社区插件， 以及自研开源终端插件 paiwarp-dsh，涵盖安装步骤、真实场景用法与避坑细节。",
+      "url": "https://juejin.cn/post/7707231949409026058",
+      "source": "juejin",
+      "hot_score": 10.828607247328517,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:14.851717+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "掘金",
+        "技术"
+      ],
+      "fetched_at": "2026-12-20T00:23:14.851719+00:00",
+      "id": "e1b1265d-5005-420b-ad22-589d2365d216"
+    },
+    {
+      "title": "给Codex配上Jev，直接起飞。",
+      "summary": "在 Codex 中安装 Jev 判断模型实测，Agent 决策比 LLM 快 40-200 倍，便宜 40-400 倍，输出 Token 免费",
+      "url": "https://juejin.cn/post/7688401277182066738",
+      "source": "juejin",
+      "hot_score": 10.417885499373172,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:14.851695+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "掘金",
+        "技术"
+      ],
+      "fetched_at": "2026-12-20T00:23:14.851701+00:00",
+      "id": "87224836-d1cd-4fc3-83c7-86dc319ffb63"
+    },
+    {
+      "title": "Qwen4 被嘲笑了！国模被啥锁死了？",
+      "summary": "Qwen4 也是铺垫了很久，传得相当神！ 但是，拖了很久才发。发布之后，居然没免费品尝环节，这一点就输给 HY4 了！ 阿里啊阿里，你还没企鹅大气啊。 就在我犹豫要不要充值的那一刻，我就刷到了几条消息",
+      "url": "https://juejin.cn/post/7706826190912880680",
+      "source": "juejin",
+      "hot_score": 10.211330666825862,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:14.851680+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "掘金",
+        "技术"
+      ],
+      "fetched_at": "2026-12-20T00:23:14.851683+00:00",
+      "id": "172a1008-80ef-4027-9ac1-d78e58e0d434"
+    },
+    {
+      "title": "阿里版Codex，再次惊艳到我了。",
+      "summary": "QoderCN 深度实测，用 Qwen3.8-Flash 实战站点托管、一分钟科普视频、Three.js 机械表、西湖古塔代码建模与 WebGL 捏脸交互。",
+      "url": "https://juejin.cn/post/7704197427075366946",
+      "source": "juejin",
+      "hot_score": 5.5787714166318425,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:14.851709+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "掘金",
+        "技术"
+      ],
+      "fetched_at": "2026-12-20T00:23:14.851712+00:00",
+      "id": "9ef51e0e-98a5-4148-b978-e6ff67505a29"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "summary": "1899 points | 682 comments",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "hackernews",
+      "hot_score": 1.6046803175929796,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722704+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722710+00:00",
+      "id": "2092a121-96f6-4ddd-abf6-61a48c1aba0b"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "summary": "1612 points | 400 comments",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "hackernews",
+      "hot_score": 1.298071756910035,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722739+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722743+00:00",
+      "id": "5918eb8a-6125-4188-a4d9-e75800ff50ec"
+    },
+    {
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "summary": "1437 points | 381 comments",
+      "url": "https://project-elyx.github.io/ATor/",
+      "source": "hackernews",
+      "hot_score": 1.1659005432511493,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.723049+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.723051+00:00",
+      "id": "2f0afb29-3e2b-4bf6-b8ae-618842acdfb0"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "summary": "752 points | 765 comments",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "hackernews",
+      "hot_score": 0.8127275983523372,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.723066+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.723070+00:00",
+      "id": "edbfd43f-9333-4013-8e0b-c3a2f87d295f"
+    },
+    {
+      "title": "图世绘｜无端之恶 —— 梁杰财遇害事件回顾",
+      "summary": "澎湃新闻 - 图世绘｜无端之恶 —— 梁杰财遇害事件回顾",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34727482",
+      "source": "thepaper",
+      "hot_score": 0.4357948779177363,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843409+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843411+00:00",
+      "id": "fcd7c2f5-6e00-40f7-9da6-8ef76594c339"
+    },
+    {
+      "title": "The wastefulness of tech",
+      "summary": "407 points | 270 comments",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "source": "hackernews",
+      "hot_score": 0.38827532684615845,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.723031+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.723032+00:00",
+      "id": "8e109d6f-7acc-44e2-86d2-a6560a2182f0"
+    },
+    {
+      "title": "同曦男篮投资人实名举报黑哨，相关人士：或面临重罚",
+      "summary": "澎湃新闻 - 同曦男篮投资人实名举报黑哨，相关人士：或面临重罚",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34740134",
+      "source": "thepaper",
+      "hot_score": 0.3671422601635723,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843349+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843351+00:00",
+      "id": "e822a706-0473-457d-8746-22d6236d6d3a"
+    },
+    {
+      "title": "特朗普：美国不生产芯片，芯片是中国造，来自中国台湾",
+      "summary": "澎湃新闻 - 特朗普：美国不生产芯片，芯片是中国造，来自中国台湾",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34741715",
+      "source": "thepaper",
+      "hot_score": 0.34147215091636324,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843309+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843312+00:00",
+      "id": "5fade835-94d8-454b-97d4-e52d4e17c5c4"
+    },
+    {
+      "title": "[求助] 先接受保底 Offer，还是继续等机会",
+      "summary": "被裁三个多月了，最近拿到一个 Offer，反复纠结了好几天，想听听大家的意见~\r\n\r\n**个人情况：**\r\n- 30 岁不到，硕士，4 年不到的开发经验。\r\n- 有国内互联网和外企工作经历，上一份年包",
+      "url": "https://www.v2ex.com/t/1265894",
+      "source": "v2ex",
+      "hot_score": 0.3223688138021611,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:13.135232+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "V2EX",
+        "career"
+      ],
+      "fetched_at": "2026-12-20T00:23:13.135247+00:00",
+      "id": "2d5115eb-9bba-417f-8940-9b36be19aca9"
+    },
+    {
+      "title": "直播丨南方大暴雪，下到“顶”了！四预警齐发，雨雪最强时段全监看",
+      "summary": "澎湃新闻 - 直播丨南方大暴雪，下到“顶”了！四预警齐发，雨雪最强时段全监看",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34739569",
+      "source": "thepaper",
+      "hot_score": 0.2853560981433944,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843402+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843404+00:00",
+      "id": "cad61441-36de-49b5-8ca9-d59e433718da"
+    },
+    {
+      "title": "UWS woman still lives with 2 turtles she saved from soup in 1975",
+      "summary": "283 points | 156 comments",
+      "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+      "source": "hackernews",
+      "hot_score": 0.2586114261835114,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.723043+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.723044+00:00",
+      "id": "8c3a3699-d4b3-42e3-8857-73d9d1a436cc"
+    },
+    {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "summary": "236 points | 224 comments",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "source": "hackernews",
+      "hot_score": 0.24929854934033788,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722763+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722767+00:00",
+      "id": "89fcc6bc-7472-43d5-a03e-2b6e6b45ec4d"
+    },
+    {
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "summary": "302 points | 89 comments",
+      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "source": "hackernews",
+      "hot_score": 0.248223986627664,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722936+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722938+00:00",
+      "id": "bcdb9333-ce7b-47fe-95cc-e47d67dc006d"
+    },
+    {
+      "title": "NativeWarden，一个开源的跨平台 Bitwarden 原生桌面客户端",
+      "summary": "NativeWarden 是一个开源的跨平台 Bitwarden 原生桌面客户端，兼容 Bitwarden 官方服务与自建 Vaultwarden，支持 Passkey 和 SSH Agent。\r\n\r",
+      "url": "https://www.v2ex.com/t/1265858",
+      "source": "v2ex",
+      "hot_score": 0.23879171392752674,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:13.135269+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "V2EX",
+        "create"
+      ],
+      "fetched_at": "2026-12-20T00:23:13.135272+00:00",
+      "id": "b050397b-09c3-4280-922e-c59985f7c005"
+    },
+    {
+      "title": "Don't Pay Claude API Rates",
+      "summary": "257 points | 116 comments",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "hackernews",
+      "hot_score": 0.22565816966151275,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722491+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722527+00:00",
+      "id": "ec1e7ac9-395c-4898-b599-70d9a4c99259"
+    },
+    {
+      "title": "工作困境，该何去何从(二)",
+      "summary": "坐标南方十八线小城市，软件行业，有房贷。在完全没有准备很仓促的情况下，我决定还是想走人。\r\n\r\n原因很复杂，也很简单：受不了这个环境了。每天上班/下班的休息时间，总是很担心会被群里的领导和老板 at，",
+      "url": "https://www.v2ex.com/t/1265869",
+      "source": "v2ex",
+      "hot_score": 0.22088233538296223,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:13.135284+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "V2EX",
+        "career"
+      ],
+      "fetched_at": "2026-12-20T00:23:13.135288+00:00",
+      "id": "87595985-8dce-4bd8-8801-dce511a5bab8"
+    },
+    {
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "summary": "287 points | 41 comments",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "source": "hackernews",
+      "hot_score": 0.2202853560981434,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.723004+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.723006+00:00",
+      "id": "4a03da5a-c468-43c4-814e-0ad884a95180"
+    },
+    {
+      "title": "@88.com 完美邮箱即将停止运营",
+      "summary": "自 2027 年 1 月 18 日 24:00 起，88 完美邮箱产品与服务将正式停止运营。\r\n\r\n在 2027 年 1 月 18 日 24:00 前，用户可登录您的邮件或网盘，自行留存邮件、附件、通",
+      "url": "https://www.v2ex.com/t/1265888",
+      "source": "v2ex",
+      "hot_score": 0.20894274968658588,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:13.135297+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "V2EX",
+        "share"
+      ],
+      "fetched_at": "2026-12-20T00:23:13.135300+00:00",
+      "id": "800e1a6f-866c-44e8-bde7-8f6c84d9aa38"
+    },
+    {
+      "title": "尊界 V800 S800 等召回",
+      "summary": "今天周末都没人关注尊界 V800 S800 等车全部召回吗 我记得事情刚出的时候还找了检测机构检测说符合国标高于国标",
+      "url": "https://www.v2ex.com/t/1265929",
+      "source": "v2ex",
+      "hot_score": 0.17909378544564503,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:13.135306+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "V2EX",
+        "car"
+      ],
+      "fetched_at": "2026-12-20T00:23:13.135310+00:00",
+      "id": "9536a62a-eed2-46fa-b095-12fddffb5e1b"
+    },
+    {
+      "title": "What Happened to 3dfx",
+      "summary": "187 points | 113 comments",
+      "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
+      "source": "hackernews",
+      "hot_score": 0.17443734702405828,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722957+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722959+00:00",
+      "id": "41b5500e-4650-4298-8867-3b29e364093f"
+    },
+    {
+      "title": "参考 https://edge.v2ex.com/t/1259198 规范做了个 ios 的液态玻璃",
+      "summary": "快去尝鲜,有修改意见也可以留言\r\nhttps://v2-theme.yuy1n.io/t/liquid-glass",
+      "url": "https://www.v2ex.com/t/1265867",
+      "source": "v2ex",
+      "hot_score": 0.17312399259745687,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:13.135321+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "V2EX",
+        "create"
+      ],
+      "fetched_at": "2026-12-20T00:23:13.135324+00:00",
+      "id": "ffe8bdc5-1c5a-417e-8a13-16ea94b7cb73"
+    },
+    {
+      "title": "“一杀成名”的路易吉获刑逾35年：“我陷入邪恶逻辑，别把我当英雄”",
+      "summary": "澎湃新闻 - “一杀成名”的路易吉获刑逾35年：“我陷入邪恶逻辑，别把我当英雄”",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34739324",
+      "source": "thepaper",
+      "hot_score": 0.1677511790340875,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843382+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843384+00:00",
+      "id": "669ea5d0-384a-463b-921c-b35edbc347a5"
+    },
+    {
+      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+      "summary": "180 points | 91 comments",
+      "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+      "source": "hackernews",
+      "hot_score": 0.1615425944719718,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722928+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722931+00:00",
+      "id": "92579545-fba4-41fe-a845-b48e3fe2b022"
+    },
+    {
+      "title": "大家跑本地模型吗？",
+      "summary": "都用啥配置机器，我有一台 64G 的 MBP M4PRO 可以吗？",
+      "url": "https://www.v2ex.com/t/1265956",
+      "source": "v2ex",
+      "hot_score": 0.16118440690108055,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:13.135331+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "V2EX",
+        "localllm"
+      ],
+      "fetched_at": "2026-12-20T00:23:13.135334+00:00",
+      "id": "01b720e9-94d3-48d2-8004-eb291ede2216"
+    },
+    {
+      "title": "你们的 Claude 日常够用嘛",
+      "summary": "自从开通了 Claude、发现经常不够用啊、每天都在等额度恢复\r\n\r\n\r\n```\r\nAccounts:\r\n  1  xxx@xxx.com   ACTIVE   · Max 5x\r\n     ├ 5h",
+      "url": "https://www.v2ex.com/t/1265863",
+      "source": "v2ex",
+      "hot_score": 0.16118440690108055,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:13.135345+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "V2EX",
+        "claude"
+      ],
+      "fetched_at": "2026-12-20T00:23:13.135348+00:00",
+      "id": "1fb1007d-1a4b-477c-923e-b9e3111108b6"
+    },
+    {
+      "title": "The Missing IBM Slides",
+      "summary": "210 points | 23 comments",
+      "url": "https://mylesmarino.com/posts/ibm",
+      "source": "hackernews",
+      "hot_score": 0.1586770939048415,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.723018+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.723019+00:00",
+      "id": "6268609d-5053-40cb-b83c-4b35cbbe2bb6"
+    },
+    {
+      "title": "国产大飞机新开沪澳航线，首航由全球首架空地互联版C919执飞",
+      "summary": "澎湃新闻 - 国产大飞机新开沪澳航线，首航由全球首架空地互联版C919执飞",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34740547",
+      "source": "thepaper",
+      "hot_score": 0.15043877977434184,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843366+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843368+00:00",
+      "id": "7f44eb56-fbc5-4e11-9068-c0ea76b1501f"
+    },
+    {
+      "title": "中央考核巡查组要看材料被告知“领导都出门了”，四川遂宁通报",
+      "summary": "澎湃新闻 - 中央考核巡查组要看材料被告知“领导都出门了”，四川遂宁通报",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34742772",
+      "source": "thepaper",
+      "hot_score": 0.14387200764133484,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843252+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843270+00:00",
+      "id": "1a72ed1a-b6b2-4940-9481-a3e4011f3777"
+    },
+    {
+      "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
+      "summary": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
+      "url": "https://www.v2ex.com/t/1265904",
+      "source": "v2ex",
+      "hot_score": 0.14327502835651604,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:13.135356+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "V2EX",
+        "claude"
+      ],
+      "fetched_at": "2026-12-20T00:23:13.135358+00:00",
+      "id": "9f6e4f69-d079-4fd8-beae-74e86aa0f895"
+    },
+    {
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "summary": "154 points | 80 comments",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "source": "hackernews",
+      "hot_score": 0.13897677750582052,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722630+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722634+00:00",
+      "id": "fe4a48ba-ffd6-4dd8-8d4c-e64a6c01dc25"
+    },
+    {
+      "title": "言短意长丨要求学生直播带货到晚上10点？教学改革不能跑偏",
+      "summary": "澎湃新闻 - 言短意长丨要求学生直播带货到晚上10点？教学改革不能跑偏",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34734335",
+      "source": "thepaper",
+      "hot_score": 0.13670825622350904,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843319+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843323+00:00",
+      "id": "055a475f-5d37-4b63-a0e9-35378114188a"
+    },
+    {
+      "title": "四人共有资产被按一人独有拍卖：三级法院不纠错，检察院介入后重审",
+      "summary": "澎湃新闻 - 四人共有资产被按一人独有拍卖：三级法院不纠错，检察院介入后重审",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34739057",
+      "source": "thepaper",
+      "hot_score": 0.13432033908423377,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843297+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843300+00:00",
+      "id": "e76f2a13-41bb-4199-8b72-d675b5e8713b"
+    },
+    {
+      "title": "AlDente 限制充电上限，在 2026 是否仍然有使用价值",
+      "summary": "仅仅从电池健康角度，锂电池最理想 SOC 应该是 50%附近，而不是 20%~80%这个宽幅区间\r\n类比电动汽车，我的特斯拉限额最低是 50%的而不是 80%\r\n苹果虽然今年开放了限制，但 80%还是",
+      "url": "https://www.v2ex.com/t/1265912",
+      "source": "v2ex",
+      "hot_score": 0.1313354426601397,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:13.135365+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "V2EX",
+        "apple"
+      ],
+      "fetched_at": "2026-12-20T00:23:13.135368+00:00",
+      "id": "e40e316e-312b-4d3c-8813-40e9c7c02dfb"
+    },
+    {
+      "title": "泸州花坛藏尸案被告人陈某芬提起上诉，被害人儿子：二审即将开庭，正在赶往泸州",
+      "summary": "澎湃新闻 - 泸州花坛藏尸案被告人陈某芬提起上诉，被害人儿子：二审即将开庭，正在赶往泸州",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34740990",
+      "source": "thepaper",
+      "hot_score": 0.12894752552086444,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843441+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843443+00:00",
+      "id": "91586a83-533c-491f-8eec-9c74a3483083"
+    },
+    {
+      "title": "What code looks like when you're blind",
+      "summary": "168 points | 23 comments",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "source": "hackernews",
+      "hot_score": 0.12858933794997313,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722567+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722572+00:00",
+      "id": "a86dda38-32df-4421-af6e-b18f2edd9f2e"
+    },
+    {
+      "title": "City Wikis could make the internet kinda fun again",
+      "summary": "137 points | 39 comments",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "source": "hackernews",
+      "hot_score": 0.11211270968897379,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722585+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722614+00:00",
+      "id": "f0da2608-fe5c-46a5-8adb-c84cd86fe25e"
+    },
+    {
+      "title": "最前“研”｜二手存储产品价格普遍回落，服务器内存最高跌五成",
+      "summary": "澎湃新闻 - 最前“研”｜二手存储产品价格普遍回落，服务器内存最高跌五成",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34646676",
+      "source": "thepaper",
+      "hot_score": 0.10805325055220584,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843415+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843417+00:00",
+      "id": "f9b39291-f362-437d-9a6a-51320a5e4eb4"
+    },
+    {
+      "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+      "summary": "138 points | 18 comments",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+      "source": "hackernews",
+      "hot_score": 0.10530714584203928,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.723024+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.723026+00:00",
+      "id": "89d0d7c4-b8a6-4281-b91d-c6857edd4cf2"
+    },
+    {
+      "title": "城事｜新一轮暴雪：全国气温持续偏低，湖北预报图冻成“黑紫”",
+      "summary": "澎湃新闻 - 城事｜新一轮暴雪：全国气温持续偏低，湖北预报图冻成“黑紫”",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34731690",
+      "source": "thepaper",
+      "hot_score": 0.10268043698883648,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843447+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843449+00:00",
+      "id": "9d49c41b-42bc-4dc2-baf3-170588b8e213"
+    },
+    {
+      "title": "停赛10场、罚款10万元！CBA重罚陈广川",
+      "summary": "澎湃新闻 - 停赛10场、罚款10万元！CBA重罚陈广川",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34743873",
+      "source": "thepaper",
+      "hot_score": 0.10088949913438004,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843341+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843343+00:00",
+      "id": "dd4ea968-c5e7-48d7-8fc4-4e4679de81d5"
+    },
+    {
+      "title": "言短意长｜大学生如何得体处置“突发事件”",
+      "summary": "澎湃新闻 - 言短意长｜大学生如何得体处置“突发事件”",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34740897",
+      "source": "thepaper",
+      "hot_score": 0.09909856127992359,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843356+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843358+00:00",
+      "id": "63ec43f7-c53c-428b-9932-7590eaaf55e6"
+    },
+    {
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "summary": "123 points | 28 comments",
+      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "source": "hackernews",
+      "hot_score": 0.09814339442421348,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722950+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722952+00:00",
+      "id": "4c4c533c-c0a6-47a0-be42-7ee11ed3075b"
+    },
+    {
+      "title": "Can you prove why your AI declined a customer?",
+      "summary": "If your product uses AI to make a decision about a person, write down why it made that decision at...",
+      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+      "source": "devto",
+      "hot_score": 0.09671064414064832,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742718+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnxzmhdp0mtr1rfbc3gxs.png",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "discuss",
+        "ai"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742721+00:00",
+      "id": "a5cffce7-4a7f-4dfc-9b0a-77ea57d3d797"
+    },
+    {
+      "title": "Brilliant computer chip Diné weaving",
+      "summary": "124 points | 17 comments",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "source": "hackernews",
+      "hot_score": 0.09491970628619188,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722726+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722730+00:00",
+      "id": "64708e07-d2b3-4de7-a9b8-c976e35e4004"
+    },
+    {
+      "title": "Notes from atop the A.I. summit",
+      "summary": "107 points | 49 comments",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "source": "hackernews",
+      "hot_score": 0.09420333114440928,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722671+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722676+00:00",
+      "id": "677c79f5-277d-45f1-8a69-4aa2f92319b6"
+    },
+    {
+      "title": "ADHD Simulator",
+      "summary": "101 points | 54 comments",
+      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+      "source": "hackernews",
+      "hot_score": 0.09169601814817026,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722751+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722755+00:00",
+      "id": "31be4c13-c184-4df3-96a1-6734d2c1945c"
+    },
+    {
+      "title": "儿童被男子抱着踩调料台，门店怀疑是策划",
+      "summary": "澎湃新闻 - 儿童被男子抱着踩调料台，门店怀疑是策划",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34731918",
+      "source": "thepaper",
+      "hot_score": 0.09014387200764133,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843389+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843391+00:00",
+      "id": "01cd9694-ae3d-4086-8145-3204a19c2292"
+    },
+    {
+      "title": "专访｜被喊“大喜”的金晨：内心向往安静，这点跟杨昭很像",
+      "summary": "澎湃新闻 - 专访｜被喊“大喜”的金晨：内心向往安静，这点跟杨昭很像",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34730538",
+      "source": "thepaper",
+      "hot_score": 0.08894991343800371,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843396+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843398+00:00",
+      "id": "8510b6cd-5607-407b-bdcf-d7296ee4ca3e"
+    },
+    {
+      "title": "PureDarwin 2026.12: A Fresh Start",
+      "summary": "112 points | 15 comments",
+      "url": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
+      "source": "hackernews",
+      "hot_score": 0.08560682944301833,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.723079+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.723081+00:00",
+      "id": "6840490d-eec9-4cd2-9600-d3ac96801e49"
+    },
+    {
+      "title": "Lisperati 1000 DIY handheld computer (2021)",
+      "summary": "108 points | 18 comments",
+      "url": "https://github.com/drcode/lisperati-1000-diy",
+      "source": "hackernews",
+      "hot_score": 0.08381589158856187,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722905+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722909+00:00",
+      "id": "47450a80-4771-4871-a4d8-33605141e394"
+    },
+    {
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "summary": "95 points | 33 comments",
+      "url": "https://github.com/marcoarment/flame",
+      "source": "hackernews",
+      "hot_score": 0.0798758283087577,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722689+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722694+00:00",
+      "id": "08f6912a-d3ed-4886-b45f-d57e23a4798f"
+    },
+    {
+      "title": "Is This a Pigeon? (×300)",
+      "summary": "102 points | 16 comments",
+      "url": "https://johnlian.net/posts/wingdex/",
+      "source": "hackernews",
+      "hot_score": 0.07880126559608382,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.723037+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.723038+00:00",
+      "id": "f1f8a1ba-bf7d-442a-b3a8-5b8311a9106f"
+    },
+    {
+      "title": "Low Tech Webring Directory (2025)",
+      "summary": "86 points | 25 comments",
+      "url": "https://emreed.net/LowTech_Directory",
+      "source": "hackernews",
+      "hot_score": 0.07056295146558414,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722894+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722897+00:00",
+      "id": "4fe02cf1-39b5-4b5c-b234-a1441c935474"
+    },
+    {
+      "title": "The Microverdi is Europe's tiny and cheap answer to the Slate Truck",
+      "summary": "64 points | 60 comments",
+      "url": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
+      "source": "hackernews",
+      "hot_score": 0.06733926332756253,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722978+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722981+00:00",
+      "id": "5e897701-db88-453e-806a-03a6b3fe30b5"
+    },
+    {
+      "title": "CPM - A Cargo Like Build Tool For C",
+      "summary": "CPM stands for C Projects Manager.  Link to repo Link to Tutorial  I tried my best to understand and...",
+      "url": "https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml",
+      "source": "devto",
+      "hot_score": 0.06447376276043222,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742644+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "showdev",
+        "rust"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742663+00:00",
+      "id": "ddc69582-b59b-4357-8380-dc9f7db5dbdb"
+    },
+    {
+      "title": "I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict",
+      "summary": "Hello 👋!   So there I was, staring at Python 3.15's brand new native frozendict, feeling that...",
+      "url": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m",
+      "source": "devto",
+      "hot_score": 0.06447376276043222,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742880+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqps9702zkqw95qwouy6p.jpeg",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "python",
+        "javascript"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742883+00:00",
+      "id": "33f6011f-dbe6-4ed1-a87c-7f9bc336c11f"
+    },
+    {
+      "title": "The law of leaky abstractions (2002)",
+      "summary": "77 points | 22 comments",
+      "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+      "source": "hackernews",
+      "hot_score": 0.06304101247686705,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722850+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722853+00:00",
+      "id": "154c4c96-4c90-42cf-8d39-45ecc5527e25"
+    },
+    {
+      "title": "每周新闻排行",
+      "summary": "新浪热点 - 每周新闻排行",
+      "url": "https://news.sina.com.cn/hotnews/index_weekly.shtml",
+      "source": "sina",
+      "hot_score": 0.059697928481881685,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:09.760321+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "新浪",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:09.760336+00:00",
+      "id": "c3d10b11-0e25-4fe4-8b34-f59ce0fb4205"
+    },
+    {
+      "title": "清朗网络行动",
+      "summary": "钛媒体热点 - 清朗网络行动",
+      "url": "https://www.tmtpost.com/tag/topic/5982474",
+      "source": "tmtpost",
+      "hot_score": 0.059697928481881685,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:28.542984+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "钛媒体",
+        "科技"
+      ],
+      "fetched_at": "2026-12-20T00:23:28.543002+00:00",
+      "id": "6ba51398-cf01-4196-bf1a-e957720604f1"
+    },
+    {
+      "title": "2.4稻妻终极隐藏任务「蒲公英的归宿」【共三篇，本篇为其三】",
+      "summary": "各位旅行者大家好，这里是决定发完这篇立马闭眼睡觉已经顶不住了的FTFuture 本篇为大家带来的是最后一篇藏得非常深的稻妻隐藏任务——「蒲公英的归宿」，这个任务在前面做完「顶替者的",
+      "url": "https://www.miyoushe.com/ys/article/14348942",
+      "source": "miyoushe",
+      "hot_score": 0.059697928481881685,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511333+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511353+00:00",
+      "id": "141d5434-73b9-4171-b41f-d87411ae7f90"
+    },
+    {
+      "title": "每周新闻排行",
+      "summary": "新浪热点 - 每周新闻排行",
+      "url": "http://news.sina.com.cn/hotnews/index_weekly.shtml",
+      "source": "sina",
+      "hot_score": 0.05910094919706286,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:09.760356+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "新浪",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:09.760359+00:00",
+      "id": "60eca8d5-7646-46ee-8524-58730757e5c3"
+    },
+    {
+      "title": "ENGLISH",
+      "summary": "钛媒体热点 - ENGLISH",
+      "url": "https://en.tmtpost.com/",
+      "source": "tmtpost",
+      "hot_score": 0.05910094919706286,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:28.543027+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "钛媒体",
+        "科技"
+      ],
+      "fetched_at": "2026-12-20T00:23:28.543031+00:00",
+      "id": "26e6a9b2-66e2-44e7-a82c-684f65501054"
+    },
+    {
+      "title": "「魔药研析」阶段1+2 魔药选择、阵容推荐 攻略合集",
+      "summary": "收集&文案：绢旗 ┏ 本帖包含以下内容 前置任务，魔药分析 阵容搭配，实战视频 低练全金，试用全银 ┛  啊哈哈哈哈，魔药研析来咯！ 这活动都开了，怎么不打啊？ 绢旗，大伙都不",
+      "url": "https://www.miyoushe.com/ys/article/14430398",
+      "source": "miyoushe",
+      "hot_score": 0.05910094919706286,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511381+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511384+00:00",
+      "id": "32c1a7c5-35ae-40e2-9367-b41b56910799"
+    },
+    {
+      "title": "更多视频新闻&gt;&gt;",
+      "summary": "新浪热点 - 更多视频新闻&gt;&gt;",
+      "url": "http://video.sina.com.cn/news/",
+      "source": "sina",
+      "hot_score": 0.05850396991224405,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:09.760366+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "新浪",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:09.760368+00:00",
+      "id": "ac05ebfd-dd1b-4e35-9034-b6b91f392fda"
+    },
+    {
+      "title": "钛媒体创投家",
+      "summary": "钛媒体热点 - 钛媒体创投家",
+      "url": "https://www.tmtpost.com/tag/topic/6124710",
+      "source": "tmtpost",
+      "hot_score": 0.05850396991224405,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:28.543038+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "钛媒体",
+        "科技"
+      ],
+      "fetched_at": "2026-12-20T00:23:28.543040+00:00",
+      "id": "05e19e33-77f5-4247-8d1c-6ff5cea0619b"
+    },
+    {
+      "title": "云堇先生 | 机制解析、阵容搭配、养成材料 攻略合集",
+      "summary": "文案&收集：安井  ┏ 本帖包含以下云堇相关内容 基础信息 推荐攻略 养成材料收集   ┛ 吾友，汝尝闻云堇先生呼? 吾等生于世，即使举世之人知先生之美也。先生之明眸",
+      "url": "https://www.miyoushe.com/ys/article/14296914",
+      "source": "miyoushe",
+      "hot_score": 0.05850396991224405,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511394+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511398+00:00",
+      "id": "327b7661-6b50-4c16-92a3-d5aa1db9b07c"
+    },
+    {
+      "title": "更多图片&gt;&gt;",
+      "summary": "新浪热点 - 更多图片&gt;&gt;",
+      "url": "http://news.sina.com.cn/photo/",
+      "source": "sina",
+      "hot_score": 0.05790699062742522,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:09.760373+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "新浪",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:09.760375+00:00",
+      "id": "9077d378-ae30-440e-b190-8652f6f79512"
+    },
+    {
+      "title": "创投家CLUB投资机构库",
+      "summary": "钛媒体热点 - 创投家CLUB投资机构库",
+      "url": "https://www.tmtpost.com/tmtclub",
+      "source": "tmtpost",
+      "hot_score": 0.05790699062742522,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:28.543046+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "钛媒体",
+        "科技"
+      ],
+      "fetched_at": "2026-12-20T00:23:28.543048+00:00",
+      "id": "0ac026fb-8244-4da9-bd52-6502a05f89b6"
+    },
+    {
+      "title": "【2.4新增】稻妻隐藏世界任务「特别的御神签」，多天任务！",
+      "summary": "UID130468275 hello~大家好，这里是“七休”呀，2.4版本更新有几天了，新地图渊下宫不少肝帝已经满探索了，除了渊下宫残魂隐藏任务，稻妻和璃月也分别新增了隐藏的世界任务，这些世界",
+      "url": "https://www.miyoushe.com/ys/article/14389249",
+      "source": "miyoushe",
+      "hot_score": 0.05790699062742522,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511406+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511409+00:00",
+      "id": "d20e86dd-36f7-4426-ab4b-ff1923f93afb"
+    },
+    {
+      "title": "更多国内新闻&gt;&gt;",
+      "summary": "新浪热点 - 更多国内新闻&gt;&gt;",
+      "url": "http://news.sina.com.cn/china/",
+      "source": "sina",
+      "hot_score": 0.05731001134260641,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:09.760379+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "新浪",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:09.760382+00:00",
+      "id": "5a3a1321-c0e9-4360-884f-90796cdb8846"
+    },
+    {
+      "title": "“世界硅王”遭立案调查，2000亿“协鑫系”面临大考",
+      "summary": "钛媒体热点 - “世界硅王”遭立案调查，2000亿“协鑫系”面临大考",
+      "url": "https://www.tmtpost.com/8244937.html",
+      "source": "tmtpost",
+      "hot_score": 0.05731001134260641,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:28.543053+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "钛媒体",
+        "科技"
+      ],
+      "fetched_at": "2026-12-20T00:23:28.543055+00:00",
+      "id": "60c3f8fa-5bc2-4365-90d0-5acc58eb1311"
+    },
+    {
+      "title": "【V2.4攻略】#探索解谜#声望任务《食莲者》",
+      "summary": "大家好我是kk～UID169369934，本期攻略是世界任务《常世入口》的后续任务《食莲者》 《常世入口》详见攻略《白夜国晨昏记》 [链接] ▪前往【蛇心之地】图示位置 ※常夜状态",
+      "url": "https://www.miyoushe.com/ys/article/14332486",
+      "source": "miyoushe",
+      "hot_score": 0.05731001134260641,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511416+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511422+00:00",
+      "id": "6dc82fa1-9119-47bb-b62e-5fc291afc20b"
+    },
+    {
+      "title": "更多国际新闻&gt;&gt;",
+      "summary": "新浪热点 - 更多国际新闻&gt;&gt;",
+      "url": "http://news.sina.com.cn/world/",
+      "source": "sina",
+      "hot_score": 0.0567130320577876,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:09.760386+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "新浪",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:09.760389+00:00",
+      "id": "b2148868-0eee-45a7-aff3-015e9b492c39"
+    },
+    {
+      "title": "魔药研析攻略（目前更新无练度打法）",
+      "summary": "魔药研析 请不要在他人攻略下刷我和我的攻略，万分感谢。 UID：101777931 第一期：尘封的荒墟 [链接] 第二期：锁顿的废城 [链接]第三期：郁闭的孤垒 [链接] 个人小活动： [链接]",
+      "url": "https://www.miyoushe.com/ys/article/14289431",
+      "source": "miyoushe",
+      "hot_score": 0.0567130320577876,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511431+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511434+00:00",
+      "id": "0133744f-2794-4e8f-a900-4ac1c9c2925e"
+    },
+    {
+      "title": "更多社会新闻&gt;&gt;",
+      "summary": "新浪热点 - 更多社会新闻&gt;&gt;",
+      "url": "http://news.sina.com.cn/society/",
+      "source": "sina",
+      "hot_score": 0.05611605277296877,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:09.760394+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "新浪",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:09.760396+00:00",
+      "id": "7054cc44-ecab-4f00-ba0c-4647c143774a"
+    },
+    {
+      "title": "2.4稻妻终极隐藏任务「终末番的任务」【共三篇，本篇为其一】",
+      "summary": "各位旅行者大家好，这里是又通宵爆肝的FTFuture 本篇给大家带来的是一个藏得非常深的稻妻隐藏任务——「终末番的任务」，这个任务的前置条件就是完成鸣神大社「诡谲的御神签",
+      "url": "https://www.miyoushe.com/ys/article/14340645",
+      "source": "miyoushe",
+      "hot_score": 0.05611605277296877,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511461+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511465+00:00",
+      "id": "ed18908c-b870-4142-82c1-42c9cff6b7b6"
+    },
+    {
+      "title": "更多体育新闻&gt;&gt;",
+      "summary": "新浪热点 - 更多体育新闻&gt;&gt;",
+      "url": "http://sports.sina.com.cn/",
+      "source": "sina",
+      "hot_score": 0.05551907348814996,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:09.760403+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "新浪",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:09.760405+00:00",
+      "id": "51508b07-fb21-462c-82fc-5a506831122c"
+    },
+    {
+      "title": "创新药这一年：千亿美元BD换轨，地缘“噪声”倒逼能力型出海",
+      "summary": "钛媒体热点 - 创新药这一年：千亿美元BD换轨，地缘“噪声”倒逼能力型出海",
+      "url": "https://www.tmtpost.com/8244613.html",
+      "source": "tmtpost",
+      "hot_score": 0.05551907348814996,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:28.543078+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "钛媒体",
+        "科技"
+      ],
+      "fetched_at": "2026-12-20T00:23:28.543080+00:00",
+      "id": "42ddfba5-9eeb-47c7-b36c-20b66d479594"
+    },
+    {
+      "title": "隐藏任务「特别的御神签」（共需4天完成，已完结）",
+      "summary": "各位旅行者大家好呀，这里是睡了一觉继续开肝的FTFuture 本篇为大家带来的是隐藏世界任务「特别的御神签」，本任务是一个需要四天（现实时间）来完成的连续任务，各位从触发任",
+      "url": "https://www.miyoushe.com/ys/article/14241427",
+      "source": "miyoushe",
+      "hot_score": 0.05551907348814996,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511479+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511482+00:00",
+      "id": "f07ad4aa-79b5-4475-bfb3-668f44fce656"
+    },
+    {
+      "title": "更多财经新闻&gt;&gt;",
+      "summary": "新浪热点 - 更多财经新闻&gt;&gt;",
+      "url": "http://finance.sina.com.cn",
+      "source": "sina",
+      "hot_score": 0.05492209420333115,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:09.760411+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "新浪",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:09.760413+00:00",
+      "id": "350ad8c0-895d-4f0a-b0ce-c7f2bcb2be69"
+    },
+    {
+      "title": "【V2.4攻略】#探索解密#【稻妻隐藏世界任务】特别的御神签",
+      "summary": "UID 100499765 旅行者们好啊！这里是一线攻略作者：猫冬。 本篇文章将为大家带来稻妻隐藏世界任务：「特别的御神签」的攻略流程… tip：在做完前置任务，满足触发条件后，先去鸣神大社解",
+      "url": "https://www.miyoushe.com/ys/article/14232900",
+      "source": "miyoushe",
+      "hot_score": 0.05492209420333115,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511489+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511492+00:00",
+      "id": "dc79f70c-3bfa-4195-868f-c560ef9c6780"
+    },
+    {
+      "title": "更多娱乐新闻&gt;&gt;",
+      "summary": "新浪热点 - 更多娱乐新闻&gt;&gt;",
+      "url": "http://ent.sina.com.cn",
+      "source": "sina",
+      "hot_score": 0.05432511491851233,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:09.760417+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "新浪",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:09.760419+00:00",
+      "id": "89c93903-a5d2-432a-8eeb-b1d1741b1b82"
+    },
+    {
+      "title": "渊下宫世界任务/解谜/宝箱/键纹收集【查缺补漏·建议收藏】",
+      "summary": "文本&收集：雨鸠鸠 ┏ 本帖包含渊下宫以下内容： 世界任务系列流程 隐藏成就达成条件 键纹全收集点位 宝箱点位全收集 ┛   各位旅行者大家好呀！随着2.4版本的开放我们终于——不长",
+      "url": "https://www.miyoushe.com/ys/article/14423237",
+      "source": "miyoushe",
+      "hot_score": 0.05432511491851233,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511498+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511500+00:00",
+      "id": "432487dd-5af2-42cd-97ef-58478a8560bb"
+    },
+    {
+      "title": "更多科技新闻&gt;&gt;",
+      "summary": "新浪热点 - 更多科技新闻&gt;&gt;",
+      "url": "http://tech.sina.com.cn",
+      "source": "sina",
+      "hot_score": 0.05372813563369351,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:09.760423+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "新浪",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:09.760425+00:00",
+      "id": "0947f819-1fe3-4e9f-bdf0-54d4e2016a51"
+    },
+    {
+      "title": "从可选到必选，液冷正在改写数据中心建设逻辑丨ToB产业观察",
+      "summary": "钛媒体热点 - 从可选到必选，液冷正在改写数据中心建设逻辑丨ToB产业观察",
+      "url": "https://www.tmtpost.com/8244443.html",
+      "source": "tmtpost",
+      "hot_score": 0.05372813563369351,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:28.543098+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "钛媒体",
+        "科技"
+      ],
+      "fetched_at": "2026-12-20T00:23:28.543100+00:00",
+      "id": "b7d8436c-4a0b-4ecf-b39b-2cf32a138485"
+    },
+    {
+      "title": "【剧情秘境】鸣海栖霞洞天，6个隐藏宝箱全位置！",
+      "summary": "UID130468275 hello~大家好，这里是“七休”呀，本次带来的是【魔神任务·第一幕·风起鹤归】中的「秘境」鸣海栖霞洞天，全宝箱获取攻略！（建议在秘境内使用元素视野，可清楚查看到宝箱）。",
+      "url": "https://www.miyoushe.com/ys/article/14160179",
+      "source": "miyoushe",
+      "hot_score": 0.05372813563369351,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511505+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511507+00:00",
+      "id": "fbc5d488-4514-42d2-879d-94326b110a9f"
+    },
+    {
+      "title": "更多军事新闻&gt;&gt;",
+      "summary": "新浪热点 - 更多军事新闻&gt;&gt;",
+      "url": "http://mil.news.sina.com.cn",
+      "source": "sina",
+      "hot_score": 0.05313115634887469,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:09.760430+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "新浪",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:09.760432+00:00",
+      "id": "e412560a-9968-47e9-9b9e-93cc87087f7f"
+    },
+    {
+      "title": "2.4攻略合集 甘雨、钟离、申鹤、云堇、渊下宫【建议收藏】",
+      "summary": "旅行者们大家好呀，盼望着~盼望着~2.4终于来了！快进到：这2.4我一分钟都待不下去了（不是）咳咳，我们还是脚踏实地，开始2.4版本的新冒险吧！ 本篇是2.4版本全周期攻略合集，包含新",
+      "url": "https://www.miyoushe.com/ys/article/14190959",
+      "source": "miyoushe",
+      "hot_score": 0.05313115634887469,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511512+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511513+00:00",
+      "id": "7d961fa3-2ad7-492b-8ed5-cbb475d59073"
+    },
+    {
+      "title": "【V2.4攻略】#探索解谜# 2.4版本新增世界任务合集导航",
+      "summary": "各位旅行者大家好，这里是肝完以后神清气爽的FTFuture 2.4版本渊下宫的世界任务已经全部更新完了，今天如约给大家把导航合集做出来，便于各位旅行者查漏补缺，感谢大",
+      "url": "https://www.miyoushe.com/ys/article/14315075",
+      "source": "miyoushe",
+      "hot_score": 0.05253417706405588,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511518+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511520+00:00",
+      "id": "8ebc6153-c423-4143-9d8b-d6e72533db77"
+    },
+    {
+      "title": "华谊兄弟走到退市边缘：8年亏掉85亿，股价跌破1元",
+      "summary": "钛媒体热点 - 华谊兄弟走到退市边缘：8年亏掉85亿，股价跌破1元",
+      "url": "https://www.tmtpost.com/8244626.html",
+      "source": "tmtpost",
+      "hot_score": 0.05193719777923706,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:28.543120+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "钛媒体",
+        "科技"
+      ],
+      "fetched_at": "2026-12-20T00:23:28.543123+00:00",
+      "id": "26b0bbf7-eb32-40cd-8d35-8163f0f6c066"
+    },
+    {
+      "title": "【V2.4攻略】#角色攻略#云堇先生机制/养成/就业全解析",
+      "summary": "UID：102877935 同学们早上中午晚上好！！我是为真爱肝攻略的绢旗！欢迎来到我的白垩小课堂05，请大家自己找位置坐下，前排不要留空位哦！ 同学们，云堇真是太好看了！以至于这次绢旗写",
+      "url": "https://www.miyoushe.com/ys/article/14168921",
+      "source": "miyoushe",
+      "hot_score": 0.05193719777923706,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511525+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511527+00:00",
+      "id": "b353e8a6-68e7-4b8d-8886-7831a3fd5604"
+    },
+    {
+      "title": "渊下宫185个宝箱收集攻略，快上号",
+      "summary": "大家大家，今天来捡宝箱 视频流程：点我看渊下宫全宝箱点位 1-19 狭间之街 20-55 大日御舆 56-92 [图片",
+      "url": "https://www.miyoushe.com/ys/article/14294558",
+      "source": "miyoushe",
+      "hot_score": 0.05134021849441824,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511532+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511534+00:00",
+      "id": "990eef95-e779-4ad4-bbb8-7c8d2b5524b6"
+    },
+    {
+      "title": "【V2.4攻略】#探索解谜#食莲者（附密室解谜，华丽宝箱）",
+      "summary": "大家好，这里的抓马特鸡。本篇文章将为大家带来渊下宫世界任务——食莲者的攻略。 ※ 本攻略按【任务介绍】→【任务奖励】→【任务触发条件】→【任务流程】的顺序进行编写，【任务流程】中需要解谜或者值",
+      "url": "https://www.miyoushe.com/ys/article/14206901",
+      "source": "miyoushe",
+      "hot_score": 0.05074323920959943,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511539+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511540+00:00",
+      "id": "5ee5bacb-50a6-45cd-89a1-83f9b2487600"
+    },
+    {
+      "title": "从赛马到攥拳：大厂AI组织一年大换位",
+      "summary": "钛媒体热点 - 从赛马到攥拳：大厂AI组织一年大换位",
+      "url": "https://www.tmtpost.com/8239706.html",
+      "source": "tmtpost",
+      "hot_score": 0.05014625992478061,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:28.543141+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "钛媒体",
+        "科技"
+      ],
+      "fetched_at": "2026-12-20T00:23:28.543143+00:00",
+      "id": "56e6b888-1447-462f-955f-e97f00e8e623"
+    },
+    {
+      "title": "全键纹宝箱（共19个）",
+      "summary": "所有点位如图，能够正好把键纹用光 如果只剩几个可以看我下面说的所需键纹来排查 狭间之街 1，在白天模式，从北边的传送点飞过来就可以看到了，在墙和柱子上 交付1号和4号两个键纹，即可解锁 [图",
+      "url": "https://www.miyoushe.com/ys/article/14457584",
+      "source": "miyoushe",
+      "hot_score": 0.05014625992478061,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511546+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511548+00:00",
+      "id": "c8866739-a9ac-4685-8d5a-ef212211ff0a"
+    },
+    {
+      "title": "「云堇」角色机制、配装推荐、辅助能力分析",
+      "summary": "2.4版本新登场的辅助角色「云堇」已经开放获取途径了，有入手打算的小伙伴不妨来看看她的内容介绍及分析吧~ ▌角色机制 云堇主要依靠开启元素爆发后给每个角色赋予30层的「飞云旗",
+      "url": "https://www.miyoushe.com/ys/article/14159567",
+      "source": "miyoushe",
+      "hot_score": 0.04954928063996179,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511553+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511555+00:00",
+      "id": "fcc26b69-b4f9-4362-a397-59e1978124d6"
+    },
+    {
+      "title": "【一图流】申鹤·角色指南",
+      "summary": "这里是阿斯盖特，这一次是申鹤的角色指南，长图之后还有内容补充和角色培养材料图表！ 角色培养材料图表： 关于天赋 天赋加点的顺序推荐元素战技（天赋2）＞元素爆发（天赋3）＞普攻",
+      "url": "https://www.miyoushe.com/ys/article/14166190",
+      "source": "miyoushe",
+      "hot_score": 0.04895230135514298,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511561+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511562+00:00",
+      "id": "506a0c57-90d0-4a9f-8e85-2a9f5b1236ed"
+    },
+    {
+      "title": "2026年中国十大科技人物：全球竞争中的产业选择",
+      "summary": "钛媒体热点 - 2026年中国十大科技人物：全球竞争中的产业选择",
+      "url": "https://www.tmtpost.com/8244156.html",
+      "source": "tmtpost",
+      "hot_score": 0.04835532207032416,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:28.543162+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "钛媒体",
+        "科技"
+      ],
+      "fetched_at": "2026-12-20T00:23:28.543164+00:00",
+      "id": "209316ae-3484-40a8-83a8-a8b242b90ac6"
+    },
+    {
+      "title": "「攻略周刊·套娃篇」2.4攻略速报，申鹤、魈、云堇攻略合集",
+      "summary": "制作：绢旗 欸嘿欸嘿同学们好啊！欢迎来到攻略周刊的2.4套娃篇~ 渊下宫地形真的好复杂啊，任务量也多到头皮发麻，旗某人差点都要被绕晕了，但是好玩也是真的好玩，开始越来越期待以后的地图了呢~",
+      "url": "https://www.miyoushe.com/ys/article/14423367",
+      "source": "miyoushe",
+      "hot_score": 0.04835532207032416,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511569+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511571+00:00",
+      "id": "7335ba96-513d-41f5-94e9-15b460ded85b"
+    },
+    {
+      "title": "【V2.4攻略】#角色攻略#角色养成素材全解——申鹤",
+      "summary": "UID：100298809 我名申鹤，命格孤煞，易伤身边人。若你不畏惧与我同行…很好，就请伸出手来吧。 -前言- 旅行者们好呀~ 这里是友人A，我将不定时为大家分享一位角色的培养攻略。其中包",
+      "url": "https://www.miyoushe.com/ys/article/14165323",
+      "source": "miyoushe",
+      "hot_score": 0.047758342785505344,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511576+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511578+00:00",
+      "id": "8de4a362-92d8-45ce-9c03-7e0f02b414c3"
+    },
+    {
+      "title": "日本各界持续发声批评新“安保三文件”",
+      "summary": "澎湃新闻 - 日本各界持续发声批评新“安保三文件”",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34742699",
+      "source": "thepaper",
+      "hot_score": 0.047161363500686525,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843421+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843423+00:00",
+      "id": "70936f36-b6de-4c1e-9479-cac5ddee4462"
+    },
+    {
+      "title": "魔药研析攻略 第二期",
+      "summary": "魔药研析攻略第二期——锁顿的废城，更新了低练度拿原石攻略 后续会更新普通练度满分攻略（大概咕） 请不要在其他攻略贴中提到我，讨论贴，推荐贴等请随意，非常感谢。 第一期： [链接]第三期：郁闭的孤垒 [",
+      "url": "https://www.miyoushe.com/ys/article/14382940",
+      "source": "miyoushe",
+      "hot_score": 0.047161363500686525,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511583+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511585+00:00",
+      "id": "6d8ea4d0-7332-4721-8efe-14fb7642d927"
+    },
+    {
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "summary": "62 points | 7 comments",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "source": "hackernews",
+      "hot_score": 0.046922571786758994,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722866+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722868+00:00",
+      "id": "606ac45f-3135-4942-8406-86458af33b18"
+    },
+    {
+      "title": "从Token消耗到算力回报，全球金融业的平安样本",
+      "summary": "钛媒体热点 - 从Token消耗到算力回报，全球金融业的平安样本",
+      "url": "https://www.tmtpost.com/8242567.html",
+      "source": "tmtpost",
+      "hot_score": 0.04656438421586771,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:28.543182+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "钛媒体",
+        "科技"
+      ],
+      "fetched_at": "2026-12-20T00:23:28.543184+00:00",
+      "id": "27b85e28-8fe3-4697-a4a7-a9f2a6a186ee"
+    },
+    {
+      "title": "【西风驿站】v2.4攻略#宝箱攻略#渊下宫·键纹·使用点位",
+      "summary": "–––––––「共有19个键纹使用点」––––––– ––––––––––「快捷路线图」–––––––––– –––––––––「特殊：世界任务",
+      "url": "https://www.miyoushe.com/ys/article/14300766",
+      "source": "miyoushe",
+      "hot_score": 0.04656438421586771,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511614+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511617+00:00",
+      "id": "6dab0905-4e26-4f97-bc69-c2baa3465643"
+    },
+    {
+      "title": "魈 | 操作手法、阵容搭配、素材收集、武器选择 攻略合集",
+      "summary": "文本&收集：轩瑄丶一步一天坑 ┏ 本帖包含以下内容： 角色攻略 武器选择 阵容搭配 素材收集 ┛ 一年盼一次，一次盼一年！魈，他终于来了！机会难得，一起来看看魈大人该怎么玩吧！ [",
+      "url": "https://www.miyoushe.com/ys/article/14297253",
+      "source": "miyoushe",
+      "hot_score": 0.045967404931048894,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511627+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511630+00:00",
+      "id": "f379ad3c-4f76-4c1b-bf86-c1396576e50d"
+    },
+    {
+      "title": "Disassembling a ThinkPad 220 from Japan",
+      "summary": "61 points | 6 comments",
+      "url": "https://justanotherelectronicsblog.com/?p=1331",
+      "source": "hackernews",
+      "hot_score": 0.04584800907408513,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722995+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722999+00:00",
+      "id": "0a6a3f14-b3fe-4e7a-b4b7-27378e394af9"
+    },
+    {
+      "title": "【观测枢】申鹤-数据、攻略、材料合集",
+      "summary": "食用目录   1.申鹤-wiki资料 2.申鹤-相关材料标点 3.申鹤-角色评测   1.申鹤-wiki资料（完整版戳这里） 角色简介 基础属性 角色突破 [图",
+      "url": "https://www.miyoushe.com/ys/article/14150338",
+      "source": "miyoushe",
+      "hot_score": 0.045370425646230075,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511637+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511640+00:00",
+      "id": "9982c006-c33a-46c7-a6dc-89e58b75a64c"
+    },
+    {
+      "title": "智识神工楚庆：当AI成为“新劳动者”，人类该当领导了",
+      "summary": "钛媒体热点 - 智识神工楚庆：当AI成为“新劳动者”，人类该当领导了",
+      "url": "https://www.tmtpost.com/8237098.html",
+      "source": "tmtpost",
+      "hot_score": 0.04477344636141126,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:28.543202+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "钛媒体",
+        "科技"
+      ],
+      "fetched_at": "2026-12-20T00:23:28.543204+00:00",
+      "id": "5a782a3c-ce4a-456a-8f82-ec76c5f4a704"
+    },
+    {
+      "title": "【V2.4攻略】#探索解谜#隐藏世界任务——食莲者",
+      "summary": "UID：100298809 Olah！旅行者们好呀~ 本次为大家带来渊下宫隐藏世界任务——食莲者的完成攻略，希望对大家有所帮助。 ▌接取条件 1.完成「白夜国晨昏记」——龙蛇洞宫试炼记 2.",
+      "url": "https://www.miyoushe.com/ys/article/14270013",
+      "source": "miyoushe",
+      "hot_score": 0.04477344636141126,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511648+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511651+00:00",
+      "id": "28637a11-4261-44d7-9094-7baa37ed45a1"
+    },
+    {
+      "title": "【一图流】云堇·角色指南",
+      "summary": "这里是阿斯盖特，这一次是云堇的角色指南，长图之后还有内容补充以及角色培养材料图表！ 【更新通知】本篇云堇的攻略已经停止翻新啦~楼主已经发布了新的云堇攻略帖子（点击下方连接直接跳转） [链接",
+      "url": "https://www.miyoushe.com/ys/article/14158324",
+      "source": "miyoushe",
+      "hot_score": 0.044176467076592445,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511656+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511659+00:00",
+      "id": "19f78437-a898-46ff-9f26-bbdf69245aa3"
+    },
+    {
+      "title": "【V2.4攻略】#魔药研析#第二阶段【锁顿的废城】详细攻略",
+      "summary": "UID130468275 hello~大家好，这里是“七休”呀，本期带来的是新活动【魔药研析】的第二阶段【锁顿的废城】详细攻略，第一阶段咕咕了~ [链接] 活动时间 2022/1/7 10",
+      "url": "https://www.miyoushe.com/ys/article/14369432",
+      "source": "miyoushe",
+      "hot_score": 0.043579487791773626,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511663+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511666+00:00",
+      "id": "b45dc292-d948-49d1-a6ac-22213f2015be"
+    },
+    {
+      "title": "When Does an MLflow Span End for a Streamed Response?",
+      "summary": "My synthetic response iterator threw after its first text event. The caller caught the error. The...",
+      "url": "https://dev.to/gde/when-does-an-mlflow-span-end-for-a-streamed-response-24ee",
+      "source": "devto",
+      "hot_score": 0.04298250850695481,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742772+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn5fzha69yvqsv3llaqvz.jpg",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "mlflow",
+        "observability"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742776+00:00",
+      "id": "d6ecb43a-7dc2-4616-9ab4-b8857ab74cf1"
+    },
+    {
+      "title": "Edge AI Daily 早报（12月18日）",
+      "summary": "钛媒体热点 - Edge AI Daily 早报（12月18日）",
+      "url": "https://www.tmtpost.com/8245130.html",
+      "source": "tmtpost",
+      "hot_score": 0.04298250850695481,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:28.543223+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "钛媒体",
+        "科技"
+      ],
+      "fetched_at": "2026-12-20T00:23:28.543225+00:00",
+      "id": "4410aeba-62ae-434e-ae94-b8aef3599f7a"
+    },
+    {
+      "title": "【V2.4攻略】#其他攻略#「魔药研析」低配队伍拿满奖励",
+      "summary": "UID 117284831 中午好，这里是余生，今天给大家带来新活动魔药研析的攻略 首先来给大家讲解一下活动规则，这个活动一共有三个关卡，每个关卡里面有四个阶段挑战，并且打完一个阶段挑战后",
+      "url": "https://www.miyoushe.com/ys/article/14296343",
+      "source": "miyoushe",
+      "hot_score": 0.04298250850695481,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511670+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511672+00:00",
+      "id": "ab6da094-bf23-49f9-a5fd-47dcb6a1849c"
+    },
+    {
+      "title": "【v2.4攻略】#角色攻略#《全角色参考面板》更新申鹤云堇",
+      "summary": "UID 101308382 在交流社区内经常会见到新手提问“我的xx毕业了吗”“xx属性怎么堆”诸如此类的问题，制作一份角色的参考面板，能够非常方便地解决这些疑问，帮助更多玩家制定奋斗目标。",
+      "url": "https://www.miyoushe.com/ys/article/14457345",
+      "source": "miyoushe",
+      "hot_score": 0.04238552922213599,
+      "category": "entertainment",
+      "published_at": "2026-12-20T00:23:57.511677+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "米游社",
+        "游戏"
+      ],
+      "fetched_at": "2026-12-20T00:23:57.511680+00:00",
+      "id": "8dd6c6a3-a12d-4358-be58-f848f57eb34a"
+    },
+    {
+      "title": "Beyond the Code: Revisiting Problem-Solving Fundamentals in the Age of AI",
+      "summary": "In my previous Advent of Code post, I shared some of the Python concepts and lessons I encountered...",
+      "url": "https://dev.to/necoz/beyond-the-code-revisiting-problem-solving-fundamentals-in-the-age-of-ai-57o9",
+      "source": "devto",
+      "hot_score": 0.04119157065249836,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742692+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs3a2lkt5uqkjn2uwpu63.jpg",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "devjournal",
+        "beginners"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742696+00:00",
+      "id": "240c3d6a-dfdf-488d-a781-9d1a6656a483"
+    },
+    {
+      "title": "Digital Watercolors Postcards",
+      "summary": "54 points | 6 comments",
+      "url": "https://postcards.olup.me/windward-point",
+      "source": "hackernews",
+      "hot_score": 0.04083338308160707,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722821+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722827+00:00",
+      "id": "b7b70691-e0ce-4efd-84fa-693596a372a1"
+    },
+    {
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "summary": "56 points | 1 comments",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "source": "hackernews",
+      "hot_score": 0.040475195510715774,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722653+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722658+00:00",
+      "id": "1b155a9b-4050-4b89-9bbf-46a76e47675e"
+    },
+    {
+      "title": "Nobody Owns the Token Bill",
+      "summary": "Software used to cost money the way furniture does. You bought it, it appeared on a budget line,...",
+      "url": "https://dev.to/debashish_ghosal/nobody-owns-the-token-bill-4cph",
+      "source": "devto",
+      "hot_score": 0.03999761208286072,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742860+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "discuss",
+        "ai"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742863+00:00",
+      "id": "af49fb1d-8cb5-4f13-83cc-2ebb93bd8ca5"
+    },
+    {
+      "title": "Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)",
+      "summary": "39 points | 32 comments",
+      "url": "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak",
+      "source": "hackernews",
+      "hot_score": 0.03940063279804191,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.723055+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.723057+00:00",
+      "id": "3dd5df24-5725-4ec9-b853-bf758add3ea0"
+    },
+    {
+      "title": "Linux in the Land of LLMs [video]",
+      "summary": "50 points | 5 comments",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "source": "hackernews",
+      "hot_score": 0.03760969494358546,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722921+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722923+00:00",
+      "id": "d23c4a43-94ca-4350-a4ec-992a9e181d6b"
+    },
+    {
+      "title": "Linear scan register allocation in Datalog",
+      "summary": "50 points | 0 comments",
+      "url": "https://bernsteinbear.com/blog/lsra-datalog/",
+      "source": "hackernews",
+      "hot_score": 0.03581875708912901,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722964+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722967+00:00",
+      "id": "751010ab-643b-4cdf-94fb-f7fad7342cfb"
+    },
+    {
+      "title": "My Tamper-Evident Log Wasn't. Release Day Caught It.",
+      "summary": "My Tamper-Evident Log Wasn't. Release Day Caught It.   The entire point of a tamper-evident...",
+      "url": "https://dev.to/debashish_ghosal/my-tamper-evident-log-wasnt-release-day-caught-it-109f",
+      "source": "devto",
+      "hot_score": 0.031042922810578473,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742795+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "discuss",
+        "ai"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742799+00:00",
+      "id": "b5d62033-13a8-424f-be61-1a3719b58dc2"
+    },
+    {
+      "title": "Precision Clock XL",
+      "summary": "42 points | 1 comments",
+      "url": "https://mitxela.com/projects/precision_clock_xl",
+      "source": "hackernews",
+      "hot_score": 0.030445943525759658,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722798+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722801+00:00",
+      "id": "f5072db3-b75d-4b2d-8728-5f02cad10020"
+    },
+    {
+      "title": "Pwning the Wii: Contentbomb",
+      "summary": "40 points | 3 comments",
+      "url": "https://layle.me/posts/contentbomb/",
+      "source": "hackernews",
+      "hot_score": 0.029729568383977074,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722944+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722946+00:00",
+      "id": "52898ceb-c0ff-4893-85d3-0ea50d8a9b26"
+    },
+    {
+      "title": "未来一周日本发生8级或8级以上大地震概率提高，中领馆提醒",
+      "summary": "澎湃新闻 - 未来一周日本发生8级或8级以上大地震概率提高，中领馆提醒",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34741308",
+      "source": "thepaper",
+      "hot_score": 0.029251984956122024,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843374+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843376+00:00",
+      "id": "eebdb9ea-72d9-4174-8bd2-f4f028fc56b3"
+    },
+    {
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-19T17:22:40+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.670742+00:00",
+      "id": "ce206f20-754a-4ab4-b37a-b0e2516670f6"
+    },
+    {
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-19T19:12:38+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.671095+00:00",
+      "id": "27026539-de72-4d7e-913c-d8f2948c3aa5"
+    },
+    {
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-19T15:59:59+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.671396+00:00",
+      "id": "1352650b-cf3e-44f4-9fa5-f7712860c3d0"
+    },
+    {
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-19T19:07:20+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.671709+00:00",
+      "id": "d1d52c72-644d-4eb3-8b4a-c57bfcbaadac"
+    },
+    {
+      "title": "US says thousands of Somali refugees could be deported",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-19T07:27:23+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.671967+00:00",
+      "id": "ecfdfc32-00c4-48c9-b6ea-cc1450303c83"
+    },
+    {
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-19T04:47:47+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.672210+00:00",
+      "id": "141278f9-0bb6-4437-aedf-8f19ccd0b740"
+    },
+    {
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-19T12:37:58+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.672463+00:00",
+      "id": "ea06959c-e306-431b-9d25-d6229f933900"
+    },
+    {
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-19T20:38:17+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.672790+00:00",
+      "id": "bbee923a-a84b-40d8-af1b-c2cc969a6603"
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-19T05:13:33+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.673021+00:00",
+      "id": "f7f7eae7-a21e-46e7-ab91-7896b25bc77c"
+    },
+    {
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-19T13:01:23+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.673240+00:00",
+      "id": "56667c63-5b08-4b45-a84b-53980c33c557"
+    },
+    {
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-19T00:12:39+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.673464+00:00",
+      "id": "a0391fa9-3b46-4612-9ab2-16c3e4af318b"
+    },
+    {
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-19T01:13:58+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.673702+00:00",
+      "id": "d787d567-6856-44b0-b73a-d7e01c6d6f55"
+    },
+    {
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-19T00:16:22+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.673926+00:00",
+      "id": "476cbdfe-646d-4757-a947-2e079b7848c1"
+    },
+    {
+      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-17T07:52:54+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.674134+00:00",
+      "id": "01ac624d-5f83-4908-9f4c-db4aea57fbcc"
+    },
+    {
+      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-18T14:21:37+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.674336+00:00",
+      "id": "86719feb-da84-442c-8146-e27773774ea4"
+    },
+    {
+      "title": "Watch: Why is the US population growing at its lowest rate in history?",
+      "summary": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
+      "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-17T22:41:04+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.675038+00:00",
+      "id": "14cc2c7f-4d84-4eac-9d5f-641ea5c3e3f3"
+    },
+    {
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
+      "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-17T01:51:07+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.675323+00:00",
+      "id": "a0344fd4-7e56-4011-b8e5-684249c66d33"
+    },
+    {
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-19T23:05:29+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.675546+00:00",
+      "id": "f1363201-49cd-4936-a64a-7733581d35c7"
+    },
+    {
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-19T01:58:10+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.675812+00:00",
+      "id": "a06e1153-7c91-4415-a825-c798035cf57e"
+    },
+    {
+      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
+      "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
+      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-18T23:01:59+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.676031+00:00",
+      "id": "9b84683e-6948-4035-96ed-6f9649eb6891"
+    },
+    {
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-19T00:28:59+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.676255+00:00",
+      "id": "e0d6d520-e9d5-4123-99bf-9c2c7e678e38"
+    },
+    {
+      "title": "A little boy's thank you letter takes this Indian film to Oscars",
+      "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+      "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02686406781684676,
+      "category": "news",
+      "published_at": "2026-12-19T00:01:55+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T00:24:01.676516+00:00",
+      "id": "7ce2d280-6235-4681-bbc5-0f4c8b75d914"
+    },
+    {
+      "title": "Red light, green light but it's a statue heist :)",
+      "summary": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two           What I...",
+      "url": "https://dev.to/daniel_ng/red-light-green-light-but-its-a-statue-heist--31e8",
+      "source": "devto",
+      "hot_score": 0.025073129962390306,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742757+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpek1oknp1uvaa9yqhehl.png",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "devchallenge",
+        "presagechallenge"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742761+00:00",
+      "id": "349ab75e-be04-4005-a0a1-ccc4c6edefd6"
+    },
+    {
+      "title": "Developers on DEV.to Poked 5 Holes in My AI Coding Agent Guardrail. Here Is What We Fixed in v1.4.3.",
+      "summary": "Few days back, I published an audit of Athena across 160 real NVIDIA commits. The comment section...",
+      "url": "https://dev.to/aaryanrwt/developers-on-devto-poked-5-holes-in-my-ai-coding-agent-guardrail-here-is-what-we-fixed-in-v143-4pd0",
+      "source": "devto",
+      "hot_score": 0.02447615067757149,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742968+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "opensource",
+        "ai"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742970+00:00",
+      "id": "30e47e67-495c-4f11-af5a-acf0d845d867"
+    },
+    {
+      "title": "Gemini Decision 2 in Practice: Upgrading, Real Benchmarks & Gotchas",
+      "summary": "Gemini Decision 2 in Practice: Upgrading, Real Benchmarks & Gotchas",
+      "url": "https://dev.to/gde/gemini-decision-2-in-practice-upgrading-real-benchmarks-gotchas-41mb",
+      "source": "devto",
+      "hot_score": 0.023879171392752672,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742827+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fderailed-dash%2Fblog-media%40main%2Farticles%2Fgemini-decision-2-rubric-update%2Fmedia%2Fdazbo-decision-sbs.jpg",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "geminidecisions",
+        "googlecloud"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742830+00:00",
+      "id": "65797b30-74a2-4a50-b7d8-fefc6f7519e9"
+    },
+    {
+      "title": "商务部：对美韩欧进口三元乙丙橡胶反倾销措施延长5年",
+      "summary": "澎湃新闻 - 商务部：对美韩欧进口三元乙丙橡胶反倾销措施延长5年",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34741215",
+      "source": "thepaper",
+      "hot_score": 0.022685212823115038,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843434+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843437+00:00",
+      "id": "d36beebd-040e-45f6-a32a-56e8a0a83183"
+    },
+    {
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "summary": "28 points | 6 comments",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "source": "hackernews",
+      "hot_score": 0.022207629395259984,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722775+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722778+00:00",
+      "id": "cf6b0236-701b-4ebd-8146-388fbbf2d988"
+    },
+    {
+      "title": "QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned From as an ADK Agent",
+      "summary": "A QLoRA adapter trained on one 8 GB RTX 3050 takes Gemma 4 E2B from 177 to 480 of 500 agent tasks under Google ADK, ahead of the 12B whose runs it learned from (422). Trained on the QAT weights it beats the same adapter trained on the bf16 weights, 480 against 411. The same adapter on a 4 GB GTX 1650 Ti laptop scores 473 of 500.",
+      "url": "https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1",
+      "source": "devto",
+      "hot_score": 0.022088233538296222,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742729+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fgemma4-dev%2Fmain%2Fdocs%2Fgemma4-qlora-agent-3050%2Fdevto-cover.36742216.jpg",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "gemma",
+        "llm"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742733+00:00",
+      "id": "718fb9de-6eec-4fc4-8a03-516dd8def6b3"
+    },
+    {
+      "title": "HTC, the Haskell Typechecker",
+      "summary": "28 points | 3 comments",
+      "url": "https://artingh.com/posts/introducing-htc/index.html",
+      "source": "hackernews",
+      "hot_score": 0.021133066682586115,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722880+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722882+00:00",
+      "id": "3c411ab5-9ae5-43ba-bd1f-dd39a3d1a27e"
+    },
+    {
+      "title": "The Core Math Behind Transformers Was Invented in Soviet Georgia",
+      "summary": "25 points | 8 comments",
+      "url": "https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01",
+      "source": "hackernews",
+      "hot_score": 0.020774879111694827,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722972+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722974+00:00",
+      "id": "2951c80f-b0a9-4809-bacd-652795adbbc2"
+    },
+    {
+      "title": "Offline SMS Buddy: Explaining Confusing SMS to Older Users, 100% On-Device",
+      "summary": "This is a submission for the Sentry Agent Tracing Challenge           What I Built   This project is...",
+      "url": "https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej",
+      "source": "devto",
+      "hot_score": 0.02029729568383977,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742741+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "devchallenge",
+        "sentrychallenge"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742745+00:00",
+      "id": "1d84df08-5ac9-4e20-97e7-bfa3945e4412"
+    },
+    {
+      "title": "Show me your open-source project (Second Edition)",
+      "summary": "Hello Everyone! 👋  One year ago I wrote Show me your open-source project and you showed up: 26...",
+      "url": "https://dev.to/polliog/show-me-your-open-source-project-second-edition-4209",
+      "source": "devto",
+      "hot_score": 0.019700316399020954,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742784+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy8w4u59a7gcj81y8dhlk.png",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "opensource",
+        "discuss"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742787+00:00",
+      "id": "da6cae6d-7de1-4381-a79f-5c1eca44c51f"
+    },
+    {
+      "title": "Leaving a \"Good Enough\" Job Is Weirdly Harder Than Leaving a Bad One",
+      "summary": "Everyone talks about getting out of your comfort zone, but nobody really talks about how weird that...",
+      "url": "https://dev.to/itsugo/leaving-a-good-enough-job-is-weirdly-harder-than-leaving-a-bad-one-4chg",
+      "source": "devto",
+      "hot_score": 0.01910333711420214,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742706+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2we7z5voj0e7kk7vdthn.png",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "discuss",
+        "career"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742710+00:00",
+      "id": "2ffa0602-ea82-4833-9062-d9a194ff40ad"
+    },
+    {
+      "title": "Logtide 1.9.0: Traces Rebuilt (Plus Span Alerts and AI Conversations)",
+      "summary": "The 1.8.0 post ended with a list of what was next: UPS and RAID monitoring, Redfish, per-host...",
+      "url": "https://dev.to/polliog/logtide-190-traces-rebuilt-plus-span-alerts-and-ai-conversations-ba8",
+      "source": "devto",
+      "hot_score": 0.01731239925974569,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742815+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj3wuamsuji176g0waxbq.png",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "opensource",
+        "devops"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742819+00:00",
+      "id": "eaea769a-759b-4326-81ef-be58ccf0892b"
+    },
+    {
+      "title": "Your tenacity Retry Wraps an SDK That Already Retries Twice: 3 Attempts Become 9",
+      "summary": "OpenAI's and Anthropic's Python SDKs retry twice by default. Put stop_after_attempt(3) on top and one failing call becomes nine requests.",
+      "url": "https://dev.to/gabrielanhaia/your-tenacity-retry-wraps-an-sdk-that-already-retries-twice-3-attempts-become-9-3eed",
+      "source": "devto",
+      "hot_score": 0.01731239925974569,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742870+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fttjhx62e7wy4sdetax1r.jpg",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "python",
+        "llm"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742873+00:00",
+      "id": "fe86ca37-c6c1-4d53-8192-072498c3ad91"
+    },
+    {
+      "title": "The Resurrection of StaLIn",
+      "summary": "18 points | 7 comments",
+      "url": "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt",
+      "source": "hackernews",
+      "hot_score": 0.015402065548325471,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.723086+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.723088+00:00",
+      "id": "072b24e8-23b1-47c8-8182-2e2b9b0e2e46"
+    },
+    {
+      "title": "Just Tell Us Exactly How You Did It",
+      "summary": "Three requests this week assumed IP doesn't exist. Respect IP, respect the NDA, respect the work.",
+      "url": "https://dev.to/jon_at_backboardio/just-tell-us-exactly-how-you-did-it-5e8o",
+      "source": "devto",
+      "hot_score": 0.014924482120470421,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742805+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmuse.ai%2Ffiles%2F1292274097306507%2F3683070398537316%2Fx7kp8s3fwo38w00t9qtr1k23%2Fmoat-cover-v4.png",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "ai",
+        "discuss"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742808+00:00",
+      "id": "4298a9b5-1e94-4570-932a-c3e872efd157"
+    },
+    {
+      "title": "SSHush – a policy-aware SSH agent",
+      "summary": "16 points | 7 comments",
+      "url": "https://sshu.sh/",
+      "source": "hackernews",
+      "hot_score": 0.013969315264760314,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722787+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722790+00:00",
+      "id": "1ad6c29a-f912-494b-a60b-b7208bae75eb"
+    },
+    {
+      "title": "西安赛格商场一男子坠亡，警方通报",
+      "summary": "澎湃新闻 - 西安赛格商场一男子坠亡，警方通报",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34743037",
+      "source": "thepaper",
+      "hot_score": 0.01313354426601397,
+      "category": "news",
+      "published_at": "2026-12-20T00:23:06.843428+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T00:23:06.843430+00:00",
+      "id": "16a2643e-2831-455b-8b17-6ed08d3c2467"
+    },
+    {
+      "title": "Stop Writing Rules for Coding Agents When Code Can Enforce Them",
+      "summary": "Markdown rules in AGENTS.md and CLAUDE.md drift after a few refactors. See how typed helpers, lint rules, and PostgreSQL keep coding agents safe.",
+      "url": "https://dev.to/tomerbendavid/stop-writing-rules-for-coding-agents-when-code-can-enforce-them-4g6i",
+      "source": "devto",
+      "hot_score": 0.012536564981195153,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742838+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh_uUhPKq-MWRI91jLyhGAdri80Z4Z_H6z1_RkwCFw37ukKU1SWQx3If7zsNVdtHOQ03uduYMPFlxT3yZcLWjpuJTudr9IUGTTUGYf6jjXRdLOcyOHaOwqYgPXLdkTCGS-rWVem9K_Qo4D2ZIAqyngVde-AWjZ2MaAq8WFIhqm-wQ2v46UJn4uxSg7c4BYV%2Fs1600%2Fenforce-invariants-aha.png",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "ai",
+        "programming"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742841+00:00",
+      "id": "7bdc1d05-9435-4c9a-b9c4-19ca6cae232f"
+    },
+    {
+      "title": "Your Backup Is a Schrödinger's Cat With a Progress Bar",
+      "summary": "Until you've performed an actual restore, you have no idea whether you've preserved your...",
+      "url": "https://dev.to/numbpill3d/your-backup-is-a-schrodingers-cat-with-a-progress-bar-ock",
+      "source": "devto",
+      "hot_score": 0.00955166855710107,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742937+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj4g157cd6xritwljsqml.jpg",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "productivity",
+        "programming"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742940+00:00",
+      "id": "5042ecfc-1504-444f-a85a-2aa841e72078"
+    },
+    {
+      "title": "GitHub Apps can now trust an Actions workflow instead of a private key",
+      "summary": "In a public preview, a GitHub Actions workflow can exchange its OIDC token for a short-lived GitHub App installation token, so the app's private key no longer has to be stored in Actions secrets. Each trust policy is pinned to one workflow file, one repository and one branch.",
+      "url": "https://dev.to/leobaniak/github-apps-can-now-trust-an-actions-workflow-instead-of-a-private-key-4pb1",
+      "source": "devto",
+      "hot_score": 0.008954689272282252,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742947+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "githubactions",
+        "oidc"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742950+00:00",
+      "id": "97cd91dd-514a-419f-b204-da2ffa58c2c1"
+    },
+    {
+      "title": "I Built a Daily CRM Sync on Serverless. Five Versions Later, I'd Move the Worker to a VM.",
+      "summary": "35 consecutive successful runs, five architectural iterations, and what production taught me about building reliable data pipelines.",
+      "url": "https://dev.to/dhvl_agrvt/i-built-a-daily-crm-sync-on-serverless-five-versions-later-id-move-the-worker-to-a-vm-bg7",
+      "source": "devto",
+      "hot_score": 0.008954689272282252,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742975+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faewgq1rlah8t91jku9n2.png",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "serverless",
+        "postgres"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742977+00:00",
+      "id": "27bb40f0-bc8d-497a-b5da-6db2ccbed6ae"
+    },
+    {
+      "title": "Bringing NVIDIA Run:ai Control Plane Ideas to Docker Compose: Node Pools, Fair-Share Borrowing, 3-Layer Policies & Read-Only MCP",
+      "summary": "How we studied NVIDIA Run:ai's open-source Kubernetes control plane and adapted its best GPU efficiency, fair-share quota, 3-layer policy, async reporting, and read-only MCP/SRE skill patterns into Sarrera v1.16 — without needing Kubernetes.",
+      "url": "https://dev.to/gde/bringing-nvidia-runai-control-plane-ideas-to-docker-compose-node-pools-fair-share-borrowing-51d2",
+      "source": "devto",
+      "hot_score": 0.008357709987463435,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742891+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffz5jxdq8vafksjb3irx9.jpg",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "ai",
+        "devops"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742896+00:00",
+      "id": "44912a1e-ec6a-42d4-8790-753cf8291305"
+    },
+    {
+      "title": "GLM 5.4 Is Now on Amazon Bedrock: Loop Transformer, Image and Video Input and the Token Math",
+      "summary": "Z.ai GLM 5.4 is on Amazon Bedrock with a loop transformer, image and video input, 1M context and Global pricing of $1.40 input and $4.40 output per 1M toke",
+      "url": "https://dev.to/paullovelace/glm-54-is-now-on-amazon-bedrock-loop-transformer-image-and-video-input-and-the-token-math-56gj",
+      "source": "devto",
+      "hot_score": 0.007163751417825801,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742903+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fglm-5-4-amazon-bedrock-loop-transformer-token-math-cover.webp",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "ai",
+        "aws"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742906+00:00",
+      "id": "36e34e35-2dfc-418f-9f29-e5eb4a541009"
+    },
+    {
+      "title": "Build a Code Quality Pipeline with Bun",
+      "summary": "Formatting, linting, type checking, and testing with a single toolchain, locally and in...",
+      "url": "https://dev.to/robertobutti/build-a-code-quality-pipeline-with-bun-4gb4",
+      "source": "devto",
+      "hot_score": 0.007163751417825801,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742915+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4fpwszn3hx38bgyid982.png",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "bunjs",
+        "javascript"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742918+00:00",
+      "id": "0738b3c5-2b31-44cd-aa11-38057923c6ae"
+    },
+    {
+      "title": "Vesper Puts Your Whole Mac and Its AI Agents on Your iPhone",
+      "summary": "Vesper launched December 19, 2026: a native Apple remote desktop app with Claude Code and Codex built in, no account and no server claim. The catches: macO",
+      "url": "https://dev.to/paullovelace/vesper-puts-your-whole-mac-and-its-ai-agents-on-your-iphone-4m7n",
+      "source": "devto",
+      "hot_score": 0.007163751417825801,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742927+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fvesper-mac-remote-desktop-claude-code-codex-iphone-no-account-cover.webp",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "ai",
+        "macos"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742929+00:00",
+      "id": "9a35f48d-2920-4b0c-b4c4-a54f3a3dcaba"
+    },
+    {
+      "title": "Tektronix TDS3000(B) Rotary Encoder Repair",
+      "summary": "9 points | 0 comments",
+      "url": "https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html",
+      "source": "hackernews",
+      "hot_score": 0.006447376276043221,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722888+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722890+00:00",
+      "id": "e793260a-76ed-427a-823f-237ae23b0bf6"
+    },
+    {
+      "title": "Show HN: Infinite Christmas Tree Zoom",
+      "summary": "7 points | 2 comments",
+      "url": "https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ",
+      "source": "hackernews",
+      "hot_score": 0.005731001134260641,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.723011+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.723013+00:00",
+      "id": "3254c365-0b16-40cf-bb01-fa166dc8ac70"
+    },
+    {
+      "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
+      "summary": "6 points | 0 comments",
+      "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
+      "source": "hackernews",
+      "hot_score": 0.00429825085069548,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722859+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722861+00:00",
+      "id": "e83c9ba1-52b0-4fd2-8bfc-1f0ee3e470b3"
+    },
+    {
+      "title": "I Think Programmers Are Selling the Wrong Part of Their Brain",
+      "summary": "On the economics of knowing exactly why somebody is about to make a very expensive mistake.  NEON...",
+      "url": "https://dev.to/numbpill3d/i-think-programmers-are-selling-the-wrong-part-of-their-brain-541d",
+      "source": "devto",
+      "hot_score": 0.0035818757089129006,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742849+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fytx179rrozmdhyo30o1c.jpg",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "productivity",
+        "programming"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742852+00:00",
+      "id": "c7d050c9-dcba-4536-8f45-44a490b6a765"
+    },
+    {
+      "title": "One index.html, Four Players, Zero Build Step: Come Build a Zombie FPS With Me",
+      "summary": "The number I'm weirdly proud of is 687 — that's KB, and it's the whole game: one index.html, opened...",
+      "url": "https://dev.to/dafili/one-indexhtml-four-players-zero-build-step-come-build-a-zombie-fps-with-me-545h",
+      "source": "devto",
+      "hot_score": 0.0035818757089129006,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742981+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2F13rjpisvf9.ucarecd.net%2F256cd37b-5889-45ec-84d0-f8731dd57a85%2F",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "gamedev",
+        "threejs"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742983+00:00",
+      "id": "11db12b8-3f25-418d-b3a7-759b989a9fcd"
+    },
+    {
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "summary": "3 points | 1 comments",
+      "url": "https://mrbruh.com/zoom/#exploitation",
+      "source": "hackernews",
+      "hot_score": 0.0025073129962390303,
+      "category": "tech",
+      "published_at": "2026-12-20T00:22:19.722873+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T00:22:19.722875+00:00",
+      "id": "1560083a-ffe6-4961-911d-3b918a1150b4"
+    },
+    {
+      "title": "I Logged the Row Count and Paid for the Query Twice",
+      "summary": "I added a Count() to a summary endpoint for one log line, and my allocations jumped. The query was deferred LINQ, so counting it ran the whole projection a second time. Measured, with the fix.",
+      "url": "https://dev.to/ssukhpinder/i-logged-the-row-count-and-paid-for-the-query-twice-31k6",
+      "source": "devto",
+      "hot_score": 0.0011939585696376337,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742955+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "csharp",
+        "dotnet"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742956+00:00",
+      "id": "5e1a29f1-bae5-4aa6-a349-5c9c571579ef"
+    },
+    {
+      "title": "1,000 Identical Records and My HashSet Kept Every One",
+      "summary": "A C# record with a List or ImmutableArray property quietly falls back to reference equality, which breaks HashSet and Dictionary dedup. Here is why, and how to get value equality back.",
+      "url": "https://dev.to/ssukhpinder/1000-identical-records-and-my-hashset-kept-every-one-3fec",
+      "source": "devto",
+      "hot_score": 0.0011939585696376337,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742962+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "csharp",
+        "dotnet"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742964+00:00",
+      "id": "f924565e-169d-4273-b371-e0ad7da9b079"
+    },
+    {
+      "title": "日本上空出现大量乌鸦宛如末日景象",
+      "summary": "微博热搜 - 日本上空出现大量乌鸦宛如末日景象",
+      "url": "https://s.weibo.com/weibo?q=日本上空出现大量乌鸦宛如末日景象",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259030+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259054+00:00",
+      "id": "3cc03fab-6a3b-479c-a292-fcd38e1f7e8e"
+    },
+    {
+      "title": "好声音学员伍佳丽离世",
+      "summary": "微博热搜 - 好声音学员伍佳丽离世",
+      "url": "https://s.weibo.com/weibo?q=好声音学员伍佳丽离世",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259080+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259084+00:00",
+      "id": "1bdd81ea-2890-4ecf-a2c3-fd858e228ead"
+    },
+    {
+      "title": "中国以自身发展为世界提供新机遇",
+      "summary": "微博热搜 - 中国以自身发展为世界提供新机遇",
+      "url": "https://s.weibo.com/weibo?q=中国以自身发展为世界提供新机遇",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259093+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259096+00:00",
+      "id": "81769829-25ce-4450-a9a1-c53ddc66acca"
+    },
+    {
+      "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
+      "summary": "微博热搜 - 脑瘫女孩被帅小伙倒追已结婚怀孕",
+      "url": "https://s.weibo.com/weibo?q=脑瘫女孩被帅小伙倒追已结婚怀孕",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259104+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259108+00:00",
+      "id": "71c522c2-a77c-4894-b65b-7d2268572ec6"
+    },
+    {
+      "title": "特朗普称中国台湾让台当局气急败坏",
+      "summary": "微博热搜 - 特朗普称中国台湾让台当局气急败坏",
+      "url": "https://s.weibo.com/weibo?q=特朗普称中国台湾让台当局气急败坏",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259116+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259119+00:00",
+      "id": "2d52b8cb-2c08-40fd-8e57-ca119e4b7fc1"
+    },
+    {
+      "title": "睡大觉正在成为一种新型成功学",
+      "summary": "微博热搜 - 睡大觉正在成为一种新型成功学",
+      "url": "https://s.weibo.com/weibo?q=睡大觉正在成为一种新型成功学",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259127+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259130+00:00",
+      "id": "150647ac-0225-4ed2-b526-5046f47606b0"
+    },
+    {
+      "title": "在微博云逛CP33",
+      "summary": "微博热搜 - 在微博云逛CP33",
+      "url": "https://s.weibo.com/weibo?q=在微博云逛CP33",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259137+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259140+00:00",
+      "id": "5ccfd22d-4de4-442e-b836-246a2ff80a25"
+    },
+    {
+      "title": "章莹颖男友讲述遗体搜寻受阻原因",
+      "summary": "微博热搜 - 章莹颖男友讲述遗体搜寻受阻原因",
+      "url": "https://s.weibo.com/weibo?q=章莹颖男友讲述遗体搜寻受阻原因",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259149+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259153+00:00",
+      "id": "e48866fd-d395-415d-bd52-68cfa5945e20"
+    },
+    {
+      "title": "沙丘3发行商道歉",
+      "summary": "微博热搜 - 沙丘3发行商道歉",
+      "url": "https://s.weibo.com/weibo?q=沙丘3发行商道歉",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259160+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259163+00:00",
+      "id": "cb6ab249-f481-4ae6-9550-b44223216937"
+    },
+    {
+      "title": "兰香如故一晚拿了8个奖",
+      "summary": "微博热搜 - 兰香如故一晚拿了8个奖",
+      "url": "https://s.weibo.com/weibo?q=兰香如故一晚拿了8个奖",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259171+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259175+00:00",
+      "id": "6ada4257-3294-4f35-81be-04771725834f"
+    },
+    {
+      "title": "金饰克价年内已暴跌超600元",
+      "summary": "微博热搜 - 金饰克价年内已暴跌超600元",
+      "url": "https://s.weibo.com/weibo?q=金饰克价年内已暴跌超600元",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259183+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259186+00:00",
+      "id": "f1e34283-6305-42d3-9739-6a89ad201394"
+    },
+    {
+      "title": "钟丽缇冻得全程捂着肚子",
+      "summary": "微博热搜 - 钟丽缇冻得全程捂着肚子",
+      "url": "https://s.weibo.com/weibo?q=钟丽缇冻得全程捂着肚子",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259194+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259197+00:00",
+      "id": "73051e1c-a17a-4f7c-a131-fdcf02b28b00"
+    },
+    {
+      "title": "笔记本电脑价格涨疯了商家愁死了",
+      "summary": "微博热搜 - 笔记本电脑价格涨疯了商家愁死了",
+      "url": "https://s.weibo.com/weibo?q=笔记本电脑价格涨疯了商家愁死了",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259205+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259209+00:00",
+      "id": "efce1b21-44a5-476c-beef-8fa057697c5b"
+    },
+    {
+      "title": "白小纯输了粉丝群发言",
+      "summary": "微博热搜 - 白小纯输了粉丝群发言",
+      "url": "https://s.weibo.com/weibo?q=白小纯输了粉丝群发言",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259216+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259219+00:00",
+      "id": "29eff9b6-fca3-4860-846e-194aaca287cc"
+    },
+    {
+      "title": "唐艺昕瘦成这样了礼服还勒",
+      "summary": "微博热搜 - 唐艺昕瘦成这样了礼服还勒",
+      "url": "https://s.weibo.com/weibo?q=唐艺昕瘦成这样了礼服还勒",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259225+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259228+00:00",
+      "id": "ad58c7e7-ad69-4beb-b94a-2e55d847c698"
+    },
+    {
+      "title": "纯稚混合双打吒宝",
+      "summary": "微博热搜 - 纯稚混合双打吒宝",
+      "url": "https://s.weibo.com/weibo?q=纯稚混合双打吒宝",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259236+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259239+00:00",
+      "id": "1ad170d9-34ab-45fa-bb8f-2c1e8ace196e"
+    },
+    {
+      "title": "金价震荡下跌",
+      "summary": "微博热搜 - 金价震荡下跌",
+      "url": "https://s.weibo.com/weibo?q=金价震荡下跌",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259246+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259249+00:00",
+      "id": "72e846e6-ab0a-4321-9c0c-375a7ff01fe0"
+    },
+    {
+      "title": "AG领域直播",
+      "summary": "微博热搜 - AG领域直播",
+      "url": "https://s.weibo.com/weibo?q=AG领域直播",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259257+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259260+00:00",
+      "id": "3a1003c7-61a8-4c17-a4f3-68fe1ec1fe2c"
+    },
+    {
+      "title": "10多只老虎组团上冰玩把冰踩塌了",
+      "summary": "微博热搜 - 10多只老虎组团上冰玩把冰踩塌了",
+      "url": "https://s.weibo.com/weibo?q=10多只老虎组团上冰玩把冰踩塌了",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259268+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259271+00:00",
+      "id": "57409a6b-4849-4112-b3e3-8e68343d6982"
+    },
+    {
+      "title": "大奉打更人",
+      "summary": "微博热搜 - 大奉打更人",
+      "url": "https://s.weibo.com/weibo?q=大奉打更人",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259279+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259282+00:00",
+      "id": "25d44573-a7f2-4ca8-b707-c5b2071f947f"
+    },
+    {
+      "title": "蔚来et5t",
+      "summary": "微博热搜 - 蔚来et5t",
+      "url": "https://s.weibo.com/weibo?q=蔚来et5t",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259294+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259297+00:00",
+      "id": "93d5d13b-1971-4ac7-b5d7-4079d8125f54"
+    },
+    {
+      "title": "白敬亭给鹅加了范丞丞欧巴BGM",
+      "summary": "微博热搜 - 白敬亭给鹅加了范丞丞欧巴BGM",
+      "url": "https://s.weibo.com/weibo?q=白敬亭给鹅加了范丞丞欧巴BGM",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259302+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259304+00:00",
+      "id": "a12ec0c3-5a5c-450e-bd80-15ff9e855d6f"
+    },
+    {
+      "title": "降低体脂率的7个技巧",
+      "summary": "微博热搜 - 降低体脂率的7个技巧",
+      "url": "https://s.weibo.com/weibo?q=降低体脂率的7个技巧",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259309+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259311+00:00",
+      "id": "dcc6ed9c-46b6-478b-9073-0bdac31421e3"
+    },
+    {
+      "title": "倒车10分钟被奔驰男求加微信",
+      "summary": "微博热搜 - 倒车10分钟被奔驰男求加微信",
+      "url": "https://s.weibo.com/weibo?q=倒车10分钟被奔驰男求加微信",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259316+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259318+00:00",
+      "id": "d6e51f63-e8ef-4224-808c-b71247fd406f"
+    },
+    {
+      "title": "台舆论称特朗普提中国台湾并非口误",
+      "summary": "微博热搜 - 台舆论称特朗普提中国台湾并非口误",
+      "url": "https://s.weibo.com/weibo?q=台舆论称特朗普提中国台湾并非口误",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259323+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259325+00:00",
+      "id": "fc58ba80-d1a4-4ca2-9e5d-246d77e04537"
+    },
+    {
+      "title": "领域谢礼物",
+      "summary": "微博热搜 - 领域谢礼物",
+      "url": "https://s.weibo.com/weibo?q=领域谢礼物",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259330+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259332+00:00",
+      "id": "ddeffffb-3ff5-4352-8070-2cd1c5503e47"
+    },
+    {
+      "title": "白日提灯",
+      "summary": "微博热搜 - 白日提灯",
+      "url": "https://s.weibo.com/weibo?q=白日提灯",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259337+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259340+00:00",
+      "id": "0ec45ea2-09f7-4a81-819a-aec1d4d50a53"
+    },
+    {
+      "title": "王菲几乎零宣发拿下年度卓越歌手",
+      "summary": "微博热搜 - 王菲几乎零宣发拿下年度卓越歌手",
+      "url": "https://s.weibo.com/weibo?q=王菲几乎零宣发拿下年度卓越歌手",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259344+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259347+00:00",
+      "id": "180fb724-15d2-4ec9-bf5e-fca7fdb07679"
+    },
+    {
+      "title": "檀健次卢昱晓雪中共舞",
+      "summary": "微博热搜 - 檀健次卢昱晓雪中共舞",
+      "url": "https://s.weibo.com/weibo?q=檀健次卢昱晓雪中共舞",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259352+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259354+00:00",
+      "id": "a1a508b6-0018-4eaf-ab2d-994832a4ddc1"
+    },
+    {
+      "title": "白小纯输了",
+      "summary": "微博热搜 - 白小纯输了",
+      "url": "https://s.weibo.com/weibo?q=白小纯输了",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259359+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259361+00:00",
+      "id": "b954fe7b-f830-4fec-b42e-f2d9f65784a0"
+    },
+    {
+      "title": "监控AI思考只剩3到12个月",
+      "summary": "微博热搜 - 监控AI思考只剩3到12个月",
+      "url": "https://s.weibo.com/weibo?q=监控AI思考只剩3到12个月",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259366+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259368+00:00",
+      "id": "5fd7a257-49dd-4dd5-b9b5-fe2c2ccdab47"
+    },
+    {
+      "title": "22岁的张杰vs44岁的张杰",
+      "summary": "微博热搜 - 22岁的张杰vs44岁的张杰",
+      "url": "https://s.weibo.com/weibo?q=22岁的张杰vs44岁的张杰",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259373+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259375+00:00",
+      "id": "47ce82cb-bb5a-4251-bd7c-b53d14375548"
+    },
+    {
+      "title": "王鹤棣圈内人口碑",
+      "summary": "微博热搜 - 王鹤棣圈内人口碑",
+      "url": "https://s.weibo.com/weibo?q=王鹤棣圈内人口碑",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259380+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259382+00:00",
+      "id": "bcfa25e3-cf5c-430b-b68e-7dc0bcab4f0a"
+    },
+    {
+      "title": "领域铁了心要嗑纯稚",
+      "summary": "微博热搜 - 领域铁了心要嗑纯稚",
+      "url": "https://s.weibo.com/weibo?q=领域铁了心要嗑纯稚",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259387+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259389+00:00",
+      "id": "73a9ce7a-1be7-48a7-9bc6-cc7ab66ecdcd"
+    },
+    {
+      "title": "领域",
+      "summary": "微博热搜 - 领域",
+      "url": "https://s.weibo.com/weibo?q=领域",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259395+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259397+00:00",
+      "id": "bc61643e-ef99-41a6-88c3-8a4b3b672490"
+    },
+    {
+      "title": "青稚选择吒宝",
+      "summary": "微博热搜 - 青稚选择吒宝",
+      "url": "https://s.weibo.com/weibo?q=青稚选择吒宝",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259401+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259403+00:00",
+      "id": "67e723df-5792-40ef-8947-ce2ae3fc14a1"
+    },
+    {
+      "title": "迪丽热巴剧组解救陷沙游客",
+      "summary": "微博热搜 - 迪丽热巴剧组解救陷沙游客",
+      "url": "https://s.weibo.com/weibo?q=迪丽热巴剧组解救陷沙游客",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259408+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259410+00:00",
+      "id": "a3db24ec-0dea-4d01-98d1-f238aab11058"
+    },
+    {
+      "title": "男朋友说一上来就索取很反感",
+      "summary": "微博热搜 - 男朋友说一上来就索取很反感",
+      "url": "https://s.weibo.com/weibo?q=男朋友说一上来就索取很反感",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259415+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259417+00:00",
+      "id": "539a05ef-3ece-48a6-b606-073ae23805d2"
+    },
+    {
+      "title": "金鹅荣誉没有尚公主",
+      "summary": "微博热搜 - 金鹅荣誉没有尚公主",
+      "url": "https://s.weibo.com/weibo?q=金鹅荣誉没有尚公主",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259421+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259423+00:00",
+      "id": "80b69298-0276-48b7-b3b6-f6dc5641af2d"
+    },
+    {
+      "title": "负债300万武汉单亲妈妈摆摊卖卤味",
+      "summary": "微博热搜 - 负债300万武汉单亲妈妈摆摊卖卤味",
+      "url": "https://s.weibo.com/weibo?q=负债300万武汉单亲妈妈摆摊卖卤味",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259427+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259429+00:00",
+      "id": "60ba1acb-d4a6-4cf2-b54a-e78626f252cb"
+    },
+    {
+      "title": "鹭卓赵小童的关系",
+      "summary": "微博热搜 - 鹭卓赵小童的关系",
+      "url": "https://s.weibo.com/weibo?q=鹭卓赵小童的关系",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259434+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259436+00:00",
+      "id": "c12449ca-3988-4424-8df8-b9b3ce3149d7"
+    },
+    {
+      "title": "PEL选手领域直播念ID被指低俗",
+      "summary": "微博热搜 - PEL选手领域直播念ID被指低俗",
+      "url": "https://s.weibo.com/weibo?q=PEL选手领域直播念ID被指低俗",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259441+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259443+00:00",
+      "id": "9225d74b-9692-42c4-aa96-00179dcc02a3"
+    },
+    {
+      "title": "张杰海外口碑",
+      "summary": "微博热搜 - 张杰海外口碑",
+      "url": "https://s.weibo.com/weibo?q=张杰海外口碑",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259447+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259449+00:00",
+      "id": "c5206cd0-2349-4a01-b571-e0c661292f9b"
+    },
+    {
+      "title": "刘思慕第一次参加漫威晚宴没人理",
+      "summary": "微博热搜 - 刘思慕第一次参加漫威晚宴没人理",
+      "url": "https://s.weibo.com/weibo?q=刘思慕第一次参加漫威晚宴没人理",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259454+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259456+00:00",
+      "id": "96cc1c5e-cc5c-4b7d-a71e-66a0669225e6"
+    },
+    {
+      "title": "星星人跟羊有啥关系",
+      "summary": "微博热搜 - 星星人跟羊有啥关系",
+      "url": "https://s.weibo.com/weibo?q=星星人跟羊有啥关系",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259461+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259462+00:00",
+      "id": "22711761-b545-4a17-9e55-2caa790a4b46"
+    },
+    {
+      "title": "王鹤棣28岁生日下沉市场口碑",
+      "summary": "微博热搜 - 王鹤棣28岁生日下沉市场口碑",
+      "url": "https://s.weibo.com/weibo?q=王鹤棣28岁生日下沉市场口碑",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259468+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259470+00:00",
+      "id": "999b824f-161e-4ba0-9432-c73694c3ed91"
+    },
+    {
+      "title": "泰国艺人ppkrit的演唱会舞台",
+      "summary": "微博热搜 - 泰国艺人ppkrit的演唱会舞台",
+      "url": "https://s.weibo.com/weibo?q=泰国艺人ppkrit的演唱会舞台",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259475+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259476+00:00",
+      "id": "a486cb8f-83b0-4e87-beb8-8136142622f9"
+    },
+    {
+      "title": "明星海口星光大赏到达",
+      "summary": "微博热搜 - 明星海口星光大赏到达",
+      "url": "https://s.weibo.com/weibo?q=明星海口星光大赏到达",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259482+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259485+00:00",
+      "id": "53bc87dd-e9eb-4349-9b20-d38f236d8d77"
+    },
+    {
+      "title": "樊振东反手Z03",
+      "summary": "微博热搜 - 樊振东反手Z03",
+      "url": "https://s.weibo.com/weibo?q=樊振东反手Z03",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259489+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259491+00:00",
+      "id": "7fff54f3-a4d6-4318-aad4-abe4e701c411"
+    },
+    {
+      "title": "特鲁索娃全俄自由滑4Lz",
+      "summary": "微博热搜 - 特鲁索娃全俄自由滑4Lz",
+      "url": "https://s.weibo.com/weibo?q=特鲁索娃全俄自由滑4Lz",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259496+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259498+00:00",
+      "id": "7021a1d6-50cb-4614-9de4-c2d06892bb3a"
+    },
+    {
+      "title": "ChatGPT看嘴型猜歌词我服了",
+      "summary": "微博热搜 - ChatGPT看嘴型猜歌词我服了",
+      "url": "https://s.weibo.com/weibo?q=ChatGPT看嘴型猜歌词我服了",
+      "source": "weibo_hot",
+      "hot_score": 0.0005969792848188168,
+      "category": "social",
+      "published_at": "2026-12-20T00:22:23.259502+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T00:22:23.259504+00:00",
+      "id": "e1154fe8-ec7a-4614-b19c-43b586f4ce82"
+    },
+    {
+      "title": "Is the Apple Developer Program Worth It for Mac Apps? (2026)",
+      "summary": "I sell six Mac apps from my own sites, and none of them is in the Mac App Store. I still pay Apple...",
+      "url": "https://dev.to/attacomsian/is-the-apple-developer-program-worth-it-for-mac-apps-2026-567g",
+      "source": "devto",
+      "hot_score": 0.0005969792848188168,
+      "category": "tech",
+      "published_at": "2026-12-20T00:23:11.742988+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmwht4695ox6c58w68e0d.png",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "macos",
+        "swift"
+      ],
+      "fetched_at": "2026-12-20T00:23:11.742989+00:00",
+      "id": "c175c818-81d8-4e4d-b0f3-d160e9b57977"
+    }
+  ],
+  "sources": [
+    "juejin",
+    "douban",
+    "hackernews",
+    "thepaper",
+    "v2ex",
+    "devto",
+    "sina",
+    "tmtpost",
+    "miyoushe",
+    "rss",
+    "weibo_hot"
+  ]
+}
