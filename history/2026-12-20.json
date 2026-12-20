@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-20T16:09:29.903979+00:00",
+  "generatedAt": "2026-12-20T20:03:51.976078+00:00",
   "items": [
     {
       "title": "Cursor 转 Codex 大半个月，聊聊我的真实感受",
@@ -717,6 +717,40 @@
       "id": "88d1d23f-913c-41fa-91c5-596dc09ec5f4"
     },
     {
+      "title": "雷·古恩：黑暗星城",
+      "summary": "豆瓣评分: 7.4",
+      "url": "https://movie.douban.com/subject/35807331/",
+      "source": "douban",
+      "hot_score": 44.14826658393839,
+      "category": "entertainment",
+      "published_at": "2026-12-20T20:01:40.327378+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2938412184.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T20:01:40.327382+00:00",
+      "id": "d6e25a0b-d21c-43d2-b100-e44d0093161d"
+    },
+    {
+      "title": "蜡笔小新：离奇古怪！我的妖怪假期",
+      "summary": "豆瓣评分: 7.4",
+      "url": "https://movie.douban.com/subject/37937711/",
+      "source": "douban",
+      "hot_score": 44.14826658393839,
+      "category": "entertainment",
+      "published_at": "2026-12-20T20:01:40.327730+00:00",
+      "image_url": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2930072605.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T20:01:40.327732+00:00",
+      "id": "aadf9e22-c41b-4c45-b018-9902a4be6c07"
+    },
+    {
       "title": "蚊子杯：最后一役",
       "summary": "豆瓣评分: 7.3",
       "url": "https://movie.douban.com/subject/37305697/",
@@ -1225,6 +1259,23 @@
       ],
       "fetched_at": "2026-12-20T00:23:00.901931+00:00",
       "id": "0d04d1db-bcc3-438d-8142-84842533c52f"
+    },
+    {
+      "title": "谜底里的谜题",
+      "summary": "豆瓣评分: 6.2",
+      "url": "https://movie.douban.com/subject/37170528/",
+      "source": "douban",
+      "hot_score": 36.989088218975404,
+      "category": "entertainment",
+      "published_at": "2026-12-20T20:01:40.327389+00:00",
+      "image_url": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931268448.jpg",
+      "source_icon": null,
+      "tags": [
+        "豆瓣",
+        "电影"
+      ],
+      "fetched_at": "2026-12-20T20:01:40.327392+00:00",
+      "id": "812d6fc3-2693-43bf-bb26-5edc12622ca9"
     },
     {
       "title": "鲸口脱险",
@@ -2948,51 +2999,68 @@
       "summary": "QoderCN 深度实测，用 Qwen3.8-Flash 实战站点托管、一分钟科普视频、Three.js 机械表、西湖古塔代码建模与 WebGL 捏脸交互。",
       "url": "https://juejin.cn/post/7704197427075366946",
       "source": "juejin",
-      "hot_score": 5.5787714166318425,
+      "hot_score": 5.59489789221857,
       "category": "tech",
-      "published_at": "2026-12-20T00:23:14.851709+00:00",
+      "published_at": "2026-12-20T20:01:52.178411+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
         "掘金",
         "技术"
       ],
-      "fetched_at": "2026-12-20T00:23:14.851712+00:00",
-      "id": "9ef51e0e-98a5-4148-b978-e6ff67505a29"
+      "fetched_at": "2026-12-20T20:01:52.178414+00:00",
+      "id": "003f9cd0-7b6b-4016-acae-7e1bf22b3a87"
     },
     {
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "summary": "2702 points | 890 comments",
+      "summary": "2810 points | 927 comments",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "source": "hackernews",
-      "hot_score": 2.2530740822499715,
+      "hot_score": 2.343557037770632,
       "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455676+00:00",
+      "published_at": "2026-12-20T20:00:57.726778+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
         "hacker-news",
         "tech"
       ],
-      "fetched_at": "2026-12-20T16:07:06.455678+00:00",
-      "id": "021f9e1e-3492-4543-a073-2cdec40eb79a"
+      "fetched_at": "2026-12-20T20:00:57.726779+00:00",
+      "id": "f2096686-e786-422d-adb5-3da75168138e"
     },
     {
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "2026 points | 481 comments",
+      "summary": "2059 points | 490 comments",
       "url": "https://github.com/the-shop/mitnc",
       "source": "hackernews",
-      "hot_score": 1.622685861906438,
+      "hot_score": 1.6494746952874708,
       "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455719+00:00",
+      "published_at": "2026-12-20T20:00:57.726857+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
         "hacker-news",
         "tech"
       ],
-      "fetched_at": "2026-12-20T16:07:06.455721+00:00",
-      "id": "390e71d9-2419-4053-9342-d5fcf045540b"
+      "fetched_at": "2026-12-20T20:00:57.726859+00:00",
+      "id": "ecd5aca3-27fa-40ea-8be2-72a139f465a1"
+    },
+    {
+      "title": "5 分钟，让网页里站着一个会说话的 3D 数字人",
+      "summary": "先放结论：这个效果不是我录的视频，是浏览器里实时渲染的 3D 数字人——你给一段文字，它实时合成语音、同步口型、配上表情和动作。 你可以直接打开在线版体验（填个 App ID/Secret 就能玩）：",
+      "url": "https://juejin.cn/post/7677109633772879908",
+      "source": "juejin",
+      "hot_score": 1.5666668655327325,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:52.178421+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "掘金",
+        "技术"
+      ],
+      "fetched_at": "2026-12-20T20:01:52.178424+00:00",
+      "id": "39a25fef-948d-4a6f-a9ac-dd147e3aae04"
     },
     {
       "title": "Anna's Archive Torrent Swarm Triage",
@@ -3016,17 +3084,68 @@
       "summary": "澎湃新闻 - 黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查",
       "url": "https://www.thepaper.cn/newsDetail_forward_34748120",
       "source": "thepaper",
-      "hot_score": 1.0548233707811538,
+      "hot_score": 1.1257807978904288,
       "category": "news",
-      "published_at": "2026-12-20T16:08:00.655372+00:00",
+      "published_at": "2026-12-20T20:01:45.298572+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
         "澎湃新闻",
         "新闻"
       ],
-      "fetched_at": "2026-12-20T16:08:00.655392+00:00",
-      "id": "56848470-5271-4cb6-8793-1d3a461e0f2e"
+      "fetched_at": "2026-12-20T20:01:45.298585+00:00",
+      "id": "8c58c2d6-227b-440c-8aeb-c7d87af11d22"
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "summary": "1216 points | 504 comments",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "hackernews",
+      "hot_score": 1.0509673839765656,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726576+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726579+00:00",
+      "id": "49b7c439-99d3-4816-9530-5b64549665ee"
+    },
+    {
+      "title": "腾讯这波上大分，Hy4-flash值得你猛蹬。",
+      "summary": "腾讯混元高性价比生产力模型 Hy4 flash 联合 WorkBuddy 深度实测，围绕预算表、会议纪要与前端动画开展同题横评，实测响应速度、Token 成本与矩阵定位，并展示四组复杂工程续写等。",
+      "url": "https://juejin.cn/post/7709765280441139243",
+      "source": "juejin",
+      "hot_score": 0.929499991051027,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:52.178388+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "掘金",
+        "技术"
+      ],
+      "fetched_at": "2026-12-20T20:01:52.178391+00:00",
+      "id": "252d4078-51ce-4b71-a356-df7490973332"
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "summary": "945 points | 423 comments",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "hackernews",
+      "hot_score": 0.8279589779079688,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726801+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726802+00:00",
+      "id": "99afc6f4-864e-4c54-b941-55ede9025330"
     },
     {
       "title": "Expanding our safeguards on AI research",
@@ -3046,38 +3165,21 @@
       "id": "edbfd43f-9333-4013-8e0b-c3a2f87d295f"
     },
     {
-      "title": "Don't pay Claude API rates",
-      "summary": "894 points | 406 comments",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "source": "hackernews",
-      "hot_score": 0.7853899803712168,
-      "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455669+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "hacker-news",
-        "tech"
-      ],
-      "fetched_at": "2026-12-20T16:07:06.455671+00:00",
-      "id": "5ddc0152-8e8e-43fb-8c12-8ff6234c6309"
-    },
-    {
       "title": "对话恩施护路工人吴海清：垮塌前，他拦下20余辆车、近百名群众",
       "summary": "澎湃新闻 - 对话恩施护路工人吴海清：垮塌前，他拦下20余辆车、近百名群众",
       "url": "https://www.thepaper.cn/newsDetail_forward_34748083",
       "source": "thepaper",
-      "hot_score": 0.7821682347817268,
+      "hot_score": 0.7928790039196502,
       "category": "news",
-      "published_at": "2026-12-20T16:08:00.655582+00:00",
+      "published_at": "2026-12-20T20:01:45.298726+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
         "澎湃新闻",
         "新闻"
       ],
-      "fetched_at": "2026-12-20T16:08:00.655586+00:00",
-      "id": "3c0cb0b1-2006-4e9d-b4fc-dd36f28086e8"
+      "fetched_at": "2026-12-20T20:01:45.298729+00:00",
+      "id": "5c549d4d-930b-4028-9a37-0a1eb601aa7a"
     },
     {
       "title": "阶跃星辰Step5 这个“老头乐”有点东西！",
@@ -3114,23 +3216,6 @@
       "id": "b62c2120-7e08-43cb-8893-281f63d0a4d1"
     },
     {
-      "title": "Block Anthropic traffic from your websites",
-      "summary": "729 points | 331 comments",
-      "url": "https://github.com/LEXUGE/robotic",
-      "source": "hackernews",
-      "hot_score": 0.640411428844169,
-      "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455425+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "hacker-news",
-        "tech"
-      ],
-      "fetched_at": "2026-12-20T16:07:06.455453+00:00",
-      "id": "e460f5a6-8a4b-4060-81d2-b08091c2c52c"
-    },
-    {
       "title": "太吓人了！VibeCoding写的Bug空烧10000美金！",
       "summary": "今天刷到一个非常离谱的消息！ 有位同志的测试项目，在 Cloudflare 上一下烧掉了 10,811 美元。 原因是 VibeCoding 的代码有 Bug，循环调用服务器资源。 而引入这个 Bug",
       "url": "https://juejin.cn/post/7694443603528089626",
@@ -3146,6 +3231,23 @@
       ],
       "fetched_at": "2026-12-20T16:08:08.578296+00:00",
       "id": "8c917bf5-c911-4be0-bb0b-99b94962e52e"
+    },
+    {
+      "title": "It's already too late",
+      "summary": "560 points | 532 comments",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "source": "hackernews",
+      "hot_score": 0.5913481329459422,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726732+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726734+00:00",
+      "id": "14562453-265f-48d2-b36f-0eb4cdf3cd0f"
     },
     {
       "title": "🔥 告别轮子！AI Agent 接入微信的优雅方案",
@@ -3182,21 +3284,55 @@
       "id": "c2a8a5fc-69cd-4ba0-9961-81d7d03ce4a8"
     },
     {
+      "title": "你买的中转站真的是 GPT-6 吗？我写了个不问“你是什么模型”的检测工具",
+      "summary": "中转站说自己是 GPT-4o，怎么验？ModelSpy 不问自报家门，从分词器指纹、陷阱题库、流式 TPOT 等六路独立证据投票，输出候选排名和置信度，退出码可直接挂监控。",
+      "url": "https://juejin.cn/post/7687583607810932746",
+      "source": "juejin",
+      "hot_score": 0.4784717540583593,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:52.178369+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "掘金",
+        "技术"
+      ],
+      "fetched_at": "2026-12-20T20:01:52.178372+00:00",
+      "id": "1ffcdb4d-6717-4d0f-a436-392d777c82b1"
+    },
+    {
       "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "summary": "430 points | 388 comments",
+      "summary": "453 points | 408 comments",
       "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
       "source": "hackernews",
-      "hot_score": 0.44674872174260644,
+      "hot_score": 0.47035801857806786,
       "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455691+00:00",
+      "published_at": "2026-12-20T20:00:57.726783+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
         "hacker-news",
         "tech"
       ],
-      "fetched_at": "2026-12-20T16:07:06.455693+00:00",
-      "id": "0f97de7a-ce22-444f-a9f7-b07025306267"
+      "fetched_at": "2026-12-20T20:00:57.726785+00:00",
+      "id": "8b929ab1-e5de-4e0b-8e73-abd1603c7bb3"
+    },
+    {
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "summary": "514 points | 276 comments",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "source": "hackernews",
+      "hot_score": 0.46677842939558634,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726708+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726710+00:00",
+      "id": "835d7a54-d98b-454b-8b21-34e3ae35cea8"
     },
     {
       "title": "图世绘｜无端之恶 —— 梁杰财遇害事件回顾",
@@ -3216,6 +3352,23 @@
       "id": "fcd7c2f5-6e00-40f7-9da6-8ef76594c339"
     },
     {
+      "title": "卸任国家文物局副局长4年后，胡冰通报被查",
+      "summary": "澎湃新闻 - 卸任国家文物局副局长4年后，胡冰通报被查",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34748002",
+      "source": "thepaper",
+      "hot_score": 0.4116527559853714,
+      "category": "news",
+      "published_at": "2026-12-20T20:01:45.298630+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T20:01:45.298634+00:00",
+      "id": "00613295-c1ff-4d8c-88fd-019edd949682"
+    },
+    {
       "title": "上澎湃新闻@国务院，为政府工作报告提建议",
       "summary": "澎湃新闻 - 上澎湃新闻@国务院，为政府工作报告提建议",
       "url": "https://www.thepaper.cn/newsDetail_forward_34743028",
@@ -3233,21 +3386,21 @@
       "id": "d09dcca1-a50e-45bb-a56d-d653bd7118d0"
     },
     {
-      "title": "卸任国家文物局副局长4年后，胡冰通报被查",
-      "summary": "澎湃新闻 - 卸任国家文物局副局长4年后，胡冰通报被查",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34748002",
+      "title": "哈尔滨市政府被约谈后，黑龙江省召开会议：严惩违法犯罪行为，严肃追责问责",
+      "summary": "澎湃新闻 - 哈尔滨市政府被约谈后，黑龙江省召开会议：严惩违法犯罪行为，严肃追责问责",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34746144",
       "source": "thepaper",
-      "hot_score": 0.40092834002541605,
+      "hot_score": 0.4044935776204084,
       "category": "news",
-      "published_at": "2026-12-20T16:08:00.655470+00:00",
+      "published_at": "2026-12-20T20:01:45.298613+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
         "澎湃新闻",
         "新闻"
       ],
-      "fetched_at": "2026-12-20T16:08:00.655474+00:00",
-      "id": "a46f81e0-06cf-41bb-b037-4a92658d4c2e"
+      "fetched_at": "2026-12-20T20:01:45.298615+00:00",
+      "id": "67dc8596-3125-4a6d-ab54-ad4c1a0a6402"
     },
     {
       "title": "The wastefulness of tech",
@@ -3267,21 +3420,72 @@
       "id": "8e109d6f-7acc-44e2-86d2-a6560a2182f0"
     },
     {
-      "title": "哈尔滨市政府被约谈后，黑龙江省召开会议：严惩违法犯罪行为，严肃追责问责",
-      "summary": "澎湃新闻 - 哈尔滨市政府被约谈后，黑龙江省召开会议：严惩违法犯罪行为，严肃追责问责",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34746144",
-      "source": "thepaper",
-      "hot_score": 0.3806432752027015,
-      "category": "news",
-      "published_at": "2026-12-20T16:08:00.655440+00:00",
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "summary": "421 points | 226 comments",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "source": "hackernews",
+      "hot_score": 0.38230012468902314,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726766+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
-        "澎湃新闻",
-        "新闻"
+        "hacker-news",
+        "tech"
       ],
-      "fetched_at": "2026-12-20T16:08:00.655446+00:00",
-      "id": "d4d2138a-b2e6-4560-a3c5-c9cf94042a43"
+      "fetched_at": "2026-12-20T20:00:57.726768+00:00",
+      "id": "752b9f0a-4d00-4c7a-947d-b6d216f8ed21"
+    },
+    {
+      "title": "What code looks like when you're blind",
+      "summary": "494 points | 65 comments",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "source": "hackernews",
+      "hot_score": 0.37693074091530093,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726760+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726762+00:00",
+      "id": "dd2e43d6-02a7-4e2b-89ef-628f552788f1"
+    },
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "summary": "464 points | 117 comments",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "source": "hackernews",
+      "hot_score": 0.3740670695693158,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726589+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726592+00:00",
+      "id": "efb2bc46-6522-4ce8-b3ed-2f5b62abffb5"
+    },
+    {
+      "title": "Anthropic 一出事，站里都静悄悄？",
+      "summary": "## 起因：\r\nhttps://x.com/Sam_McCandlish/status/2134118897267728668\r\n\r\nhttps://www.anthropic.com/news/ex",
+      "url": "https://www.v2ex.com/t/1266041",
+      "source": "v2ex",
+      "hot_score": 0.369890882189754,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:50.730727+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "V2EX",
+        "claude"
+      ],
+      "fetched_at": "2026-12-20T20:01:50.730744+00:00",
+      "id": "b3f083ae-d31e-429c-a43e-b4fc9a0db1c3"
     },
     {
       "title": "同曦男篮投资人实名举报黑哨，相关人士：或面临重罚",
@@ -3301,40 +3505,6 @@
       "id": "e822a706-0473-457d-8746-22d6236d6d3a"
     },
     {
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "summary": "400 points | 213 comments",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "source": "hackernews",
-      "hot_score": 0.3626253646837021,
-      "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455645+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "hacker-news",
-        "tech"
-      ],
-      "fetched_at": "2026-12-20T16:07:06.455647+00:00",
-      "id": "be7b1427-3d31-4a1f-94aa-56695257594c"
-    },
-    {
-      "title": "Anthropic 一出事，站里都静悄悄？",
-      "summary": "## 起因：\r\nhttps://x.com/Sam_McCandlish/status/2134118897267728668\r\n\r\nhttps://www.anthropic.com/news/ex",
-      "url": "https://www.v2ex.com/t/1266041",
-      "source": "v2ex",
-      "hot_score": 0.35797173216555,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:06.642155+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "V2EX",
-        "claude"
-      ],
-      "fetched_at": "2026-12-20T16:08:06.642170+00:00",
-      "id": "df5b9570-f83e-4869-a1dd-933f3320f82f"
-    },
-    {
       "title": "推荐免费工具，AntV 开源社区出品数据可视化产品 Sive",
       "summary": "AntV Sive，See it Live, Share it Real. 让数据跃然眼前，让每一份洞察即刻可见、轻松分享。 他可以让做数据可视化变得非常简单。",
       "url": "https://juejin.cn/post/7678318381181124659",
@@ -3352,21 +3522,38 @@
       "id": "df0b0717-ef1d-41b3-8815-c6e7e1f443a8"
     },
     {
-      "title": "What code looks like when you're blind",
-      "summary": "454 points | 59 comments",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "summary": "359 points | 273 comments",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
       "source": "hackernews",
-      "hot_score": 0.3461586650040868,
+      "hot_score": 0.35473728798391574,
       "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455653+00:00",
+      "published_at": "2026-12-20T20:00:57.726744+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
         "hacker-news",
         "tech"
       ],
-      "fetched_at": "2026-12-20T16:07:06.455655+00:00",
-      "id": "cb3e4745-4341-4e17-a091-8a1911a0957e"
+      "fetched_at": "2026-12-20T20:00:57.726745+00:00",
+      "id": "1cfff9d0-7796-4356-b648-9182ef49d88d"
+    },
+    {
+      "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+      "summary": "澎湃新闻 - 2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34747239",
+      "source": "thepaper",
+      "hot_score": 0.3537827308685873,
+      "category": "news",
+      "published_at": "2026-12-20T20:01:45.298605+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T20:01:45.298607+00:00",
+      "id": "6ad6f9cf-70f6-428c-9a81-662ff3b38fca"
     },
     {
       "title": "特朗普：美国不生产芯片，芯片是中国造，来自中国台湾",
@@ -3386,40 +3573,6 @@
       "id": "5fade835-94d8-454b-97d4-e52d4e17c5c4"
     },
     {
-      "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
-      "summary": "澎湃新闻 - 2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34747239",
-      "source": "thepaper",
-      "hot_score": 0.3358968086820078,
-      "category": "news",
-      "published_at": "2026-12-20T16:08:00.655419+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "澎湃新闻",
-        "新闻"
-      ],
-      "fetched_at": "2026-12-20T16:08:00.655426+00:00",
-      "id": "ad8b361a-a6e9-4ed4-a430-672153e526ea"
-    },
-    {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "summary": "331 points | 256 comments",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "source": "hackernews",
-      "hot_score": 0.3286180501279749,
-      "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455630+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "hacker-news",
-        "tech"
-      ],
-      "fetched_at": "2026-12-20T16:07:06.455632+00:00",
-      "id": "ce3b592b-430c-4fa9-9c0f-a1377cba450c"
-    },
-    {
       "title": "[求助] 先接受保底 Offer，还是继续等机会",
       "summary": "被裁三个多月了，最近拿到一个 Offer，反复纠结了好几天，想听听大家的意见~\r\n\r\n**个人情况：**\r\n- 30 岁不到，硕士，4 年不到的开发经验。\r\n- 有国内互联网和外企工作经历，上一份年包",
       "url": "https://www.v2ex.com/t/1265894",
@@ -3435,6 +3588,23 @@
       ],
       "fetched_at": "2026-12-20T00:23:13.135247+00:00",
       "id": "2d5115eb-9bba-417f-8940-9b36be19aca9"
+    },
+    {
+      "title": "Notes from atop the A.I. summit",
+      "summary": "314 points | 249 comments",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "source": "hackernews",
+      "hot_score": 0.3139299713036267,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726806+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726808+00:00",
+      "id": "164d0947-19c7-49cd-9efd-41427673291a"
     },
     {
       "title": "ADHD Simulator",
@@ -3454,21 +3624,21 @@
       "id": "9408e03e-ce71-40f1-8831-acf1d6cb8ac6"
     },
     {
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "summary": "330 points | 187 comments",
-      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "title": "City Wikis could make the internet kinda fun again",
+      "summary": "360 points | 119 comments",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
       "source": "hackernews",
-      "hot_score": 0.3032020571442209,
+      "hot_score": 0.30032753241019705,
       "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455581+00:00",
+      "published_at": "2026-12-20T20:00:57.726772+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
         "hacker-news",
         "tech"
       ],
-      "fetched_at": "2026-12-20T16:07:06.455584+00:00",
-      "id": "8902b3df-2b67-4d03-ac56-b0fd6196afef"
+      "fetched_at": "2026-12-20T20:00:57.726774+00:00",
+      "id": "774c25a4-f8a1-484e-812c-6097a1191dcd"
     },
     {
       "title": "Can you prove why your AI declined a customer?",
@@ -3487,23 +3657,6 @@
       ],
       "fetched_at": "2026-12-20T16:08:04.912654+00:00",
       "id": "566b43f0-bd6a-42fa-9500-b25a0d35003b"
-    },
-    {
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "summary": "358 points | 96 comments",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "source": "hackernews",
-      "hot_score": 0.29067304651842657,
-      "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455484+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "hacker-news",
-        "tech"
-      ],
-      "fetched_at": "2026-12-20T16:07:06.455489+00:00",
-      "id": "10214d0d-8d0b-4e61-8d0f-54b5d4597a43"
     },
     {
       "title": "直播丨南方大暴雪，下到“顶”了！四预警齐发，雨雪最强时段全监看",
@@ -3540,21 +3693,21 @@
       "id": "f66e821d-204c-45c3-b59d-f2f068d7acaf"
     },
     {
-      "title": "City Wikis could make the internet kinda fun again",
-      "summary": "335 points | 112 comments",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "summary": "308 points | 171 comments",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
       "source": "hackernews",
-      "hot_score": 0.27993389455346007,
+      "hot_score": 0.28171366866129327,
       "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455661+00:00",
+      "published_at": "2026-12-20T20:00:57.726754+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
         "hacker-news",
         "tech"
       ],
-      "fetched_at": "2026-12-20T16:07:06.455663+00:00",
-      "id": "15294cfc-9604-42ad-814f-0515c3f32cf9"
+      "fetched_at": "2026-12-20T20:00:57.726756+00:00",
+      "id": "2a333cad-0805-4a6d-b0a7-cf67f6a8855b"
     },
     {
       "title": "UWS woman still lives with 2 turtles she saved from soup in 1975",
@@ -3608,6 +3761,23 @@
       "id": "b050397b-09c3-4280-922e-c59985f7c005"
     },
     {
+      "title": "现在还有人使用 vim 吗？",
+      "summary": "我是一般的编辑器基本不用了，vim 还在用，但用的也不多了。\r\n\r\n不过现在用的插件基本都是 ai 写的，实现了插件自由😂",
+      "url": "https://www.v2ex.com/t/1266006",
+      "source": "v2ex",
+      "hot_score": 0.23863927883209937,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:50.730765+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "V2EX",
+        "vim"
+      ],
+      "fetched_at": "2026-12-20T20:01:50.730769+00:00",
+      "id": "d29616a9-5e2f-4581-9031-704e561e0fc5"
+    },
+    {
       "title": "Gitlab.com now supports post-quantum SSH keys",
       "summary": "309 points | 42 comments",
       "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
@@ -3623,6 +3793,58 @@
       ],
       "fetched_at": "2026-12-20T16:07:06.455814+00:00",
       "id": "8f1ea345-e14c-409e-a30b-1be20bb24aab"
+    },
+    {
+      "title": "What's the biggest project you've ever built based on Lines of Code (LOC)?",
+      "summary": "Mine is sitting at 16,004 lines. 👀  And it's not a website, an API wrapper, or another basic CRUD...",
+      "url": "https://dev.to/akhourianmolkumar/whats-the-biggest-project-youve-ever-built-based-on-lines-of-code-loc-2mii",
+      "source": "devto",
+      "hot_score": 0.23505968964961788,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205163+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F47oa2vsoe2nj46x8jcut.png",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "discuss",
+        "buildinpublic"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205166+00:00",
+      "id": "75179f0d-cd80-4beb-b45f-eae0ed515aa5"
+    },
+    {
+      "title": "内塔尼亚胡呼吁推翻以色列新政府，特拉维夫再爆反政府示威活动",
+      "summary": "澎湃新闻 - 内塔尼亚胡呼吁推翻以色列新政府，特拉维夫再爆反政府示威活动",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34746640",
+      "source": "thepaper",
+      "hot_score": 0.2279005112846549,
+      "category": "news",
+      "published_at": "2026-12-20T20:01:45.298620+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T20:01:45.298622+00:00",
+      "id": "2ef12b20-39cf-41ac-abcd-f4974b75794f"
+    },
+    {
+      "title": "朋友圈只敢晒“二级快乐”？央媒：幸福何须退让，攀比心才该退场",
+      "summary": "澎湃新闻 - 朋友圈只敢晒“二级快乐”？央媒：幸福何须退让，攀比心才该退场",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34745624",
+      "source": "thepaper",
+      "hot_score": 0.2279005112846549,
+      "category": "news",
+      "published_at": "2026-12-20T20:01:45.298718+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T20:01:45.298721+00:00",
+      "id": "69d230eb-5eeb-4cd9-85fe-02f3130f97fb"
     },
     {
       "title": "Don't Pay Claude API Rates",
@@ -3642,6 +3864,23 @@
       "id": "ec1e7ac9-395c-4898-b599-70d9a4c99259"
     },
     {
+      "title": "莎拉被弹劾，但杜特尔特家族尚未在菲律宾权力竞争中出局",
+      "summary": "澎湃新闻 - 莎拉被弹劾，但杜特尔特家族尚未在菲律宾权力竞争中出局",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34744029",
+      "source": "thepaper",
+      "hot_score": 0.22432092210217341,
+      "category": "news",
+      "published_at": "2026-12-20T20:01:45.298812+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T20:01:45.298815+00:00",
+      "id": "cf61d92e-5dce-48bf-8583-09b32638abcc"
+    },
+    {
       "title": "工作困境，该何去何从(二)",
       "summary": "坐标南方十八线小城市，软件行业，有房贷。在完全没有准备很仓促的情况下，我决定还是想走人。\r\n\r\n原因很复杂，也很简单：受不了这个环境了。每天上班/下班的休息时间，总是很担心会被群里的领导和老板 at，",
       "url": "https://www.v2ex.com/t/1265869",
@@ -3659,55 +3898,38 @@
       "id": "87595985-8dce-4bd8-8801-dce511a5bab8"
     },
     {
-      "title": "现在还有人使用 vim 吗？",
-      "summary": "我是一般的编辑器基本不用了，vim 还在用，但用的也不多了。\r\n\r\n不过现在用的插件基本都是 ai 写的，实现了插件自由😂",
-      "url": "https://www.v2ex.com/t/1266006",
-      "source": "v2ex",
-      "hot_score": 0.2207492348354225,
+      "title": "We Still Need to Memorise",
+      "summary": "250 points | 94 comments",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "source": "hackernews",
+      "hot_score": 0.21262759743940055,
       "category": "tech",
-      "published_at": "2026-12-20T16:08:06.642194+00:00",
+      "published_at": "2026-12-20T20:00:57.726631+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
-        "V2EX",
-        "vim"
+        "hacker-news",
+        "tech"
       ],
-      "fetched_at": "2026-12-20T16:08:06.642200+00:00",
-      "id": "0e1bba62-9c3e-4b05-8be4-440be5b5c28a"
+      "fetched_at": "2026-12-20T20:00:57.726633+00:00",
+      "id": "6d59b90c-5d21-4398-8538-a77d5538ed42"
     },
     {
-      "title": "内塔尼亚胡呼吁推翻以色列新政府，特拉维夫再爆反政府示威活动",
-      "summary": "澎湃新闻 - 内塔尼亚胡呼吁推翻以色列新政府，特拉维夫再爆反政府示威活动",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34746640",
-      "source": "thepaper",
-      "hot_score": 0.22015261528181324,
-      "category": "news",
-      "published_at": "2026-12-20T16:08:00.655457+00:00",
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "summary": "239 points | 110 comments",
+      "url": "https://github.com/marcoarment/flame",
+      "source": "hackernews",
+      "hot_score": 0.21047984392991165,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726846+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
-        "澎湃新闻",
-        "新闻"
+        "hacker-news",
+        "tech"
       ],
-      "fetched_at": "2026-12-20T16:08:00.655461+00:00",
-      "id": "896ce7b9-0ef7-447e-9bdb-a562d4b4da1b"
-    },
-    {
-      "title": "朋友圈只敢晒“二级快乐”？央媒：幸福何须退让，攀比心才该退场",
-      "summary": "澎湃新闻 - 朋友圈只敢晒“二级快乐”？央媒：幸福何须退让，攀比心才该退场",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34745624",
-      "source": "thepaper",
-      "hot_score": 0.21179994153128373,
-      "category": "news",
-      "published_at": "2026-12-20T16:08:00.655569+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "澎湃新闻",
-        "新闻"
-      ],
-      "fetched_at": "2026-12-20T16:08:00.655574+00:00",
-      "id": "255ab06e-88af-4180-a5a9-683a3a804402"
+      "fetched_at": "2026-12-20T20:00:57.726847+00:00",
+      "id": "289ccbf9-0a9c-4017-8ecb-c276088f1b3e"
     },
     {
       "title": "@88.com 完美邮箱即将停止运营",
@@ -3727,21 +3949,21 @@
       "id": "800e1a6f-866c-44e8-bde7-8f6c84d9aa38"
     },
     {
-      "title": "FLAME: Modified LAME MP3 encoder",
-      "summary": "228 points | 107 comments",
-      "url": "https://github.com/marcoarment/flame",
-      "source": "hackernews",
-      "hot_score": 0.20153808520920466,
-      "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455712+00:00",
+      "title": "白岩松：查清疑似病猪肉去向，尽最大努力封存扣留，提升大家的安全感",
+      "summary": "澎湃新闻 - 白岩松：查清疑似病猪肉去向，尽最大努力封存扣留，提升大家的安全感",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34746308",
+      "source": "thepaper",
+      "hot_score": 0.2070195743868462,
+      "category": "news",
+      "published_at": "2026-12-20T20:01:45.298710+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
-        "hacker-news",
-        "tech"
+        "澎湃新闻",
+        "新闻"
       ],
-      "fetched_at": "2026-12-20T16:07:06.455714+00:00",
-      "id": "e007de19-ae29-418b-be5b-77faf69d812f"
+      "fetched_at": "2026-12-20T20:01:45.298712+00:00",
+      "id": "85397713-a022-4031-ac97-d9b7f56a9081"
     },
     {
       "title": "韩文秀：要扎实有序化解地方政府债务风险，严防新增隐性债务、变相举债",
@@ -3761,23 +3983,6 @@
       "id": "8a882191-9645-4ad8-92cb-da2b6046d8fe"
     },
     {
-      "title": "白岩松：查清疑似病猪肉去向，尽最大努力封存扣留，提升大家的安全感",
-      "summary": "澎湃新闻 - 白岩松：查清疑似病猪肉去向，尽最大努力封存扣留，提升大家的安全感",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34746308",
-      "source": "thepaper",
-      "hot_score": 0.193304735369397,
-      "category": "news",
-      "published_at": "2026-12-20T16:08:00.655556+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "澎湃新闻",
-        "新闻"
-      ],
-      "fetched_at": "2026-12-20T16:08:00.655560+00:00",
-      "id": "5a328231-a958-43c2-ade7-a242c4fa8c64"
-    },
-    {
       "title": "Step-5-Preview 上手实测：3D 游戏、金融分析、网页设计一次跑完",
       "summary": "最近我又在 WorkBuddy 里面测试了一个新模型：Step-5-Preview。 Step 5 Preview，一款面向真实世界 Agentic 任务的旗舰基座模型。Step 5 Preview ",
       "url": "https://juejin.cn/post/7687916128797016098",
@@ -3795,6 +4000,23 @@
       "id": "bdd3e971-682b-4f3a-8882-670bc8d8f4e3"
     },
     {
+      "title": "言短意长｜相机手机“变”电源线，顺丰一句“误取”难服众",
+      "summary": "澎湃新闻 - 言短意长｜相机手机“变”电源线，顺丰一句“误取”难服众",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34746224",
+      "source": "thepaper",
+      "hot_score": 0.18554203929195726,
+      "category": "news",
+      "published_at": "2026-12-20T20:01:45.298669+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T20:01:45.298673+00:00",
+      "id": "370dc0ba-cd39-4550-9573-36f4fbb461fe"
+    },
+    {
       "title": "各位作为一名 90 年程序员，在当前经济下行情况，应当如何自处和怎么找备选求财之路？",
       "summary": "各位作为一名 90 年程序员，在当前经济下行情况，应当如何自处和怎么找备选求财之路？",
       "url": "https://www.v2ex.com/t/1265999",
@@ -3810,23 +4032,6 @@
       ],
       "fetched_at": "2026-12-20T16:08:06.642212+00:00",
       "id": "01eb45ae-9ee0-4ad8-8486-247c4de4085f"
-    },
-    {
-      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-      "summary": "202 points | 107 comments",
-      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-      "source": "hackernews",
-      "hot_score": 0.18292355513659606,
-      "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455622+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "hacker-news",
-        "tech"
-      ],
-      "fetched_at": "2026-12-20T16:07:06.455624+00:00",
-      "id": "38f99ec4-5cd4-46de-8d92-7554ea6c25d9"
     },
     {
       "title": "免费版 Typeless来了，不限额度，夯！",
@@ -3863,24 +4068,6 @@
       "id": "9536a62a-eed2-46fa-b095-12fddffb5e1b"
     },
     {
-      "title": "What's the biggest project you've ever built based on Lines of Code (LOC)?",
-      "summary": "Mine is sitting at 16,004 lines. 👀  And it's not a website, an API wrapper, or another basic CRUD...",
-      "url": "https://dev.to/akhourianmolkumar/whats-the-biggest-project-youve-ever-built-based-on-lines-of-code-loc-2mii",
-      "source": "devto",
-      "hot_score": 0.17779262697555648,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912781+00:00",
-      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F47oa2vsoe2nj46x8jcut.png",
-      "source_icon": null,
-      "tags": [
-        "Dev.to",
-        "discuss",
-        "buildinpublic"
-      ],
-      "fetched_at": "2026-12-20T16:08:04.912786+00:00",
-      "id": "b9a0313a-9701-4cba-94b9-fdbfb616c4b1"
-    },
-    {
       "title": "What Happened to 3dfx",
       "summary": "187 points | 113 comments",
       "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
@@ -3913,23 +4100,6 @@
       ],
       "fetched_at": "2026-12-20T00:23:13.135324+00:00",
       "id": "ffe8bdc5-1c5a-417e-8a13-16ea94b7cb73"
-    },
-    {
-      "title": "言短意长｜相机手机“变”电源线，顺丰一句“误取”难服众",
-      "summary": "澎湃新闻 - 言短意长｜相机手机“变”电源线，顺丰一句“误取”难服众",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34746224",
-      "source": "thepaper",
-      "hot_score": 0.1706331923322455,
-      "category": "news",
-      "published_at": "2026-12-20T16:08:00.655504+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "澎湃新闻",
-        "新闻"
-      ],
-      "fetched_at": "2026-12-20T16:08:00.655508+00:00",
-      "id": "d445930e-38f1-4444-a772-7b79bac986a3"
     },
     {
       "title": "“一杀成名”的路易吉获刑逾35年：“我陷入邪恶逻辑，别把我当英雄”",
@@ -4085,21 +4255,56 @@
       "id": "9f6e4f69-d079-4fd8-beae-74e86aa0f895"
     },
     {
-      "title": "We Still Need to Memorise",
-      "summary": "160 points | 66 comments",
-      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "source": "hackernews",
-      "hot_score": 0.13817708861590228,
+      "title": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
+      "summary": "Every developer has a graveyard.  Not a real one—a folder on your hard drive called projects or dev....",
+      "url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
+      "source": "devto",
+      "hot_score": 0.1431835672992596,
       "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455526+00:00",
+      "published_at": "2026-12-20T20:01:49.205154+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fidboghy21j6pj4bhczyg.png",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "productivity",
+        "programming"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205156+00:00",
+      "id": "dc19b368-7c7a-45e5-93f1-fbf30f63f53f"
+    },
+    {
+      "title": "Brilliant computer chip Diné weaving",
+      "summary": "181 points | 21 comments",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "source": "hackernews",
+      "hot_score": 0.1370982656890411,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726874+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
         "hacker-news",
         "tech"
       ],
-      "fetched_at": "2026-12-20T16:07:06.455528+00:00",
-      "id": "7f44cacb-91f6-4518-b278-3aa89807d9c8"
+      "fetched_at": "2026-12-20T20:00:57.726875+00:00",
+      "id": "c13d5bba-43a0-4f6f-b982-accd96239251"
+    },
+    {
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "summary": "166 points | 50 comments",
+      "url": "https://mightycamera.com/pro",
+      "source": "hackernews",
+      "hot_score": 0.13674030677079294,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726681+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726684+00:00",
+      "id": "b58f2f8b-05fd-4b2e-9716-15abb9a8199a"
     },
     {
       "title": "言短意长丨要求学生直播带货到晚上10点？教学改革不能跑偏",
@@ -4117,23 +4322,6 @@
       ],
       "fetched_at": "2026-12-20T00:23:06.843323+00:00",
       "id": "055a475f-5d37-4b63-a0e9-35378114188a"
-    },
-    {
-      "title": "Brilliant computer chip Diné weaving",
-      "summary": "179 points | 21 comments",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "source": "hackernews",
-      "hot_score": 0.13567128649074345,
-      "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455726+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "hacker-news",
-        "tech"
-      ],
-      "fetched_at": "2026-12-20T16:07:06.455728+00:00",
-      "id": "a3a8c023-784b-4204-80c4-af2c0c67f695"
     },
     {
       "title": "四人共有资产被按一人独有拍卖：三级法院不纠错，检察院介入后重审",
@@ -4221,22 +4409,56 @@
       "id": "91586a83-533c-491f-8eec-9c74a3483083"
     },
     {
-      "title": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
-      "summary": "Every developer has a graveyard.  Not a real one—a folder on your hard drive called projects or dev....",
-      "url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
+      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+      "summary": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars.",
+      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
       "source": "devto",
-      "hot_score": 0.128869823579598,
+      "hot_score": 0.12468902318977192,
       "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912758+00:00",
-      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fidboghy21j6pj4bhczyg.png",
+      "published_at": "2026-12-20T20:01:49.205144+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ibrvbdwd4sy75u987sx.jpg",
       "source_icon": null,
       "tags": [
         "Dev.to",
-        "productivity",
+        "ai",
         "programming"
       ],
-      "fetched_at": "2026-12-20T16:08:04.912762+00:00",
-      "id": "bb418424-5545-4f6e-b781-cb6c0ae5403a"
+      "fetched_at": "2026-12-20T20:01:49.205147+00:00",
+      "id": "4ef34ec4-bbc2-47af-871e-af72d4bad287"
+    },
+    {
+      "title": "40C3 – Schedule Calendar",
+      "summary": "160 points | 24 comments",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "source": "hackernews",
+      "hot_score": 0.12313786787736328,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726696+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726698+00:00",
+      "id": "9a563487-282b-4b84-9b3b-f784f2273307"
+    },
+    {
+      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "summary": "151 points | 37 comments",
+      "url": "https://github.com/jordanful/supergif",
+      "source": "hackernews",
+      "hot_score": 0.12134807328612252,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726749+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726751+00:00",
+      "id": "958a7625-1254-4e49-a7a0-a9e20cefd903"
     },
     {
       "title": "低温黄警+大风蓝警！多地最低气温较历史同期偏低7℃以上",
@@ -4273,21 +4495,73 @@
       "id": "e7358c71-851f-4863-a1ed-e342dfd9c9af"
     },
     {
+      "title": "招商业务换私人号码一直骚扰",
+      "summary": "去年还是前面，招商银行有个男业务用 95 开头号码打过来推销理财，我没耐心听，直接跟他说我不需要，不要再打过来了，他好像听不懂，一直介绍，我直接挂断。这个业务好像有报复心理，隔了 1 个多钟，用私人号",
+      "url": "https://www.v2ex.com/t/1266051",
+      "source": "v2ex",
+      "hot_score": 0.11931963941604969,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:50.730787+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "V2EX",
+        "qna"
+      ],
+      "fetched_at": "2026-12-20T20:01:50.730790+00:00",
+      "id": "1eb6f516-d28c-4fad-8fff-c9e9ba1ea54b"
+    },
+    {
       "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "summary": "132 points | 45 comments",
+      "summary": "142 points | 47 comments",
       "url": "https://github.com/gianklug/esp-dect",
       "source": "hackernews",
-      "hot_score": 0.11061326523915495,
+      "hot_score": 0.11848440194013733,
       "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455698+00:00",
+      "published_at": "2026-12-20T20:00:57.726851+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
         "hacker-news",
         "tech"
       ],
-      "fetched_at": "2026-12-20T16:07:06.455700+00:00",
-      "id": "79e5f133-98b5-456f-92a4-ae7b74a0d7e3"
+      "fetched_at": "2026-12-20T20:00:57.726853+00:00",
+      "id": "346873de-70a6-4d59-a68e-8fa1cd87b7f4"
+    },
+    {
+      "title": "I paid 25x for an AI reviewer. One written range rule did better.",
+      "summary": "My QA agent's reviewer cost $0.133 a run against $0.005 and still said PASS 7 times in 10 on tests that should fail. One written range rule made it INVALID 10…",
+      "url": "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci",
+      "source": "devto",
+      "hot_score": 0.11752984482480894,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205211+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fbb6b30f2-7557-4b1f-bf52-31c933be226f%2Fpublic",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "ai",
+        "agents"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205213+00:00",
+      "id": "cf82668f-0993-4658-b417-1dfbd9a92bb0"
+    },
+    {
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "summary": "133 points | 46 comments",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "source": "hackernews",
+      "hot_score": 0.1116831824934225,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726623+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726626+00:00",
+      "id": "76527dca-781a-4c31-91ee-a4399b29e18c"
     },
     {
       "title": "异域采风录｜20多年前韩国人觉得一个人吃饭很尴尬，为什么现在不“尬”了？",
@@ -4307,24 +4581,6 @@
       "id": "97044cad-f197-49e1-8ed7-577da9384d95"
     },
     {
-      "title": "I paid 25x for an AI reviewer. One written range rule did better.",
-      "summary": "My QA agent's reviewer cost $0.133 a run against $0.005 and still said PASS 7 times in 10 on tests that should fail. One written range rule made it INVALID 10…",
-      "url": "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci",
-      "source": "devto",
-      "hot_score": 0.11037461741771125,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912825+00:00",
-      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2Fbb6b30f2-7557-4b1f-bf52-31c933be226f%2Fpublic",
-      "source_icon": null,
-      "tags": [
-        "Dev.to",
-        "ai",
-        "agents"
-      ],
-      "fetched_at": "2026-12-20T16:08:04.912832+00:00",
-      "id": "a13fdcaa-568a-4f6d-8699-45cd1ff2c195"
-    },
-    {
       "title": "最前“研”｜二手存储产品价格普遍回落，服务器内存最高跌五成",
       "summary": "澎湃新闻 - 最前“研”｜二手存储产品价格普遍回落，服务器内存最高跌五成",
       "url": "https://www.thepaper.cn/newsDetail_forward_34646676",
@@ -4342,21 +4598,21 @@
       "id": "f9b39291-f362-437d-9a6a-51320a5e4eb4"
     },
     {
-      "title": "招商业务换私人号码一直骚扰",
-      "summary": "去年还是前面，招商银行有个男业务用 95 开头号码打过来推销理财，我没耐心听，直接跟他说我不需要，不要再打过来了，他好像听不懂，一直介绍，我直接挂断。这个业务好像有报复心理，隔了 1 个多钟，用私人号",
-      "url": "https://www.v2ex.com/t/1266051",
-      "source": "v2ex",
-      "hot_score": 0.10739151964966501,
+      "title": "Mistral 5 Architecture Notes",
+      "summary": "147 points | 7 comments",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "source": "hackernews",
+      "hot_score": 0.10774563439269284,
       "category": "tech",
-      "published_at": "2026-12-20T16:08:06.642229+00:00",
+      "published_at": "2026-12-20T20:00:57.726532+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
-        "V2EX",
-        "qna"
+        "hacker-news",
+        "tech"
       ],
-      "fetched_at": "2026-12-20T16:08:06.642232+00:00",
-      "id": "c6faccf7-1cc0-4175-af79-bb40e2b31f95"
+      "fetched_at": "2026-12-20T20:00:57.726537+00:00",
+      "id": "17dfcfe2-1b2d-4f08-b065-34cc214c1912"
     },
     {
       "title": "做 FDE 精力消耗过大太疲劳怎么缓解？",
@@ -4374,6 +4630,57 @@
       ],
       "fetched_at": "2026-12-20T16:08:06.642240+00:00",
       "id": "3c022da2-9d5a-4ba8-8da1-d07d6b26fb52"
+    },
+    {
+      "title": "自己做了个浏览器里能联机的搜打撤，想请 V 友帮忙试两局",
+      "summary": "最近做了个叫《奇袭阿克》的小游戏，俯视角，进地图翻箱子、打机甲，捡到好东西得坐电梯撤出来才算带回家。\r\n\r\n画面用 Three.js 做的，联机走 WebSocket。电脑上用键鼠，手机上全靠两根大拇",
+      "url": "https://www.v2ex.com/t/1266033",
+      "source": "v2ex",
+      "hot_score": 0.10738767547444472,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:50.730821+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "V2EX",
+        "create"
+      ],
+      "fetched_at": "2026-12-20T20:01:50.730823+00:00",
+      "id": "75203450-4545-41cc-b63b-cce8b2f14bc1"
+    },
+    {
+      "title": "为了充分利用 Gemini Ultra 订阅，做了个工具利用 Google Drive 给电脑扩容 30T 的磁盘空间，性能极其强悍",
+      "summary": "分享一下最近用 Go 写的一个开源工具 **Hollow**。\r\n\r\n仓库地址：https://github.com/wspl/hollow\r\n协议采用 MIT + NO CLAUDE License",
+      "url": "https://www.v2ex.com/t/1266032",
+      "source": "v2ex",
+      "hot_score": 0.10738767547444472,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:50.730811+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "V2EX",
+        "create"
+      ],
+      "fetched_at": "2026-12-20T20:01:50.730814+00:00",
+      "id": "64aa4a34-2d6e-4203-8353-a9955dd571cc"
+    },
+    {
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "summary": "145 points | 9 comments",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "source": "hackernews",
+      "hot_score": 0.10702971655619656,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726868+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726870+00:00",
+      "id": "c0833013-08cb-4053-bc01-b8557f11aed8"
     },
     {
       "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
@@ -4425,23 +4732,6 @@
       ],
       "fetched_at": "2026-12-20T16:08:06.642268+00:00",
       "id": "9aaf48ed-f1cb-4936-b5a9-414b2647919f"
-    },
-    {
-      "title": "自己做了个浏览器里能联机的搜打撤，想请 V 友帮忙试两局",
-      "summary": "最近做了个叫《奇袭阿克》的小游戏，俯视角，进地图翻箱子、打机甲，捡到好东西得坐电梯撤出来才算带回家。\r\n\r\n画面用 Three.js 做的，联机走 WebSocket。电脑上用键鼠，手机上全靠两根大拇",
-      "url": "https://www.v2ex.com/t/1266033",
-      "source": "v2ex",
-      "hot_score": 0.1014253241135725,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:06.642246+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "V2EX",
-        "create"
-      ],
-      "fetched_at": "2026-12-20T16:08:06.642248+00:00",
-      "id": "63527084-3f02-47a1-9de7-2897a7b60cc8"
     },
     {
       "title": "停赛10场、罚款10万元！CBA重罚陈广川",
@@ -4529,21 +4819,22 @@
       "id": "31ae9ee6-8f78-48e3-8d0d-16b4eace0d62"
     },
     {
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "summary": "133 points | 9 comments",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "source": "hackernews",
-      "hot_score": 0.09844222634552625,
+      "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
+      "summary": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
+      "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+      "source": "devto",
+      "hot_score": 0.098438702518241,
       "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455733+00:00",
-      "image_url": null,
+      "published_at": "2026-12-20T20:01:49.205123+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy43m55rwnqq91zjvtrft.jpg",
       "source_icon": null,
       "tags": [
-        "hacker-news",
-        "tech"
+        "Dev.to",
+        "ai",
+        "productivity"
       ],
-      "fetched_at": "2026-12-20T16:07:06.455735+00:00",
-      "id": "dec22fef-ded4-43d5-8b09-cab735e57fc5"
+      "fetched_at": "2026-12-20T20:01:49.205126+00:00",
+      "id": "df711156-28bc-449e-989a-ca15e7219037"
     },
     {
       "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
@@ -4563,6 +4854,23 @@
       "id": "4c4c533c-c0a6-47a0-be42-7ee11ed3075b"
     },
     {
+      "title": "3FS: High Performance Distributed Filesystem",
+      "summary": "120 points | 31 comments",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "source": "hackernews",
+      "hot_score": 0.0970068668452484,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726476+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726503+00:00",
+      "id": "fb318fc5-cc8b-40d0-aea1-6cf3d876d2b2"
+    },
+    {
       "title": "茅台集团：2027年代售模式实施“赛马”机制，配套“超额累进激励”佣金制度",
       "summary": "澎湃新闻 - 茅台集团：2027年代售模式实施“赛马”机制，配套“超额累进激励”佣金制度",
       "url": "https://www.thepaper.cn/newsDetail_forward_34747240",
@@ -4578,40 +4886,6 @@
       ],
       "fetched_at": "2026-12-20T16:08:00.655622+00:00",
       "id": "25f9226b-6844-4fc4-8ff9-1343bf8a6995"
-    },
-    {
-      "title": "Notes from atop the A.I. summit",
-      "summary": "107 points | 49 comments",
-      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-      "source": "hackernews",
-      "hot_score": 0.09420333114440928,
-      "category": "tech",
-      "published_at": "2026-12-20T00:22:19.722671+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "hacker-news",
-        "tech"
-      ],
-      "fetched_at": "2026-12-20T00:22:19.722676+00:00",
-      "id": "677c79f5-277d-45f1-8a69-4aa2f92319b6"
-    },
-    {
-      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-      "summary": "114 points | 30 comments",
-      "url": "https://github.com/jordanful/supergif",
-      "source": "hackernews",
-      "hot_score": 0.0923567068987119,
-      "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455614+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "hacker-news",
-        "tech"
-      ],
-      "fetched_at": "2026-12-20T16:07:06.455617+00:00",
-      "id": "453a7a3e-9c8d-48ec-bf5d-333a7ae6e310"
     },
     {
       "title": "The idea was so cool I just had to try it",
@@ -4717,6 +4991,23 @@
       "id": "8510b6cd-5607-407b-bdcf-d7296ee4ca3e"
     },
     {
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "summary": "101 points | 45 comments",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "source": "hackernews",
+      "hot_score": 0.0884158528072928,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726650+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726672+00:00",
+      "id": "b566d897-0982-4823-b21f-ca08a6cec168"
+    },
+    {
       "title": "PureDarwin 2026.12: A Fresh Start",
       "summary": "112 points | 15 comments",
       "url": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
@@ -4751,39 +5042,39 @@
       "id": "47450a80-4771-4871-a4d8-33605141e394"
     },
     {
-      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-      "summary": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars.",
-      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
-      "source": "devto",
-      "hot_score": 0.08173687884446725,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912745+00:00",
-      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ibrvbdwd4sy75u987sx.jpg",
-      "source_icon": null,
-      "tags": [
-        "Dev.to",
-        "ai",
-        "programming"
-      ],
-      "fetched_at": "2026-12-20T16:08:04.912749+00:00",
-      "id": "bee071c9-5e00-4a3f-b876-a5d8bab13691"
-    },
-    {
-      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "summary": "102 points | 20 comments",
-      "url": "https://mightycamera.com/pro",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "summary": "95 points | 33 comments",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
       "source": "hackernews",
-      "hot_score": 0.08018566800508319,
+      "hot_score": 0.07982483876933724,
       "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455547+00:00",
+      "published_at": "2026-12-20T20:00:57.726835+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
         "hacker-news",
         "tech"
       ],
-      "fetched_at": "2026-12-20T16:07:06.455550+00:00",
-      "id": "0d0590db-0aee-4e19-ba0d-6fd487cb82ea"
+      "fetched_at": "2026-12-20T20:00:57.726836+00:00",
+      "id": "2398ea63-8e62-4d3f-9085-47ddbf0cb8f7"
+    },
+    {
+      "title": "To Ship or Not to Ship... Not Quite",
+      "summary": "A receipt and return tracker, built in one week.   TL;DR: Not Quite is a free receipt and return...",
+      "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+      "source": "devto",
+      "hot_score": 0.07934756021167304,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205072+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhk7q33b92bujnt4csvyt.gif",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "ai",
+        "showdev"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205085+00:00",
+      "id": "5671ce90-77b4-4799-9cc8-43c623c0412c"
     },
     {
       "title": "Is This a Pigeon? (×300)",
@@ -4803,21 +5094,39 @@
       "id": "f1f8a1ba-bf7d-442a-b3a8-5b8311a9106f"
     },
     {
-      "title": "40C3 – Schedule Calendar",
-      "summary": "105 points | 7 comments",
-      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "source": "hackernews",
-      "hot_score": 0.07767986587992436,
-      "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455536+00:00",
+      "title": "专家学者谈素质教育3.0：应重视价值判断力、跨文化对话能力培养",
+      "summary": "澎湃新闻 - 专家学者谈素质教育3.0：应重视价值判断力、跨文化对话能力培养",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34748412",
+      "source": "thepaper",
+      "hot_score": 0.07815436381751255,
+      "category": "news",
+      "published_at": "2026-12-20T20:01:45.298800+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
-        "hacker-news",
-        "tech"
+        "澎湃新闻",
+        "新闻"
       ],
-      "fetched_at": "2026-12-20T16:07:06.455539+00:00",
-      "id": "e297cf4e-be93-46e0-829c-304c5b55326b"
+      "fetched_at": "2026-12-20T20:01:45.298803+00:00",
+      "id": "5306c0c5-fb14-4e40-9a30-35eaa8295ebc"
+    },
+    {
+      "title": "Prompt Injection Evals — Six Models, One Boundary, Nothing Left the Company",
+      "summary": "Prompt injection evals on six small models. They acted on hidden instructions from never to half the time, and zero data left. Gate the boundary.",
+      "url": "https://dev.to/heyvaldemar/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company-30n8",
+      "source": "devto",
+      "hot_score": 0.07755776562043229,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205255+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fheyvaldemar.com%2Fimages%2Fposts%2Fprompt-injection-evals-ai-agent-boundary.webp",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "ai",
+        "aiagents"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205256+00:00",
+      "id": "c86355ea-67d8-46b5-a18f-a15fd17f4c14"
     },
     {
       "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
@@ -4837,39 +5146,38 @@
       "id": "a4b1264e-c01c-4de1-8e6e-81401468429f"
     },
     {
-      "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
-      "summary": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
-      "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
-      "source": "devto",
-      "hot_score": 0.07577068330837475,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912717+00:00",
-      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy43m55rwnqq91zjvtrft.jpg",
-      "source_icon": null,
-      "tags": [
-        "Dev.to",
-        "ai",
-        "productivity"
-      ],
-      "fetched_at": "2026-12-20T16:08:04.912721+00:00",
-      "id": "b60a9c6e-94a1-417a-9619-4054b95633c6"
-    },
-    {
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "summary": "87 points | 25 comments",
-      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "summary": "99 points | 11 comments",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
       "source": "hackernews",
-      "hot_score": 0.07123637470094445,
+      "hot_score": 0.07481341391386315,
       "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455705+00:00",
+      "published_at": "2026-12-20T20:00:57.726637+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
         "hacker-news",
         "tech"
       ],
-      "fetched_at": "2026-12-20T16:07:06.455707+00:00",
-      "id": "d2380bbc-ba05-44f6-a71b-1722b0506172"
+      "fetched_at": "2026-12-20T20:00:57.726639+00:00",
+      "id": "fabd258b-b367-49e0-9150-3b6c8fea3abf"
+    },
+    {
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "summary": "98 points | 8 comments",
+      "url": "https://github.com/hitxueliang/cancel-without-pain",
+      "source": "hackernews",
+      "hot_score": 0.07302361932262241,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726720+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726722+00:00",
+      "id": "e499353d-5a6b-4d44-9783-6f8fd96c1c98"
     },
     {
       "title": "Low Tech Webring Directory (2025)",
@@ -4887,6 +5195,23 @@
       ],
       "fetched_at": "2026-12-20T00:22:19.722897+00:00",
       "id": "4fe02cf1-39b5-4b5c-b234-a1441c935474"
+    },
+    {
+      "title": "Battle of Kadesh",
+      "summary": "58 points | 73 comments",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+      "source": "hackernews",
+      "hot_score": 0.06765423554890017,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726738+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726740+00:00",
+      "id": "a029d452-ebcf-4806-9fe5-ff449f8347a4"
     },
     {
       "title": "新华社评论员：把准经济工作正确政治方向——论学习贯彻中央经济工作会议精神",
@@ -4921,6 +5246,23 @@
       ],
       "fetched_at": "2026-12-20T00:22:19.722981+00:00",
       "id": "5e897701-db88-453e-806a-03a6b3fe30b5"
+    },
+    {
+      "title": "Great Stalacpipe Organ",
+      "summary": "82 points | 20 comments",
+      "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+      "source": "hackernews",
+      "hot_score": 0.06586444095765942,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726714+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726716+00:00",
+      "id": "6ef3568a-d57f-4321-9d56-8624b90c1a01"
     },
     {
       "title": "张水华夺得莆田马拉松女子组冠军，已连续十周参赛获七冠三亚",
@@ -4974,24 +5316,6 @@
       ],
       "fetched_at": "2026-12-20T00:23:11.742883+00:00",
       "id": "33f6011f-dbe6-4ed1-a87c-7f9bc336c11f"
-    },
-    {
-      "title": "To Ship or Not to Ship... Not Quite",
-      "summary": "A receipt and return tracker, built in one week.   TL;DR: Not Quite is a free receipt and return...",
-      "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
-      "source": "devto",
-      "hot_score": 0.06324167268258049,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912682+00:00",
-      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhk7q33b92bujnt4csvyt.gif",
-      "source_icon": null,
-      "tags": [
-        "Dev.to",
-        "ai",
-        "showdev"
-      ],
-      "fetched_at": "2026-12-20T16:08:04.912688+00:00",
-      "id": "5291cc3d-ec32-4e67-be3d-1a29f70b7de6"
     },
     {
       "title": "The law of leaky abstractions (2002)",
@@ -5111,6 +5435,24 @@
       ],
       "fetched_at": "2026-12-20T00:23:57.511384+00:00",
       "id": "32c1a7c5-35ae-40e2-9367-b41b56910799"
+    },
+    {
+      "title": "Reddit experts please help me!",
+      "summary": "I've been a software developer for decades, but I'm practically a beginner when it comes to...",
+      "url": "https://dev.to/startupcafe/reddit-experts-please-help-me-130i",
+      "source": "devto",
+      "hot_score": 0.05906322151094459,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205175+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmx87cof0uji28koi9cnf.webp",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "help",
+        "mentalhealth"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205178+00:00",
+      "id": "6ee19e8c-3bef-4a49-8429-aa65364bc01a"
     },
     {
       "title": "更多视频新闻&gt;&gt;",
@@ -5317,23 +5659,6 @@
       "id": "0133744f-2794-4e8f-a900-4ac1c9c2925e"
     },
     {
-      "title": "Rome: Rise and Fall – A new C64 strategy game",
-      "summary": "75 points | 8 comments",
-      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-      "source": "hackernews",
-      "hot_score": 0.056559533682156896,
-      "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455499+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "hacker-news",
-        "tech"
-      ],
-      "fetched_at": "2026-12-20T16:07:06.455503+00:00",
-      "id": "c13158b0-cc18-45c9-a07f-574f590d98d9"
-    },
-    {
       "title": "更多社会新闻&gt;&gt;",
       "summary": "新浪热点 - 更多社会新闻&gt;&gt;",
       "url": "http://news.sina.com.cn/society/",
@@ -5366,6 +5691,24 @@
       ],
       "fetched_at": "2026-12-20T00:23:57.511465+00:00",
       "id": "ed18908c-b870-4142-82c1-42c9cff6b7b6"
+    },
+    {
+      "title": "5 tools that helped me stop reaching for my phone between builds",
+      "summary": "You know the moment. You hit run, the build takes 40 seconds, and your hand is already on your phone....",
+      "url": "https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal",
+      "source": "devto",
+      "hot_score": 0.056080230525543354,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205111+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmz6wshf5qvhg7wnoeva7.jpg",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "productivity",
+        "mentalhealth"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205115+00:00",
+      "id": "ff2681e6-0b0d-45e0-b8a1-6dbbba74f5ee"
     },
     {
       "title": "更多体育新闻&gt;&gt;",
@@ -5555,6 +5898,24 @@
       "id": "84ce8dac-05aa-42ff-ba03-4486023d109d"
     },
     {
+      "title": "ReptClip 6.1: Your AI Tool Can Now Work on Your Project Directly",
+      "summary": "Note  ReptClip 6.1 adds an optional MCP server. Your AI tool can read your project, search it and,...",
+      "url": "https://dev.to/reptclip/reptclip-61-your-ai-tool-can-now-work-on-your-project-directly-2gl9",
+      "source": "devto",
+      "hot_score": 0.05369383773722236,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205237+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9wtoqpfkrs9rcxhb9o9c.png",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "mcp",
+        "vscode"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205239+00:00",
+      "id": "760412f5-3170-4a7c-a551-8c582e755dda"
+    },
+    {
       "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
       "summary": "59 points | 31 comments",
       "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
@@ -5570,6 +5931,23 @@
       ],
       "fetched_at": "2026-12-20T16:07:06.455779+00:00",
       "id": "89ca49a5-8d0e-40cf-9385-ee289d962d6c"
+    },
+    {
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "summary": "63 points | 23 comments",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "source": "hackernews",
+      "hot_score": 0.053335878818974204,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726600+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726603+00:00",
+      "id": "d561db6d-65a1-47b3-8867-013db9072bef"
     },
     {
       "title": "更多军事新闻&gt;&gt;",
@@ -5606,24 +5984,6 @@
       "id": "7d961fa3-2ad7-492b-8ed5-cbb475d59073"
     },
     {
-      "title": "Reddit experts please help me!",
-      "summary": "I've been a software developer for decades, but I'm practically a beginner when it comes to...",
-      "url": "https://dev.to/startupcafe/reddit-experts-please-help-me-130i",
-      "source": "devto",
-      "hot_score": 0.05309914027122325,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912797+00:00",
-      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmx87cof0uji28koi9cnf.webp",
-      "source_icon": null,
-      "tags": [
-        "Dev.to",
-        "help",
-        "mentalhealth"
-      ],
-      "fetched_at": "2026-12-20T16:08:04.912801+00:00",
-      "id": "a7dcd785-f3e5-4ec2-bf96-d84328e82b4b"
-    },
-    {
       "title": "【V2.4攻略】#探索解谜# 2.4版本新增世界任务合集导航",
       "summary": "各位旅行者大家好，这里是肝完以后神清气爽的FTFuture 2.4版本渊下宫的世界任务已经全部更新完了，今天如约给大家把导航合集做出来，便于各位旅行者查漏补缺，感谢大",
       "url": "https://www.miyoushe.com/ys/article/14315075",
@@ -5641,24 +6001,6 @@
       "id": "8ebc6153-c423-4143-9d8b-d6e72533db77"
     },
     {
-      "title": "ReptClip 6.1: Your AI Tool Can Now Work on Your Project Directly",
-      "summary": "Note  ReptClip 6.1 adds an optional MCP server. Your AI tool can read your project, search it and,...",
-      "url": "https://dev.to/reptclip/reptclip-61-your-ai-tool-can-now-work-on-your-project-directly-2gl9",
-      "source": "devto",
-      "hot_score": 0.052502520717614,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912881+00:00",
-      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9wtoqpfkrs9rcxhb9o9c.png",
-      "source_icon": null,
-      "tags": [
-        "Dev.to",
-        "mcp",
-        "vscode"
-      ],
-      "fetched_at": "2026-12-20T16:08:04.912886+00:00",
-      "id": "e3bc94ee-22dd-4ebb-98a2-6d1894c5a72b"
-    },
-    {
       "title": "GPT-6.3 Astra 深度实测：看了 10 个社区作品，做了 8 个实验，最后用它给自己剪了一期评测视频",
       "summary": "我在 Codex 中实测 GPT-6.3 Astra，拆解 10 个社区作品并自制 8 个实验，最终靠其音画理解和持续推理能力独立剪出近 7 分钟评测视频。",
       "url": "https://juejin.cn/post/7718358221707460635",
@@ -5674,6 +6016,23 @@
       ],
       "fetched_at": "2026-12-20T05:28:59.812208+00:00",
       "id": "e7f23fbc-97c5-4c85-879c-cf8ecee3771a"
+    },
+    {
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "summary": "62 points | 22 comments",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "source": "hackernews",
+      "hot_score": 0.052262002064229755,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726817+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726819+00:00",
+      "id": "b703bee3-51aa-4abd-93db-5f14fccfd60d"
     },
     {
       "title": "华谊兄弟走到退市边缘：8年亏掉85亿，股价跌破1元",
@@ -5742,6 +6101,24 @@
       ],
       "fetched_at": "2026-12-20T00:23:57.511534+00:00",
       "id": "990eef95-e779-4ad4-bbb8-7c8d2b5524b6"
+    },
+    {
+      "title": "🐾 DEV Pet Corner #11: Show Us Your Pets!",
+      "summary": "TL;DR  DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...",
+      "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-11-show-us-your-pets-1mn5",
+      "source": "devto",
+      "hot_score": 0.05130744494890137,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205134+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkad13lt7sejswv41exw1.jpeg",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "discuss",
+        "community"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205137+00:00",
+      "id": "927fc630-e9dd-4baa-a4e2-85899e365b7b"
     },
     {
       "title": "【V2.4攻略】#探索解谜#食莲者（附密室解谜，华丽宝箱）",
@@ -5844,24 +6221,6 @@
       ],
       "fetched_at": "2026-12-20T00:23:57.511562+00:00",
       "id": "506a0c57-90d0-4a9f-8e85-2a9f5b1236ed"
-    },
-    {
-      "title": "5 tools that helped me stop reaching for my phone between builds",
-      "summary": "You know the moment. You hit run, the build takes 40 seconds, and your hand is already on your phone....",
-      "url": "https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal",
-      "source": "devto",
-      "hot_score": 0.0489228033959585,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912731+00:00",
-      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmz6wshf5qvhg7wnoeva7.jpg",
-      "source_icon": null,
-      "tags": [
-        "Dev.to",
-        "productivity",
-        "mentalhealth"
-      ],
-      "fetched_at": "2026-12-20T16:08:04.912735+00:00",
-      "id": "f6afad13-0022-4ad8-82f0-6ee2334742ef"
     },
     {
       "title": "2026年中国十大科技人物：全球竞争中的产业选择",
@@ -6034,6 +6393,23 @@
       "id": "90a410e9-e9a3-403d-84b0-98f302eb8909"
     },
     {
+      "title": "安踏与体育总局冬运中心续约；坦博尔正式登陆港交所；启承资本领投Bedsure母公司尚佰环球｜消研所周报",
+      "summary": "钛媒体热点 - 安踏与体育总局冬运中心续约；坦博尔正式登陆港交所；启承资本领投Bedsure母公司尚佰环球｜消研所周报",
+      "url": "https://www.tmtpost.com/8245914.html",
+      "source": "tmtpost",
+      "hot_score": 0.046534659372259375,
+      "category": "tech",
+      "published_at": "2026-12-20T20:02:09.880508+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "钛媒体",
+        "科技"
+      ],
+      "fetched_at": "2026-12-20T20:02:09.880510+00:00",
+      "id": "6ca062a5-e0eb-40dd-b1e3-cdad3a5a5ea3"
+    },
+    {
       "title": "魈 | 操作手法、阵容搭配、素材收集、武器选择 攻略合集",
       "summary": "文本&收集：轩瑄丶一步一天坑 ┏ 本帖包含以下内容： 角色攻略 武器选择 阵容搭配 素材收集 ┛ 一年盼一次，一次盼一年！魈，他终于来了！机会难得，一起来看看魈大人该怎么玩吧！ [",
       "url": "https://www.miyoushe.com/ys/article/14297253",
@@ -6068,21 +6444,21 @@
       "id": "0a6a3f14-b3fe-4e7a-b4b7-27378e394af9"
     },
     {
-      "title": "Great Stalacpipe Organ",
-      "summary": "59 points | 10 comments",
-      "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+      "title": "The next version of Bluetooth will stream video",
+      "summary": "47 points | 33 comments",
+      "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
       "source": "hackernews",
-      "hot_score": 0.0458203817171904,
+      "hot_score": 0.04546078261751493,
       "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455571+00:00",
+      "published_at": "2026-12-20T20:00:57.726644+00:00",
       "image_url": null,
       "source_icon": null,
       "tags": [
         "hacker-news",
         "tech"
       ],
-      "fetched_at": "2026-12-20T16:07:06.455574+00:00",
-      "id": "fbdf5436-092d-41a5-be68-ed88b3eac888"
+      "fetched_at": "2026-12-20T20:00:57.726646+00:00",
+      "id": "c1d54e0b-9aeb-48a9-999c-3797e7672c05"
     },
     {
       "title": "【观测枢】申鹤-数据、攻略、材料合集",
@@ -6136,23 +6512,6 @@
       "id": "28637a11-4261-44d7-9094-7baa37ed45a1"
     },
     {
-      "title": "安踏与体育总局冬运中心续约；坦博尔正式登陆港交所；启承资本领投Bedsure母公司尚佰环球｜消研所周报",
-      "summary": "钛媒体热点 - 安踏与体育总局冬运中心续约；坦博尔正式登陆港交所；启承资本领投Bedsure母公司尚佰环球｜消研所周报",
-      "url": "https://www.tmtpost.com/8245914.html",
-      "source": "tmtpost",
-      "hot_score": 0.04474646652069375,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:54.195825+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "钛媒体",
-        "科技"
-      ],
-      "fetched_at": "2026-12-20T16:08:54.195827+00:00",
-      "id": "90354384-7f28-48d2-aa2c-d0b411f5da90"
-    },
-    {
       "title": "【一图流】云堇·角色指南",
       "summary": "这里是阿斯盖特，这一次是云堇的角色指南，长图之后还有内容补充以及角色培养材料图表！ 【更新通知】本篇云堇的攻略已经停止翻新啦~楼主已经发布了新的云堇攻略帖子（点击下方连接直接跳转） [链接",
       "url": "https://www.miyoushe.com/ys/article/14158324",
@@ -6185,24 +6544,6 @@
       ],
       "fetched_at": "2026-12-20T00:23:57.511666+00:00",
       "id": "b45dc292-d948-49d1-a6ac-22213f2015be"
-    },
-    {
-      "title": "Prompt Injection Evals — Six Models, One Boundary, Nothing Left the Company",
-      "summary": "Prompt injection evals on six small models. They acted on hidden instructions from never to half the time, and zero data left. Gate the boundary.",
-      "url": "https://dev.to/heyvaldemar/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company-30n8",
-      "source": "devto",
-      "hot_score": 0.04355322741347525,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912905+00:00",
-      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fheyvaldemar.com%2Fimages%2Fposts%2Fprompt-injection-evals-ai-agent-boundary.webp",
-      "source_icon": null,
-      "tags": [
-        "Dev.to",
-        "ai",
-        "aiagents"
-      ],
-      "fetched_at": "2026-12-20T16:08:04.912907+00:00",
-      "id": "b508f2d9-c1aa-41ea-a4dd-4c64a5f58c89"
     },
     {
       "title": "When Does an MLflow Span End for a Streamed Response?",
@@ -6292,6 +6633,23 @@
       "id": "240c3d6a-dfdf-488d-a781-9d1a6656a483"
     },
     {
+      "title": "A 17 year old macOS bug",
+      "summary": "55 points | 2 comments",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "source": "hackernews",
+      "hot_score": 0.04009139884379269,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726548+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726552+00:00",
+      "id": "cf158013-80b2-4f09-8efe-931efd878bdc"
+    },
+    {
       "title": "Nobody Owns the Token Bill",
       "summary": "Software used to cost money the way furniture does. You bought it, it appeared on a budget line,...",
       "url": "https://dev.to/debashish_ghosal/nobody-owns-the-token-bill-4cph",
@@ -6378,6 +6736,23 @@
       "id": "76fb1b4b-81d9-40f0-96fd-ebf0b3e6b141"
     },
     {
+      "title": "Was It Picasso's Work? Is It Yours?",
+      "summary": "43 points | 18 comments",
+      "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+      "source": "hackernews",
+      "hot_score": 0.0372277274978075,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726702+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726704+00:00",
+      "id": "2c03aeee-313d-44d5-a2c4-ae189df8bdd2"
+    },
+    {
       "title": "Linear scan register allocation in Datalog",
       "summary": "50 points | 0 comments",
       "url": "https://bernsteinbear.com/blog/lsra-datalog/",
@@ -6446,40 +6821,6 @@
       "id": "2a17db31-702f-4519-bfd0-e6db3d5af65b"
     },
     {
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "summary": "46 points | 5 comments",
-      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "source": "hackernews",
-      "hot_score": 0.03472325802005835,
-      "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455511+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "hacker-news",
-        "tech"
-      ],
-      "fetched_at": "2026-12-20T16:07:06.455514+00:00",
-      "id": "f550119a-8e62-452a-8d16-a24d52434450"
-    },
-    {
-      "title": "Can Archives Remain Open in the Age of AI?",
-      "summary": "40 points | 12 comments",
-      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-      "source": "hackernews",
-      "hot_score": 0.03293339935923059,
-      "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455684+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "hacker-news",
-        "tech"
-      ],
-      "fetched_at": "2026-12-20T16:07:06.455686+00:00",
-      "id": "52cc1c3d-9128-4365-a9e0-9f3f36294dc0"
-    },
-    {
       "title": "My Tamper-Evident Log Wasn't. Release Day Caught It.",
       "summary": "My Tamper-Evident Log Wasn't. Release Day Caught It.   The entire point of a tamper-evident...",
       "url": "https://dev.to/debashish_ghosal/my-tamper-evident-log-wasnt-release-day-caught-it-109f",
@@ -6515,6 +6856,24 @@
       "id": "f5072db3-b75d-4b2d-8728-5f02cad10020"
     },
     {
+      "title": "I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
+      "summary": "If you use claude.ai in the browser for coding, you already know the workflow tax: ask Claude for a...",
+      "url": "https://dev.to/startupcafe/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-1a45",
+      "source": "devto",
+      "hot_score": 0.02982990985401242,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205199+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Flocalwrite-mcp.pages.dev%2Fscreenshots%2F00-cover.jpg",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "mcp",
+        "claude"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205202+00:00",
+      "id": "2340ff4f-aca0-45c8-970c-94041e471948"
+    },
+    {
       "title": "Pwning the Wii: Contentbomb",
       "summary": "40 points | 3 comments",
       "url": "https://layle.me/posts/contentbomb/",
@@ -6547,24 +6906,6 @@
       ],
       "fetched_at": "2026-12-20T00:23:06.843376+00:00",
       "id": "eebdb9ea-72d9-4174-8bd2-f4f028fc56b3"
-    },
-    {
-      "title": "I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
-      "summary": "If you use claude.ai in the browser for coding, you already know the workflow tax: ask Claude for a...",
-      "url": "https://dev.to/startupcafe/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-1a45",
-      "source": "devto",
-      "hot_score": 0.028637738573244,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912812+00:00",
-      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Flocalwrite-mcp.pages.dev%2Fscreenshots%2F00-cover.jpg",
-      "source_icon": null,
-      "tags": [
-        "Dev.to",
-        "mcp",
-        "claude"
-      ],
-      "fetched_at": "2026-12-20T16:08:04.912816+00:00",
-      "id": "15a67507-38eb-4c34-939e-37e2cf83fe80"
     },
     {
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -7162,6 +7503,74 @@
       "id": "36c21e90-94df-479a-bb83-19b3a31022c8"
     },
     {
+      "title": "What if the genie helped us experience beauty in code?",
+      "summary": "35 points | 5 comments",
+      "url": "https://newsletter.kentbeck.com/p/human-need-beauty",
+      "source": "hackernews",
+      "hot_score": 0.02684691886861118,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726726+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726728+00:00",
+      "id": "5713e47b-7084-4646-a52e-4d936ac65b4f"
+    },
+    {
+      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02684691886861118,
+      "category": "news",
+      "published_at": "2026-12-20T11:14:22+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T20:03:51.907295+00:00",
+      "id": "bc8d8c16-71c8-4bd6-a1e4-10305f5dde8a"
+    },
+    {
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "source": "rss",
+      "hot_score": 0.02684691886861118,
+      "category": "news",
+      "published_at": "2026-12-20T16:23:27+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "rss",
+        "bbc-news"
+      ],
+      "fetched_at": "2026-12-20T20:03:51.909297+00:00",
+      "id": "918a6d86-55f5-433c-b304-519d21102cac"
+    },
+    {
+      "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+      "summary": "31 points | 9 comments",
+      "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+      "source": "hackernews",
+      "hot_score": 0.025415083195618585,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726826+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726829+00:00",
+      "id": "3212b6bf-a7cb-4ec2-bc03-1534c83e9999"
+    },
+    {
       "title": "Red light, green light but it's a statue heist :)",
       "summary": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two           What I...",
       "url": "https://dev.to/daniel_ng/red-light-green-light-but-its-a-statue-heist--31e8",
@@ -7178,6 +7587,24 @@
       ],
       "fetched_at": "2026-12-20T00:23:11.742761+00:00",
       "id": "349ab75e-be04-4005-a0a1-ccc4c6edefd6"
+    },
+    {
+      "title": "I fired a burst of requests at DigitalOcean's new quota endpoint",
+      "summary": "DigitalOcean's new resource-limits endpoint reports a 15-domain cap for my account, and creating them one at a time landed on exactly that number in three separate runs. Firing twenty requests at once didn't always agree - one burst left all 20 standing, independently confirmed with a separate listing call.",
+      "url": "https://dev.to/alexgeorgiev17/i-fired-a-burst-of-requests-at-digitaloceans-new-quota-endpoint-bbf",
+      "source": "devto",
+      "hot_score": 0.025057124277370436,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205248+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "digitalocean",
+        "api"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205250+00:00",
+      "id": "6fd53987-a8d1-4fb3-ba9f-1deb18ea7df5"
     },
     {
       "title": "Developers on DEV.to Poked 5 Holes in My AI Coding Agent Guardrail. Here Is What We Fixed in v1.4.3.",
@@ -7213,6 +7640,23 @@
       ],
       "fetched_at": "2026-12-20T05:28:59.812128+00:00",
       "id": "9e4fcc4b-211a-4140-b3e4-86de202f45a8"
+    },
+    {
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "summary": "32 points | 3 comments",
+      "url": "https://luxir.org/",
+      "source": "hackernews",
+      "hot_score": 0.023983247522625987,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726561+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726564+00:00",
+      "id": "2a1ab0f0-002e-4e7c-9bb6-ea7a6b156d65"
     },
     {
       "title": "Gemini Decision 2 in Practice: Upgrading, Real Benchmarks & Gotchas",
@@ -7268,39 +7712,22 @@
       "id": "718fb9de-6eec-4fc4-8a03-516dd8def6b3"
     },
     {
-      "title": "I fired a burst of requests at DigitalOcean's new quota endpoint",
-      "summary": "DigitalOcean's new resource-limits endpoint reports a 15-domain cap for my account, and creating them one at a time landed on exactly that number in three separate runs. Firing twenty requests at once didn't always agree - one burst left all 20 standing, independently confirmed with a separate listing call.",
-      "url": "https://dev.to/alexgeorgiev17/i-fired-a-burst-of-requests-at-digitaloceans-new-quota-endpoint-bbf",
+      "title": "My 12 AI Predictions for 2027",
+      "summary": "My 12 AI Predictions for 2027   TL;DR: In 2027, AI gets out of the chat window and into the...",
+      "url": "https://dev.to/debashish_ghosal/my-12-ai-predictions-for-2027-2kea",
       "source": "devto",
-      "hot_score": 0.02207492348354225,
+      "hot_score": 0.02207413329196919,
       "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912912+00:00",
-      "image_url": null,
+      "published_at": "2026-12-20T20:01:49.205284+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fifmwrn8i3psu3ita5m4k.jpg",
       "source_icon": null,
       "tags": [
         "Dev.to",
-        "digitalocean",
-        "api"
+        "discuss",
+        "ai"
       ],
-      "fetched_at": "2026-12-20T16:08:04.912914+00:00",
-      "id": "9b5b4015-cc94-4f69-8ba0-5ab378e19903"
-    },
-    {
-      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-      "summary": "29 points | 2 comments",
-      "url": "https://github.com/hitxueliang/cancel-without-pain",
-      "source": "hackernews",
-      "hot_score": 0.021478303929933,
-      "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455607+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "hacker-news",
-        "tech"
-      ],
-      "fetched_at": "2026-12-20T16:07:06.455609+00:00",
-      "id": "78353974-bb3e-4b9c-b06e-b2421edeb1b5"
+      "fetched_at": "2026-12-20T20:01:49.205286+00:00",
+      "id": "b538b051-c4bc-4d33-99cd-756e75df83d9"
     },
     {
       "title": "HTC, the Haskell Typechecker",
@@ -7320,24 +7747,6 @@
       "id": "3c411ab5-9ae5-43ba-bd1f-dd39a3d1a27e"
     },
     {
-      "title": "My 12 AI Predictions for 2027",
-      "summary": "My 12 AI Predictions for 2027   TL;DR: In 2027, AI gets out of the chat window and into the...",
-      "url": "https://dev.to/debashish_ghosal/my-12-ai-predictions-for-2027-2kea",
-      "source": "devto",
-      "hot_score": 0.020881684376323748,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912975+00:00",
-      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fifmwrn8i3psu3ita5m4k.jpg",
-      "source_icon": null,
-      "tags": [
-        "Dev.to",
-        "discuss",
-        "ai"
-      ],
-      "fetched_at": "2026-12-20T16:08:04.912977+00:00",
-      "id": "4353388b-7525-4cdc-ae6b-e31d62c89824"
-    },
-    {
       "title": "The Core Math Behind Transformers Was Invented in Soviet Georgia",
       "summary": "25 points | 8 comments",
       "url": "https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01",
@@ -7353,6 +7762,41 @@
       ],
       "fetched_at": "2026-12-20T00:22:19.722974+00:00",
       "id": "2951c80f-b0a9-4809-bacd-652795adbbc2"
+    },
+    {
+      "title": "Can Modern Web Guidance Improve a Booking Dialog?",
+      "summary": "In Chrome, the confirmation dialog opened on Cancel, closed on Escape, and returned focus to its...",
+      "url": "https://dev.to/gde/can-modern-web-guidance-improve-a-booking-dialog-5947",
+      "source": "devto",
+      "hot_score": 0.020284338700728446,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205261+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm2xvjtbphte5s56zeac9.jpg",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "webdev",
+        "a11y"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205263+00:00",
+      "id": "2b8e915d-fa74-48f3-94d7-f59e4a2b811f"
+    },
+    {
+      "title": "Announcing: Login with Bridgy",
+      "summary": "26 points | 4 comments",
+      "url": "https://blog.anew.social/announcing-login-with-bridgy/",
+      "source": "hackernews",
+      "hot_score": 0.020045699421896344,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726789+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726791+00:00",
+      "id": "7e363475-9aea-41e0-837f-2ff89e6eac7f"
     },
     {
       "title": "Show me your open-source project (Second Edition)",
@@ -7389,6 +7833,41 @@
       ],
       "fetched_at": "2026-12-20T00:23:11.742710+00:00",
       "id": "2ffa0602-ea82-4833-9062-d9a194ff40ad"
+    },
+    {
+      "title": "Two weeks, 391 pull requests, and the bot factory I shut down",
+      "summary": "Seven AI agents built my rowing app for eight days, then I switched them off. Two weeks of Ergy told as seven lessons: CI bills, tokens, merge trains, a loaded Mac, and why I went back to AIDD.",
+      "url": "https://dev.to/maximeshr/two-weeks-391-pull-requests-and-the-bot-factory-i-shut-down-3fg",
+      "source": "devto",
+      "hot_score": 0.018494544109487702,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205299+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcc1ldg9enfk6azu28q6l.jpg",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "ai",
+        "agents"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205300+00:00",
+      "id": "ae354db6-6cd7-4035-8dd9-6a658e04d131"
+    },
+    {
+      "title": "Please consider making Rattle private",
+      "summary": "22 points | 6 comments",
+      "url": "https://github.com/anthropics/rattle/issues/1307",
+      "source": "hackernews",
+      "hot_score": 0.017897945912407454,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726840+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726842+00:00",
+      "id": "d957ccb9-e8be-45ab-86c6-4b3f5e8f6902"
     },
     {
       "title": "Logtide 1.9.0: Traces Rebuilt (Plus Span Alerts and AI Conversations)",
@@ -7496,6 +7975,23 @@
       "id": "4298a9b5-1e94-4570-932a-c3e872efd157"
     },
     {
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "summary": "17 points | 6 comments",
+      "url": "https://loderunner2099.techpique.com",
+      "source": "hackernews",
+      "hot_score": 0.014318356729925963,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726690+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726692+00:00",
+      "id": "87d4f4ef-bf8e-433e-9bee-844b5bcf23db"
+    },
+    {
       "title": "SSHush – a policy-aware SSH agent",
       "summary": "16 points | 7 comments",
       "url": "https://sshu.sh/",
@@ -7513,21 +8009,40 @@
       "id": "1ad6c29a-f912-494b-a60b-b7208bae75eb"
     },
     {
-      "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
-      "summary": "17 points | 4 comments",
-      "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
-      "source": "hackernews",
-      "hot_score": 0.013602925822290899,
+      "title": "JavaScript `Object.groupBy()` in Production in 2026: Replacing Lodash `groupBy` and What the Edge Cases Actually Look Like",
+      "summary": "Object.groupBy() has been Baseline since March 2024 and ships natively in every modern runtime. Here is how to drop Lodash groupBy safely, the TypeScript return type to watch, and the edge cases that will burn you in production.",
+      "url": "https://dev.to/jsmanifest/javascript-objectgroupby-in-production-in-2026-replacing-lodash-groupby-and-what-the-edge-195m",
+      "source": "devto",
+      "hot_score": 0.013721758532845714,
       "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455599+00:00",
-      "image_url": null,
+      "published_at": "2026-12-20T20:01:49.205267+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Femzvxuokuqzdkmyrzfut.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fblog%2Fposts%2Fobject-groupby-production-edge-cases%2Fthumbnail.png",
       "source_icon": null,
       "tags": [
-        "hacker-news",
-        "tech"
+        "Dev.to",
+        "javascript",
+        "typescript"
       ],
-      "fetched_at": "2026-12-20T16:07:06.455601+00:00",
-      "id": "e01e75d1-69bc-4e90-a216-95c421f7b7c4"
+      "fetched_at": "2026-12-20T20:01:49.205269+00:00",
+      "id": "02ec7d1e-d426-4b3a-a595-53bcfe267eaa"
+    },
+    {
+      "title": "I checked whether a QR code really flips a 422B model",
+      "summary": "Okay, I need to tell you about this QR code, because I spent about three hours chasing it and the...",
+      "url": "https://dev.to/asynchronope/i-checked-whether-a-qr-code-really-flips-a-422b-model-5bpb",
+      "source": "devto",
+      "hot_score": 0.013721758532845714,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205185+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz0fky4l3suk2yc01zn7q.png",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "ai",
+        "machinelearning"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205187+00:00",
+      "id": "dd9becd9-cb9f-4a60-bfc7-7c9890f71caf"
     },
     {
       "title": "西安赛格商场一男子坠亡，警方通报",
@@ -7583,24 +8098,6 @@
       "id": "7bdc1d05-9435-4c9a-b9c4-19ca6cae232f"
     },
     {
-      "title": "Can Modern Web Guidance Improve a Booking Dialog?",
-      "summary": "In Chrome, the confirmation dialog opened on Cancel, closed on Escape, and returned focus to its...",
-      "url": "https://dev.to/gde/can-modern-web-guidance-improve-a-booking-dialog-5947",
-      "source": "devto",
-      "hot_score": 0.012529010625794252,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912920+00:00",
-      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm2xvjtbphte5s56zeac9.jpg",
-      "source_icon": null,
-      "tags": [
-        "Dev.to",
-        "webdev",
-        "a11y"
-      ],
-      "fetched_at": "2026-12-20T16:08:04.912922+00:00",
-      "id": "d9ec982f-ea27-49f7-bde2-ec0ad7ed4d44"
-    },
-    {
       "title": "What RLHF and human in the loop mean",
       "summary": "16 points | 2 comments",
       "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
@@ -7616,6 +8113,24 @@
       ],
       "fetched_at": "2026-12-20T16:07:06.455592+00:00",
       "id": "7bf78044-c787-4694-a732-ce50d7a405c9"
+    },
+    {
+      "title": "Hushkey: a hands-free breath and blink calm switch for limited hand mobility",
+      "summary": "This is a submission for the Presage SmartSpectra SDK Challenge: Round Two           What I...",
+      "url": "https://dev.to/priyanshu_jha_eee132b17e5/hushkey-a-hands-free-breath-and-blink-calm-switch-for-limited-hand-mobility-gef",
+      "source": "devto",
+      "hot_score": 0.01193196394160497,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205293+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "devchallenge",
+        "presagechallenge"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205294+00:00",
+      "id": "b74fa69b-7e22-48d5-a38b-32dec117e291"
     },
     {
       "title": "Is Anthropic OK?",
@@ -7635,6 +8150,41 @@
       "id": "a14878a4-16ad-4b95-a7b8-8579eef6d2c2"
     },
     {
+      "title": "胡冰被查，国家文物局党组：坚决拥护党中央决定",
+      "summary": "澎湃新闻 - 胡冰被查，国家文物局党组：坚决拥护党中央决定",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34749342",
+      "source": "thepaper",
+      "hot_score": 0.010738767547444471,
+      "category": "news",
+      "published_at": "2026-12-20T20:01:45.298822+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "澎湃新闻",
+        "新闻"
+      ],
+      "fetched_at": "2026-12-20T20:01:45.298825+00:00",
+      "id": "df6427f1-9110-43e7-9a92-754a2c282265"
+    },
+    {
+      "title": "How We Built FrostGuard: Crop-Aware Frost Alerts for Farmers Using React, Spring Boot & AWS",
+      "summary": "A single frosty night can wipe out a season's harvest. In rural India, millions of smallholder...",
+      "url": "https://dev.to/lidiya_26_01/how-we-built-frostguard-crop-aware-frost-alerts-for-farmers-using-react-spring-boot-aws-4elg",
+      "source": "devto",
+      "hot_score": 0.010738767547444471,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205322+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2r9lkcmkvo1t12b1qhzf.png",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "react",
+        "springboot"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205324+00:00",
+      "id": "e4518654-f4a4-4fbb-92af-b27f290b339f"
+    },
+    {
       "title": "Your Backup Is a Schrödinger's Cat With a Progress Bar",
       "summary": "Until you've performed an actual restore, you have no idea whether you've preserved your...",
       "url": "https://dev.to/numbpill3d/your-backup-is-a-schrodingers-cat-with-a-progress-bar-ock",
@@ -7651,24 +8201,6 @@
       ],
       "fetched_at": "2026-12-20T00:23:11.742940+00:00",
       "id": "5042ecfc-1504-444f-a85a-2aa841e72078"
-    },
-    {
-      "title": "JavaScript `Object.groupBy()` in Production in 2026: Replacing Lodash `groupBy` and What the Edge Cases Actually Look Like",
-      "summary": "Object.groupBy() has been Baseline since March 2024 and ships natively in every modern runtime. Here is how to drop Lodash groupBy safely, the TypeScript return type to watch, and the edge cases that will burn you in production.",
-      "url": "https://dev.to/jsmanifest/javascript-objectgroupby-in-production-in-2026-replacing-lodash-groupby-and-what-the-edge-195m",
-      "source": "devto",
-      "hot_score": 0.009545912857748,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912934+00:00",
-      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Femzvxuokuqzdkmyrzfut.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fblog%2Fposts%2Fobject-groupby-production-edge-cases%2Fthumbnail.png",
-      "source_icon": null,
-      "tags": [
-        "Dev.to",
-        "javascript",
-        "typescript"
-      ],
-      "fetched_at": "2026-12-20T16:08:04.912937+00:00",
-      "id": "c378051b-57f6-48e5-829d-16bdab9118b9"
     },
     {
       "title": "GitHub Apps can now trust an Actions workflow instead of a private key",
@@ -7707,23 +8239,6 @@
       "id": "27bb40f0-bc8d-497a-b5da-6db2ccbed6ae"
     },
     {
-      "title": "Was It Picasso's Work? Is It Yours?",
-      "summary": "12 points | 1 comments",
-      "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
-      "source": "hackernews",
-      "hot_score": 0.00894929330413875,
-      "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455558+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "hacker-news",
-        "tech"
-      ],
-      "fetched_at": "2026-12-20T16:07:06.455562+00:00",
-      "id": "0ff74e4d-489e-410a-afdc-4f0a467bdb73"
-    },
-    {
       "title": "国产算力·昇腾 910C 大模型推理优化（上）：镜像更新与参数调优，提速 40%｜得物技术",
       "summary": "文中详细给出每一项优化的动机、实现（含具体源码改动路径与关键代码片段）、验证数据与踩坑记录（包括十余项实测无效或负向的尝试），希望为同样在国产算力上做推理优化的团队提供一份可直接复用的工程参考。",
       "url": "https://juejin.cn/post/7699041682990383147",
@@ -7757,23 +8272,6 @@
       ],
       "fetched_at": "2026-12-20T00:23:11.742896+00:00",
       "id": "44912a1e-ec6a-42d4-8790-753cf8291305"
-    },
-    {
-      "title": "Announcing: Login with Bridgy",
-      "summary": "11 points | 1 comments",
-      "url": "https://blog.anew.social/announcing-login-with-bridgy/",
-      "source": "hackernews",
-      "hot_score": 0.008233349839807648,
-      "category": "tech",
-      "published_at": "2026-12-20T16:07:06.455637+00:00",
-      "image_url": null,
-      "source_icon": null,
-      "tags": [
-        "hacker-news",
-        "tech"
-      ],
-      "fetched_at": "2026-12-20T16:07:06.455640+00:00",
-      "id": "8156e079-c35a-4904-94fd-679c8efe20cf"
     },
     {
       "title": "GLM 5.4 Is Now on Amazon Bedrock: Loop Transformer, Image and Video Input and the Token Math",
@@ -7882,6 +8380,23 @@
       "id": "e793260a-76ed-427a-823f-237ae23b0bf6"
     },
     {
+      "title": "Beyond Meat ousts CEO and cuts 7% of workforce",
+      "summary": "7 points | 4 comments",
+      "url": "https://www.fooddive.com/news/beyond-meat-ceo-founder-exit-corporate-layoffs/886358/",
+      "source": "hackernews",
+      "hot_score": 0.006443260528466683,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726863+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726864+00:00",
+      "id": "7144c9ca-980f-4f37-954e-ddad771949c2"
+    },
+    {
       "title": "📊 The Results: Near-ADAPT Quality, ~40% Fewer Layers, 200x Faster (and Why the Smaller Model Won)",
       "summary": "Months of generating data. Two GPUs turning my room into a sauna. One thesis defense. 🎓  Time for the...",
       "url": "https://dev.to/mrzaizai2k/the-results-near-adapt-quality-40-fewer-layers-200x-faster-and-why-the-smaller-model-won-4cdg",
@@ -7935,6 +8450,42 @@
       "id": "2f9e6b2b-2464-4605-b50b-83735059ace2"
     },
     {
+      "title": "The ADK Hello World on a Laptop CPU, With Gemma 4 on a Cloud TPU",
+      "summary": "The ADK 2.x hello world agent runs on a laptop CPU and sends every model call to Gemma 4 E2B on vLLM on one Cloud TPU v5e chip. Scored by code over 200 sessions, it answers right 199 times in 200, at 1.42 seconds per question.",
+      "url": "https://dev.to/gde/the-adk-hello-world-on-a-laptop-cpu-with-gemma-4-on-a-cloud-tpu-2ijk",
+      "source": "devto",
+      "hot_score": 0.005965981970802485,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205243+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Ftpu-inference%2Fmain%2Ftpu-vllm-v5e1-2b-adk%2Fdocs%2Fdevto-cover.8fc08050.jpg",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "gemma",
+        "adk"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205244+00:00",
+      "id": "21334645-60a4-422d-9913-2ec9f6de8d72"
+    },
+    {
+      "title": "Rubric Room: Sentry Conversations caught a grading agent reusing the wrong rubric behind green tool calls",
+      "summary": "This is a submission for the Sentry Agent Tracing Challenge           What I Built   Rubric Room is a...",
+      "url": "https://dev.to/priyanshu_jha_eee132b17e5/rubric-room-sentry-conversations-caught-a-grading-agent-reusing-the-wrong-rubric-behind-green-tool-17o3",
+      "source": "devto",
+      "hot_score": 0.005965981970802485,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205279+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "devchallenge",
+        "sentrychallenge"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205281+00:00",
+      "id": "1e116598-dccc-4a10-8744-87d6da8f6c6b"
+    },
+    {
       "title": "Show HN: Infinite Christmas Tree Zoom",
       "summary": "7 points | 2 comments",
       "url": "https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ",
@@ -7950,6 +8501,23 @@
       ],
       "fetched_at": "2026-12-20T00:22:19.723013+00:00",
       "id": "3254c365-0b16-40cf-bb01-fa166dc8ac70"
+    },
+    {
+      "title": "Valk Lang 0.11 Release",
+      "summary": "8 points | 0 comments",
+      "url": "https://valk-lang.dev/blog/valk-0-11",
+      "source": "hackernews",
+      "hot_score": 0.0057273426919703845,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726612+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726616+00:00",
+      "id": "a09d737d-d18e-4942-ac72-0d3cb8e251d5"
     },
     {
       "title": "言短意长｜涉嫌丑化岳飞的少儿读物四年后仍在卖，谁不作为？",
@@ -7987,22 +8555,39 @@
       "id": "5cb2689b-573f-4618-97a9-4730708f1a4b"
     },
     {
-      "title": "I checked whether a QR code really flips a 422B model",
-      "summary": "Okay, I need to tell you about this QR code, because I spent about three hours chasing it and the...",
-      "url": "https://dev.to/asynchronope/i-checked-whether-a-qr-code-really-flips-a-422b-model-5bpb",
+      "title": "do agents need memory?",
+      "summary": "on december 8 i posted that agents dont need shared memory anymore. opus found the exact api for a...",
+      "url": "https://dev.to/elregaldo/do-agents-need-memory-6eo",
       "source": "devto",
-      "hot_score": 0.00536957598248325,
+      "hot_score": 0.005369383773722236,
       "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912953+00:00",
-      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz0fky4l3suk2yc01zn7q.png",
+      "published_at": "2026-12-20T20:01:49.205310+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo68zsa9gh2fe1nqsgqqt.png",
       "source_icon": null,
       "tags": [
         "Dev.to",
         "ai",
-        "machinelearning"
+        "agents"
       ],
-      "fetched_at": "2026-12-20T16:08:04.912955+00:00",
-      "id": "cc64ed53-8017-4cce-b9b8-ed5a35275b14"
+      "fetched_at": "2026-12-20T20:01:49.205312+00:00",
+      "id": "449c8a40-74ce-481a-94ed-ad61a32e69da"
+    },
+    {
+      "title": "Anthropic is starting to look like the bad guy",
+      "summary": "7 points | 0 comments",
+      "url": "https://www.transformernews.ai/p/anthropic-is-starting-to-look-like-clark-rsi-amodei-ai-risk",
+      "source": "hackernews",
+      "hot_score": 0.005011424855474086,
+      "category": "tech",
+      "published_at": "2026-12-20T20:00:57.726795+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "hacker-news",
+        "tech"
+      ],
+      "fetched_at": "2026-12-20T20:00:57.726796+00:00",
+      "id": "f62bb789-46e7-47bb-bbac-01a12eae81d5"
     },
     {
       "title": "The ADK Course Creator on Strands Agents and Gemma 4, on a Laptop CPU",
@@ -8108,24 +8693,6 @@
       ],
       "fetched_at": "2026-12-20T00:23:11.742983+00:00",
       "id": "11db12b8-3f25-418d-b3a7-759b989a9fcd"
-    },
-    {
-      "title": "The ADK Hello World on a Laptop CPU, With Gemma 4 on a Cloud TPU",
-      "summary": "The ADK 2.x hello world agent runs on a laptop CPU and sends every model call to Gemma 4 E2B on vLLM on one Cloud TPU v5e chip. Scored by code over 200 sessions, it answers right 199 times in 200, at 1.42 seconds per question.",
-      "url": "https://dev.to/gde/the-adk-hello-world-on-a-laptop-cpu-with-gemma-4-on-a-cloud-tpu-2ijk",
-      "source": "devto",
-      "hot_score": 0.0035797173216555,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912897+00:00",
-      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Ftpu-inference%2Fmain%2Ftpu-vllm-v5e1-2b-adk%2Fdocs%2Fdevto-cover.8fc08050.jpg",
-      "source_icon": null,
-      "tags": [
-        "Dev.to",
-        "gemma",
-        "adk"
-      ],
-      "fetched_at": "2026-12-20T16:08:04.912899+00:00",
-      "id": "06008cd7-39ed-4e8d-b39a-640bdbca7da3"
     },
     {
       "title": "Finding a zero-day RCE in Zoom's custom video codec",
@@ -8334,6 +8901,41 @@
       ],
       "fetched_at": "2026-12-20T16:08:04.912859+00:00",
       "id": "104faada-cb0a-4590-8036-4b8f5f98685c"
+    },
+    {
+      "title": "Your Settings Screen From One Annotated Class",
+      "summary": "Annotate static fields and Codename One generates a persisted, searchable settings screen, opens it from the macOS app menu, Windows Tools or the phone's overflow menu, and hides a developer section your testers unlock with seven taps. A builder API ",
+      "url": "https://dev.to/codenameone/your-settings-screen-from-one-annotated-class-27ig",
+      "source": "devto",
+      "hot_score": 0.0011931963941604969,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205273+00:00",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.codenameone.com%2Fblog%2Fsettings-screen-from-one-class.jpg",
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "java",
+        "mobile"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205275+00:00",
+      "id": "8df4afc6-a6d0-446a-bbbc-2b7934cd7db7"
+    },
+    {
+      "title": "No LoRA Needed: Building a Consistent AI Host Wardrobe with Antigravity's Built-in image-generator Subagent",
+      "summary": "Most developers assume creating a consistent virtual host requires training a LoRA, wiring up...",
+      "url": "https://dev.to/jimmyliao/no-lora-needed-building-a-consistent-ai-host-wardrobe-with-antigravitys-built-in-image-generator-4c2n",
+      "source": "devto",
+      "hot_score": 0.0011931963941604969,
+      "category": "tech",
+      "published_at": "2026-12-20T20:01:49.205316+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "Dev.to",
+        "tutorial"
+      ],
+      "fetched_at": "2026-12-20T20:01:49.205318+00:00",
+      "id": "893b29ff-3697-4f15-ac1d-a203d564fedc"
     },
     {
       "title": "B站 X 昇腾：为多语言情感语音模型 IndexTTS 2.5 训练提效",
@@ -10140,22 +10742,429 @@
       "id": "b522fa73-d609-4892-93af-112791a24c3b"
     },
     {
-      "title": "Your Settings Screen From One Annotated Class",
-      "summary": "Annotate static fields and Codename One generates a persisted, searchable settings screen, opens it from the macOS app menu, Windows Tools or the phone's overflow menu, and hides a developer section your testers unlock with seven taps. A builder API ",
-      "url": "https://dev.to/codenameone/your-settings-screen-from-one-annotated-class-27ig",
-      "source": "devto",
-      "hot_score": 0.00059661955360925,
-      "category": "tech",
-      "published_at": "2026-12-20T16:08:04.912967+00:00",
-      "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.codenameone.com%2Fblog%2Fsettings-screen-from-one-class.jpg",
+      "title": "PEL 领域",
+      "summary": "微博热搜 - PEL 领域",
+      "url": "https://s.weibo.com/weibo?q=PEL 领域",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681430+00:00",
+      "image_url": null,
       "source_icon": null,
       "tags": [
-        "Dev.to",
-        "java",
-        "mobile"
+        "微博",
+        "热搜"
       ],
-      "fetched_at": "2026-12-20T16:08:04.912969+00:00",
-      "id": "4e54b52d-67fe-4163-8c6a-ef74c784aa30"
+      "fetched_at": "2026-12-20T20:01:01.681444+00:00",
+      "id": "0a55c586-8e18-47e0-80c2-4e48ea03dac9"
+    },
+    {
+      "title": "持续筑牢农业农村发展基础",
+      "summary": "微博热搜 - 持续筑牢农业农村发展基础",
+      "url": "https://s.weibo.com/weibo?q=持续筑牢农业农村发展基础",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681477+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681480+00:00",
+      "id": "701206c5-e7f3-464e-9510-bf807db89435"
+    },
+    {
+      "title": "过得好本身就得罪人",
+      "summary": "微博热搜 - 过得好本身就得罪人",
+      "url": "https://s.weibo.com/weibo?q=过得好本身就得罪人",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681536+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681538+00:00",
+      "id": "5c166bd7-c29b-4c77-b5d3-23dca1aed194"
+    },
+    {
+      "title": "PEL按闹分配处罚太傲慢",
+      "summary": "微博热搜 - PEL按闹分配处罚太傲慢",
+      "url": "https://s.weibo.com/weibo?q=PEL按闹分配处罚太傲慢",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681554+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681556+00:00",
+      "id": "edc8a834-eeae-49e0-be8a-2c6031704f7c"
+    },
+    {
+      "title": "孙千走得太好看了",
+      "summary": "微博热搜 - 孙千走得太好看了",
+      "url": "https://s.weibo.com/weibo?q=孙千走得太好看了",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681563+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681566+00:00",
+      "id": "74f3f935-f92f-4eca-966e-a6d09f8a532a"
+    },
+    {
+      "title": "荣誉都是选手自己打出来的",
+      "summary": "微博热搜 - 荣誉都是选手自己打出来的",
+      "url": "https://s.weibo.com/weibo?q=荣誉都是选手自己打出来的",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681572+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681575+00:00",
+      "id": "06fdb933-789f-473c-9267-be17df67b912"
+    },
+    {
+      "title": "胡先煦截爆星光小赏",
+      "summary": "微博热搜 - 胡先煦截爆星光小赏",
+      "url": "https://s.weibo.com/weibo?q=胡先煦截爆星光小赏",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681582+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681585+00:00",
+      "id": "468b1625-31da-48cd-b4a4-c04d4988372d"
+    },
+    {
+      "title": "明星们看王楚然黄景瑜的表情",
+      "summary": "微博热搜 - 明星们看王楚然黄景瑜的表情",
+      "url": "https://s.weibo.com/weibo?q=明星们看王楚然黄景瑜的表情",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681603+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681604+00:00",
+      "id": "286f2f8e-90ae-4cf9-9ac5-3ee1a08fe07f"
+    },
+    {
+      "title": "阿森纳球迷担心曼联触底反弹",
+      "summary": "微博热搜 - 阿森纳球迷担心曼联触底反弹",
+      "url": "https://s.weibo.com/weibo?q=阿森纳球迷担心曼联触底反弹",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681608+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681610+00:00",
+      "id": "69a34b51-c540-4509-9c03-69f162024822"
+    },
+    {
+      "title": "领域三冠王",
+      "summary": "微博热搜 - 领域三冠王",
+      "url": "https://s.weibo.com/weibo?q=领域三冠王",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681644+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681646+00:00",
+      "id": "4a1f55e3-dde8-4f29-a66d-a39b8e832ce2"
+    },
+    {
+      "title": "邻居开地暖我家跟着暖",
+      "summary": "微博热搜 - 邻居开地暖我家跟着暖",
+      "url": "https://s.weibo.com/weibo?q=邻居开地暖我家跟着暖",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681678+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681680+00:00",
+      "id": "a7daa365-6dbc-4ddf-a94e-869d75abaea2"
+    },
+    {
+      "title": "穿袜子和不穿袜子哪种睡觉更香",
+      "summary": "微博热搜 - 穿袜子和不穿袜子哪种睡觉更香",
+      "url": "https://s.weibo.com/weibo?q=穿袜子和不穿袜子哪种睡觉更香",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681692+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681694+00:00",
+      "id": "f887410b-b501-4c79-b663-ae5df1b8c0b4"
+    },
+    {
+      "title": "自闭症儿子偷玩手机看做饭修驴蹄",
+      "summary": "微博热搜 - 自闭症儿子偷玩手机看做饭修驴蹄",
+      "url": "https://s.weibo.com/weibo?q=自闭症儿子偷玩手机看做饭修驴蹄",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681698+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681700+00:00",
+      "id": "6b0c85ba-6238-47cd-bf94-b2d5cf9ebb28"
+    },
+    {
+      "title": "樊振东率队德甲11连胜",
+      "summary": "微博热搜 - 樊振东率队德甲11连胜",
+      "url": "https://s.weibo.com/weibo?q=樊振东率队德甲11连胜",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681705+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681707+00:00",
+      "id": "bff78ba0-e767-42cd-a820-966eb069bc7e"
+    },
+    {
+      "title": "现在KTV已经不满足于给你放MV了",
+      "summary": "微博热搜 - 现在KTV已经不满足于给你放MV了",
+      "url": "https://s.weibo.com/weibo?q=现在KTV已经不满足于给你放MV了",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681718+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681720+00:00",
+      "id": "e9d9f960-5f70-4333-ac40-d00a2ba17681"
+    },
+    {
+      "title": "伞兵说青稚要毁了我啊",
+      "summary": "微博热搜 - 伞兵说青稚要毁了我啊",
+      "url": "https://s.weibo.com/weibo?q=伞兵说青稚要毁了我啊",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681724+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681726+00:00",
+      "id": "172dc3db-b30c-4a21-a206-c2e34889ce03"
+    },
+    {
+      "title": "章莹颖案凶手女友冒死窃听",
+      "summary": "微博热搜 - 章莹颖案凶手女友冒死窃听",
+      "url": "https://s.weibo.com/weibo?q=章莹颖案凶手女友冒死窃听",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681731+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681732+00:00",
+      "id": "58e96c94-bdcc-4747-942e-879e68e646d0"
+    },
+    {
+      "title": "许飞不是第一次因为不结尾款被告",
+      "summary": "微博热搜 - 许飞不是第一次因为不结尾款被告",
+      "url": "https://s.weibo.com/weibo?q=许飞不是第一次因为不结尾款被告",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681737+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681739+00:00",
+      "id": "ccd540a4-553e-491e-bc96-a0681dcf237f"
+    },
+    {
+      "title": "婴儿心脏手术被做肺组织剥离后病逝",
+      "summary": "微博热搜 - 婴儿心脏手术被做肺组织剥离后病逝",
+      "url": "https://s.weibo.com/weibo?q=婴儿心脏手术被做肺组织剥离后病逝",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681743+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681745+00:00",
+      "id": "457bf744-d15f-417a-873e-6cdb9abf963f"
+    },
+    {
+      "title": "领域28岁了还能有多少年职业生涯",
+      "summary": "微博热搜 - 领域28岁了还能有多少年职业生涯",
+      "url": "https://s.weibo.com/weibo?q=领域28岁了还能有多少年职业生涯",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681756+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681757+00:00",
+      "id": "864f1a12-4c8b-4803-87f5-59404aeb0d60"
+    },
+    {
+      "title": "年轻人发朋友圈幸福者退让",
+      "summary": "微博热搜 - 年轻人发朋友圈幸福者退让",
+      "url": "https://s.weibo.com/weibo?q=年轻人发朋友圈幸福者退让",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681767+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681769+00:00",
+      "id": "fe26914e-33da-41b9-97f6-818f1d8ce6fe"
+    },
+    {
+      "title": "张萌看了白小纯客串告别信",
+      "summary": "微博热搜 - 张萌看了白小纯客串告别信",
+      "url": "https://s.weibo.com/weibo?q=张萌看了白小纯客串告别信",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681779+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681781+00:00",
+      "id": "8ca7f60c-2f96-4154-ba9e-64458e42004d"
+    },
+    {
+      "title": "秦牛正威回应冠夫姓",
+      "summary": "微博热搜 - 秦牛正威回应冠夫姓",
+      "url": "https://s.weibo.com/weibo?q=秦牛正威回应冠夫姓",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681809+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681811+00:00",
+      "id": "3c7279d9-a157-45b5-bc7d-4f4419b557f9"
+    },
+    {
+      "title": "Tianba麋鹿晋级单挑王四强",
+      "summary": "微博热搜 - Tianba麋鹿晋级单挑王四强",
+      "url": "https://s.weibo.com/weibo?q=Tianba麋鹿晋级单挑王四强",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681815+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681817+00:00",
+      "id": "a2c6acf4-8b36-438f-a056-d7c4b6fce408"
+    },
+    {
+      "title": "Doran和Kanavi经纪公司发声",
+      "summary": "微博热搜 - Doran和Kanavi经纪公司发声",
+      "url": "https://s.weibo.com/weibo?q=Doran和Kanavi经纪公司发声",
+      "source": "weibo_hot",
+      "hot_score": 0.0005965981970802484,
+      "category": "social",
+      "published_at": "2026-12-20T20:01:01.681821+00:00",
+      "image_url": null,
+      "source_icon": null,
+      "tags": [
+        "微博",
+        "热搜"
+      ],
+      "fetched_at": "2026-12-20T20:01:01.681823+00:00",
+      "id": "def44e1f-e10f-43c6-83d8-68ef705ed12c"
     },
     {
       "title": "拆解桌面Agent三：Codex 如何组装模型每次看到的上下文",
@@ -11865,17 +12874,17 @@
     }
   ],
   "sources": [
+    "miyoushe",
     "weibo_hot",
+    "rss",
+    "sina",
+    "thepaper",
     "douban",
     "hackernews",
-    "bilibili",
     "v2ex",
-    "rss",
-    "thepaper",
     "devto",
     "tmtpost",
-    "juejin",
-    "miyoushe",
-    "sina"
+    "bilibili",
+    "juejin"
   ]
 }
